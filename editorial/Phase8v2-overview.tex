@@ -1,0 +1,38 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=25mm]{geometry}
+\usepackage[T1]{fontenc}\usepackage{lmodern,amsmath,booktabs,graphicx,hyperref}
+\hypersetup{hidelinks,pdftitle={What a decay curve can tell us},pdfauthor={Kaizhe Zhang},pdfsubject={School of Energy and Environment, City University of Hong Kong, Hong Kong SAR, China}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{.5em}
+\begin{document}
+{\LARGE\bfseries What can a decay curve actually tell us?}\par
+Kaizhe Zhang \quad {\small School of Energy and Environment}\\
+{\small City University of Hong Kong, Hong Kong SAR, China \quad \href{mailto:kaizzhang9-c@my.cityu.edu.hk}{kaizzhang9-c@my.cityu.edu.hk}}
+
+\textbf{A real mixture with several convincing explanations.}
+Two fluorescent dyes measured separately have lifetimes of 0.48 and 4.03 ns. In a solution containing both, a single lifetime of 4.03 ns fits all nine measured gate ratios in the designated histogram of 100,000 photons. So does a distribution with 41\% of the signal at 1.98728 ns and 59\% at 6.06375 ns. The latter puts nothing between 2 and 6 ns. Yet every spectrum fitting those same observations puts at least 54.49\% of the signal between 1 and 8 ns. All percentages refer to photons in the first gate retained after the excitation response. The sample preparation establishes the presence of two dyes. The decay trace establishes a range in which some light must originate. \href{https://doi.org/10.1371/journal.pone.0169337}{Kaye et al., PLoS ONE (2017).}
+
+\textbf{How wide a window does the experiment support?}
+Set the center at the independently measured 4.03 ns. Widen the window until every compatible spectrum places at least half of the gate signal inside. This takes a half-width between 3.21875 and 3.234375 ns at 100,000 photons, and between 6.8984375 and 6.921875 ns at 12,800 photons. On the physical lifetime axis these windows are about $(0.80,7.26)$ and $(0,10.94)$ ns, respectively. The zero-lifetime boundary clips the lower-count window. The two designated histograms are subsamples of one acquisition. For the separate 1--8 ns question, 300 subsamples per budget give median certified lower bounds of zero at 12,800 photons and 42.12\% at 100,000 photons. Those medians describe variation in photon counting on this specimen.
+
+\textbf{What do the pure-dye controls add?}
+At 100,000 photons, treating the two independently measured lifetimes as exact gives a minimum long-lifetime fraction of approximately $85.45\%$ with an arbitrary constant background and $93.86\%$ with zero background. These are conditional first-gate signal fractions. They quantify the value of independent lifetime and background information.
+
+\textbf{How the guarantee works.}
+Start with measurement times, lower and upper bounds at each time, and a chosen range. A population of positive exponential decays supplies one way of placing signal in the range. A weighted sum of the observation curves supplies a check on every possible population. If it is at least one throughout the range and nonnegative everywhere else, its average bounds the signal there. Matching a distribution with such a certificate establishes the extremum. In some infinite-rate limits the physical distribution approaches the bound arbitrarily closely. To guarantee a minimum in an open range, compute how much could lie on either side, endpoints included, and subtract from one.
+
+\begin{center}\includegraphics[width=.83\linewidth]{../applications/windows/window-resolution.pdf}\end{center}
+\smallskip\noindent\emph{Left: the guaranteed share rises as the lifetime window widens. Right: retaining a measured late gate changes the guarantee for the same chosen window.}
+\newpage
+\textbf{What changes when rates get closer?}
+With independently specified reference rates and amplitudes, ask about a single extra rate. Nearby rates look alike at the sampled times. A weak component contributes little light even if its rate differs considerably. The theory converts those two effects into a mass scale $\omega$. It also computes a critical measurement error $\eta_*$ from the weights, separations and time grid. Let $\eta$ be the actual error multiplier. As the cluster shrinks, the largest compatible mass $A$ at the extra rate follows
+\[
+ \frac{A}{\omega}\ \simeq\ \frac{\eta/\eta_*}{1+\eta/\eta_*}.
+\]
+At the critical error, half of $\omega$ can hide. At three times that error, about three quarters can hide. This transition holds near an interior cluster on a fixed grid with enough distinct readings and with the ratio bounded away from zero and infinity. It allows highly unequal gaps and fading positive weights. Absolute probabilities still come from multiplying by $\omega$.
+
+\textbf{Checking the approximation at a practical precision.}
+On a consecutive grid the third theorem identifies an exact extremizer under its small-coupling conditions and gives a signed correction. An NMR-inspired control illustrates its value. Place a known reference at one-step survival 0.60, query 0.69 and use two actual toluene measurement half-widths. The certified maximum is 73.825\%. The leading prediction in survival coordinates is 80.227\%. The corrected value is 74.077\%, within half a percentage point of the exact result. The reference signal in this example is generated. Its error magnitudes come from the measured echoes.
+
+\textbf{A decision for the next acquisition.}
+For the actual toluene specimen, adding a third echo window reduced the maximum slow-relaxation amplitude from 70.01\% to 64.21\%. A much later echo fell close to the receiver floor, where common baseline error can dominate repeated-measurement precision. A calibrated blank would help quantify the possible common offset before interpreting that late reading. Together the examples distinguish detecting heterogeneity, locating light or echo amplitude in a window, and identifying a specific component. Each demands a different level of information. \href{https://doi.org/10.1016/j.snb.2024.137018}{Huggins et al., Sensors and Actuators B (2025).}
+\end{document}

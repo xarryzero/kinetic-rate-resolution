@@ -1,0 +1,31 @@
+\section{What can the measured tablet profile exclude?}\label{sec:tablet}
+Shah et al.\ reported the dissolution of a reference batch of 12 tablets \cite{shah}. From their Table~4, reproduced in the public \texttt{dip2} dataset \cite{dip2}, the sums of the percentage releases at $30,60,90,180$ min are $419,714,951.2,1140.9$. We subtract each sum divided by 1200 from one to obtain four sample mean fractions remaining. Take a deterministic absolute error allowance of $0.032$ about each mean. Ask how much fitted material can have rate $K\le0.008$ or $K\ge0.032$ per minute. Both endpoints and the bands are specified in physical units.
+
+In $X=e^{-30K}$ write $a=e^{-30(0.008)}$, $b=e^{-30(0.032)}$, $m=L_{30}$ and $v=U_{90}$. A candidate law puts mass $p$ at $a$ and the rest at $d$. Enforcing the two active powers gives
+\[
+ d=\frac{-a+\sqrt{(a+2m)^2-4(v-m^3)/(a-m)}}{2},\qquad
+ p=\frac{m-d}{a-d}.
+\]
+For $G(x)=(x-d)^2(x+2d)$, the polynomial $G/G(a)$ majorizes the two-tail indicator. Indeed $0<b<d<a<1$, the gap decreases before $d$ and increases after it, and $G(b)/G(a)=1.37272959\ldots>1$. Its linear coefficient is negative and its cubic coefficient positive. The witness saturates the correct box sides and has second and sixth powers $0.38411869\ldots$ and $0.05981127\ldots$, both strictly inside their bands. Thus the globally sharp maximum is
+\[
+ \boxed{\quad p=0.039701199121\ldots = 3.9701199121\ldots\%\quad}
+\]
+and the unique extremizer allocates its entire outlying fraction to the slow side. Strict inequality on the fast side rules out positive fast mass in an optimizer. This finding concerns the distribution that maximizes the specified joint tail. Other feasible fits may contain fast material. The allowance is a deterministic modeling choice; it does not have a replicate-level coverage interpretation. Independent finite-grid verification at $N=256$ encloses the maximum between $3.9647\%$ and $3.9860\%$ (rounded outward). A separate arithmetic certificate encloses the exact formula above.
+
+\begin{figure}[H]\centering
+\includegraphics[width=\linewidth]{cert/resolution.pdf}
+\caption{Two independent finite-error certificates. Left: the maximum hidden fraction for the three-rate nested example, at $\eta=h^{10}/728$; the points use exact rational arithmetic and the shaded band is valid for every $0<h\le1/32$. Right: a majorant for the two tails of the tablet fit as a function of physical rate. At the fast threshold the majorant strictly exceeds the indicator; it touches at the slow threshold and at the interior rate carrying the remaining mass.}\label{fig:resolution}
+\end{figure}
+
+\paragraph{Three incommensurate or irregularly spaced readings.}
+For the numerical verifier take $t=(1/2,\sqrt2,3)$ and the target rate intervals $[0.05,0.11]\cup[1.8,2.05]$. We tested both the box $[0.540,0.546]\times[0.262,0.269]\times[0.138,0.144]$ and the exact moment vector $(0.543,0.265,0.141)$. Table~\ref{tab:brackets} gives enclosed continuous maxima on the physical half-line. The inner witness specifies finite physical nodes and an exactly imposed linear subsystem for its weights; interval Gaussian elimination verifies positivity and the remaining bands. The outer certificate uses signed coefficients, their grid values and the one-sided rounding errors. Numerical optimization only proposes the witnesses.
+\begin{table}[H]\centering
+\begin{tabular}{@{}rrr@{}}\toprule
+Mesh parameter $N$ & Three two-sided bands & Three exact readings\\\midrule
+16  & $[0.80603,0.84465]$ & $[0.73415,0.78500]$\\
+32  & $[0.80623,0.81888]$ & $[0.73470,0.74736]$\\
+64  & $[0.80628,0.80945]$ & $[0.73484,0.73801]$\\
+128 & $[0.80632,0.80712]$ & $[0.73491,0.73571]$\\\bottomrule
+\end{tabular}
+\caption{Outward-rounded enclosures on the total population fraction. Each endpoint is checked with exact rational interval operations and enclosed exponentials.}\label{tab:brackets}
+\end{table}

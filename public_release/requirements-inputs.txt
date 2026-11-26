@@ -1,0 +1,4 @@
+# Optional reader for the upstream R-format dissolution table.
+pyreadr==0.5.9
+narwhals==2.29.0
+pandas==3.0.1

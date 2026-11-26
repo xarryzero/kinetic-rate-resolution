@@ -1,0 +1,21 @@
+\section{What the experiments resolve}\label{sec:illustrations}
+The controlled calculations start from known reference rates. In a measured decay, the unknown quantity is the distribution itself. Two experiments illustrate the difference. A mixture of dyes has independent lifetime controls. Repeated NMR acquisitions measure instrument repeatability. A third example asks whether the positive-mixture model fits the observations at all.
+
+\input{sections/optical-eight}
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=.94\linewidth]{applications/measured-curves.pdf}
+\caption{Which decay traces can the instrument distinguish? Left, a mixture at the two independently measured lifetimes fits the higher-count fluorescence readings. Right, two populations fit the same three toluene ratios. One assigns zero signal to the slow region and the other assigns about 64.21\%. Symbols show measured ratios. Curves between observations are predictions.}\label{fig:measured}
+\end{figure}
+
+\subsection{What does one more NMR echo window reveal?}
+For toluene, a third measured window reduces the largest admissible slow signal from $70.01\%$ to $64.21\%$. Here slow means $T_2\ge1.758$ s and the fraction refers to peak-voltage response in the reference window. Nonnegative least squares assigns $21.15\%$ of signal to this region, a Tikhonov fit assigns $21.28\%$, and a two-rate fit assigns zero. All three match the bands. The continuum certificate bounds every compatible positive spectrum (Figure~\ref{fig:measured}).
+
+Huggins et al.\ recorded five technical repeats per hydrocarbon control \cite{huggins,arts}. Each reading averages 16 echoes. The reference starts at $0.05057$ s. The next three windows are translated by multiples of $\Delta=0.505689$ s, so $X=\exp(-\Delta/T_2)$ and the slow threshold is $X\ge3/4$. The measured ratios are $0.5880$, $0.3889$ and $0.2668$. Paired Student tests account for variation in the shared reference. A critical value of 6.5 with four degrees of freedom gives at least $95.37\%$ simultaneous coverage across four offsets in four controls under independent Gaussian repeat contrasts. The first two toluene bands already imply $\operatorname{Var}(X)\ge0.01034$. This establishes heterogeneity in the effective response. Identifying molecular environments requires independent physical evidence.
+
+\emph{Receiver-floor sensitivity.} A window at $9\Delta$ averages about $6.15$ mV. Including its repeat band literally gives an upper bound below $9.94\%$. Allowing an additional $11.5$ mV of late-response uncertainty restores it to about $64.21\%$. A useful next control is a receiver-baseline measurement at the same gain and pulse settings. The third-window result uses earlier readings. The archive also tests all nine candidate lags, inter-channel bias and the other three controls.
+
+\subsection{When do the observations call for a different model?}\label{sec:tablet}
+Shah et al.\ measured cumulative release from twelve tablets at 30, 60, 90 and 180 minutes \cite{shah,dip2}. Keep each tablet's four readings together. If $u$ and $v$ are its remaining fractions at 60 and 90 minutes, every static positive mixture has $v\ge u^{3/2}\ge3u/4-1/16$. Each tablet violates the second inequality even after allowing half a percentage point of rounding at both times. The smallest surviving discrepancy is $0.275$ percentage points.
+
+For population inference assume independent tablets and normal marginal errors. Four simultaneous Student intervals, including rounding in means and standard errors, have half-widths of $2.355$, $2.778$, $3.044$ and $2.586$ percentage points. The favorable band edges still violate $L_{30}^3\le U_{90}$. Restoring feasibility takes a common addition of $0.4167$ percentage points to all four half-widths. With boundedness and independence alone, a distribution-free 95\% calibration permits the full range $[0,1]$ for the two-tail fraction. The unique least-squares rate, $0.01573$ min$^{-1}$, has RMS error $2.41$ percentage points. The uncertainty and the observation model determine which interpretations the fit supports. Appendix~\ref{app:tablet} documents the $3.97\%$ upper bound under an imposed 3.2-point tolerance. The supplement applies a related model check to a PET product yield \cite{pet}.

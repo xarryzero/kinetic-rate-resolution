@@ -1,0 +1,95 @@
+\subsection{A transition across separated clusters on a consecutive time grid}
+\label{sec:multicenter}
+For readings at $j\tau$, $1\le j\le2r$, use the survival coordinate $X=e^{-\tau K}$.
+The following condition can be tested without assigning the reference rates to clusters.
+Take fixed $r$ and $0<a<b<1$, distinct reference nodes $x_1,\ldots,x_r\in[a,b]$ with
+$w_i>0$, $\sum_iw_i=1$, and an anchor $z\in[a,b]\setminus\{x_i\}$.
+Use $P=\prod_i(X-x_i)$, $R_i=P/(X-x_i)$, $\ell_i=R_i/P'(x_i)$,
+$S=\sum_i\ell_i(z)^2/w_i$, and $d=P(z)/\sqrt S$. All can vary along the sequence.
+The feasible probabilities on $[0,1]$ satisfy
+$|m_j-\sum_i w_i x_i^j|\le\eta\sigma_j$. Write
+\[
+ \epsilon=\max_i\frac{|d|}{\sqrt{w_i}|P'(x_i)|},\qquad
+ \Gamma=\eta/d^2,\qquad
+ C=\sum_{j=1}^{2r}\sigma_j\big|[X^j]P^2\big|.
+\]
+\begin{theorem}\label{thm:multicenter}
+Suppose $\epsilon\to0$, $\Gamma$ stays in a fixed compact subinterval of $(0,\infty)$,
+$0\le\sigma_j\le M$ and $\sigma_{2r}\ge c>0$.
+For all sufficiently small $\epsilon$, the largest feasible mass $A$ at $z$ equals the
+fixed-moment Christoffel value at the single box vertex
+$m_j^*=\sum_i w_i x_i^j+(-1)^j\eta\sigma_j$, $m_0^*=1$.
+Uniformly over these inputs,
+\[
+ \left|SA-\left(1+\frac1{\Gamma C}\right)^{-1}\right|\le C_0\epsilon ,
+\]
+where $C_0$ depends only on $r,a,b,M,c$ and the bounds on $\Gamma$.
+The unique extremal law is supported at $z$ and $r$ other distinct points in $(0,1)$.
+More precisely, for $\alpha=\Gamma C$,
+\[
+ SA=\frac{\alpha}{1+\alpha}
+ -\frac{2\alpha\Gamma}{(1+\alpha)^2}\sum_i\pi_i(z-x_i)C_i+O(\epsilon^2),
+ \quad
+ \pi_i=\frac{d^2}{w_i(z-x_i)^2 P'(x_i)^2},\quad
+ C_i=\sum_{j=1}^{2r}\sigma_j|[X^j]R_iP|.
+\]
+The $\pi_i$ are nonnegative and sum to one.
+\end{theorem}
+\begin{proof}
+Let $L_*(X^j)=m_j^*$ and let $G$ be the Gram matrix of $L_*(fg)$ in the basis
+$b=(\ell_i/\sqrt{w_i},P/d)$. On the reference law the matrix is
+$\operatorname{diag}(I_r,0)$. The perturbation acts on $f$ as
+$\eta\sum_{j\ge1}(-1)^j\sigma_j[X^j]f$. The coefficients of $R_i$ and $P$
+are bounded in terms of $r$, and all coefficients of $P^2$ alternate in sign.
+The perturbation of the upper-left block is therefore $O(\epsilon^2)$,
+its off-diagonal column is $O(\epsilon)$ and its bottom-right entry is exactly $\Gamma C$.
+Here $c\le C\le M4^r$, which gives $G\succ0$ and
+$G^{-1}=\operatorname{diag}(I_r,1/(\Gamma C))+O(\epsilon)$.
+The first $r$ entries of $u=b(z)/\sqrt S$ have norm one, and its last entry is one.
+Thus $u^\top G^{-1}u=1+1/(\Gamma C)+O(\epsilon)$.
+For the correction write $u=(v,1)$, $G=\left(\begin{smallmatrix}I+B&k\\k^\top&\alpha\end{smallmatrix}\right)$.
+The block inverse gives
+$u^\top G^{-1}u=1+1/\alpha-2v^\top k/\alpha+O(\epsilon^2)$ because
+$B=O(\epsilon^2)$ and $k=O(\epsilon)$. The degree-$2r-1$ polynomial $R_iP$
+has coefficient signs $(-1)^{j+1}$. Thus
+$k_i=-\Gamma d C_i/(\sqrt{w_i}P'(x_i))$, $v_i=d/((z-x_i)\sqrt{w_i}P'(x_i))$,
+and $v^\top k=-\Gamma\sum_i\pi_i(z-x_i)C_i$. Also $\pi_i=v_i^2$.
+Taking the reciprocal proves the stated expansion once attainment is established.
+
+It remains to justify that the vertex is feasible and optimal on the physical interval.
+The last entry of $G^{-1}u$ is bounded away from zero. The polynomial
+$b(X)^\top G^{-1}u$ can therefore be rescaled to a monic polynomial
+$Q=P+\sum_i O(\epsilon)R_i$. Its reproducing identity gives
+$L_*[(X-z)Qv]=0$ whenever $\deg v\le r-1$. Set $F=(X-z)Q$. If $F$ had a
+repeated real root or a conjugate nonreal pair, divide $F$ by the corresponding
+quadratic factor $g$. Then $L_*[F(F/g)]=0$, whereas $F(F/g)=g(F/g)^2$ is
+a nonzero sum of squares of polynomials of degree at most $r$.
+This contradicts $G\succ0$. All roots of $F$ are therefore real and simple.
+Monicity and bounded coefficients bound every root $y$ of $Q$ uniformly.
+At such a root $|P(y)|=O(\epsilon)$, hence $\min_i|y-x_i|=O(\epsilon^{1/r})$.
+In particular all nodes are in $(0,1)$ for small $\epsilon$.
+
+Let $l_y$ be the cardinal interpolation polynomials at the $r+1$ roots of $F$.
+Division by $F$ gives exact quadrature through degree $2r$, with weights
+$L_*(l_y)=L_*(l_y^2)>0$. The anchor weight is
+$L_*[(Q/Q(z))^2]=1/(S u^\top G^{-1}u)$ by the reproducing identity.
+Since all roots of $Q$ are positive, the coefficients of $Q^2$ strictly alternate.
+Thus the vertex maximizes the expectation of $(Q/Q(z))^2$ over the entire box.
+This square majorizes the point indicator, and the quadrature attains its bound.
+Equality forces support on the quadrature nodes and forces every nondegenerate
+band endpoint; interpolation fixes all the weights.
+\end{proof}
+This result allows one cluster to approach the anchor while other clusters stay at
+different macroscopic locations. The assumption $\epsilon\to0$ is quantitative and
+need not hold for an arbitrary placement of an anchor. The theorem concerns the
+specified transition scale on a consecutive time grid.
+
+\paragraph{Two separated pairs.}
+Take $x=(1/4,1/4+h,3/4,3/4+h)$, $w=(1,2,3,4)/10$, $z=1/4+h/2$,
+$\Gamma=1/16$ and $(\sigma_1,\ldots,\sigma_8)=(1,2,1,2,1,2,1,2)$.
+Here $\epsilon=O(h)$ by the product formulas. At $h=1/64$, the exact normalized
+mass $SA$ rounds to $0.689686488$, the leading term to $0.691356788$ and the
+corrected term to $0.689704726$. At $h=1/128$ the corresponding numbers are
+$0.685900931$, $0.686804748$ and $0.685905249$. The supplementary computation
+uses rational arithmetic, checks the four simple interior roots by Sturm's theorem
+and verifies the residual interval moment matrices independently.

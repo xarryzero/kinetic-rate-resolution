@@ -1,0 +1,105 @@
+\section{Computational certificates}
+\subsection{The nested example at finite scale}\label{app:nested-examples}
+\paragraph{A finite remainder certified on a full interval of scales.}
+For the example at $\eta=h^{10}/728$ the exact finite answer satisfies
+\begin{equation}\label{cl:intervalrate}
+ 2/5<A_h<2/5+h\qquad (0<h\le1/32).
+\end{equation}
+Here is a reproducible integer-polynomial certificate. Write $u=1/2$, $b=u/(1+h^2)$, $X=e^{-K}$, and let $m_0=1$ and
+\[
+ m_j=\frac{u^j}{3}\{1+(1+h^2)^{-2j}+(1+h)^{-j}\}+(-1)^j h^{10}/728,\quad 1\le j\le6.
+\]
+These are the moments at the alternating raw vertex. Set $G=(m_{i+j})_{0\le i,j\le3}$ and $v=(1,b,b^2,b^3)^\top$. The exact value is $\rho=1/(v^\top G^{-1}v)$. Indeed all leading minors of $G$ are positive. If $q$ is the polynomial with coefficients $\operatorname{adj}(G)v$, every coefficient of $q(-X)$ is positive and every coefficient of $q(1+X)$ is negative. Consequently $q$ has degree three, and its three roots, real and simple by the preceding rank-one quadrature construction, all lie in $(0,1)$. The square of $q/q(b)$ bounds the anchor indicator, its nonconstant coefficients have alternating signs, and its integral over the whole raw box is largest at this vertex. The residual quadrature gives equality.
+
+For mechanical verification, clear the common moment denominator $L=3\cdot64\cdot728(1+h^2)^{12}(1+h)^6$, put $W=8(1+h^2)^3$, and form
+\[
+ N=W^2\det(LG),\qquad E=L(Wv)^\top\operatorname{adj}(LG)(Wv).
+\]
+Then $\rho=N/E$. The code verifies all minor and coefficient signs, and positivity of $E$, $5N-2E$, and $(2+5h)E-5N$. For each integer polynomial it removes its initial power of $h$. If the remaining degree is $n$, the substitution $h=t/[32(1+t)]$, followed by multiplication by $(32(1+t))^n$, yields coefficients all of the required strict sign; the leading coefficient covers the right endpoint. Only integer sums and products are used. An independent nine-point check builds the alternating moment form as the reference measure plus $\eta(\delta_{-1}-\delta_0)$, evaluates the Lagrange kernel after adding the node $-1$, then applies a rank-one downdate at zero. It agrees in exact fractions with the direct Gram calculation. The values at $h=1/32,1/256,1/2048$ are $0.41670655,0.40208802,0.40026062$, respectively, rounded. The uniform interval certificate concerns this specified example.
+
+
+\subsection{Certified finite grids on the half-line}\label{sec:grid}
+Quadratic discretization estimates for semi-infinite optimization depend on the form of the constraints and discretization \cite{still}. A numerical optimum on a rate grid gives no upper bound for a fraction hidden between its nodes. We give an outward enlargement of the observation box, one-sided in every channel, with a bound independent of the ratio of the latest and earliest sampling times.
+
+In a finite cell $[u,v]$ replace an atom at $k$ by endpoint masses preserving its mean rate. For channel $i$ set $A_i=e^{-t_i u}$, $B_i=e^{-t_i v}$ and $Q_i=(A_i-B_i)/\log(A_i/B_i)$. The maximum increase in its reading is $d_i(u,v)=A_i-Q_i-Q_i\log(A_i/Q_i)$. It occurs where the exponential equals the logarithmic mean $Q_i$, by differentiation. On the terminal cell $[u,\infty]$ move mass to its finite left endpoint, giving $d_i(u,\infty)=A_i$. A convenient bound that avoids cancellation is
+\begin{equation}\label{eq:sqgap}
+ \tfrac12(\sqrt{A_i}-\sqrt{B_i})^2\le d_i(u,v)\le(\sqrt{A_i}-\sqrt{B_i})^2 .
+\end{equation}
+The midpoint gives the lower bound. For barycentric weights $p,q=1-p$, the physical exponential at the interpolated point is the weighted geometric mean of $A_i,B_i$. It lies between their weighted harmonic and arithmetic means. The difference of these latter means is $pq(A_i-B_i)^2/(pB_i+qA_i)$. It is bounded by the squared root difference since $pB_i+qA_i-pq(\sqrt{A_i}+\sqrt{B_i})^2=(q\sqrt{A_i}-p\sqrt{B_i})^2$. Reverse Young inequalities give related scalar bounds \cite{young}.
+
+For $N\ge2$ use the union of the finite knots
+\begin{equation}\label{eq:knots}
+ \left\{-\frac{2}{t_i}\log(j/N):j=1,\ldots,N,\ i=1,\ldots,n\right\}.
+\end{equation}
+Every channel increases under rounding by at most $N^{-2}$. There are at most $1+n(N-1)$ finite knots. Insert the finite endpoints of a union of closed target intervals, including singletons. Every target atom can now round onto target points. For a general closed target, also insert the minimum and maximum target points of each nonempty finite cell intersection, and the first target point in the terminal cell if present. Round a target atom between these target extrema, or to the first target point of the terminal cell. Other atoms can use the underlying cells. This adds at most two nodes per cell. For infinitely many gaps the input must supply these set extrema. A bounded risk in place of the indicator incurs an additional upper error bounded by its maximum oscillation on any cell, including the terminal cell; this error needs separate control.
+
+In this subsection $A=E$, $P(B,A)=\res_B(E)$, and $\bar P(B,\bar A)=\bar{\res}$ is the compactified value for $T=\bar A$. Write $p_G(B)$ for the mass LP over these finite physical rates with all original bands. Let $d_i$ be an upper bound on the largest channel error over all cells, including the terminal one. One can check the actual nodes instead of requiring exact placement of theoretical knots. Set $B^+=\prod_i[L_i,U_i+d_i]$.
+\begin{theorem}[A posteriori enclosure and exact-reading repair]\label{thm:bracket}
+Whenever the inner grid LP is feasible,
+\[
+ p_G(B)\le P(B,A)\le\bar P(B,\bar A)\le p_G(B^+).
+\]
+If $c+b^\top F(g)\ge{\bf1}_A(g)$ at every grid node, an upper bound on the continuous value is
+\begin{equation}\label{eq:dualgrid}
+ c+\sum_i(b_i^+U_i-b_i^-L_i+b_i^+d_i),\qquad b_i^\pm=\max(\pm b_i,0).
+\end{equation}
+If $y_0\in B$ and the $n+1$ points $y_0,y_0-R_i e_i$ belong to the grid moment polytope, where $R_i>0$ and $e_i$ are coordinate vectors, set $s=\sum_i d_i/R_i$. Then
+\[
+ p_G(B^+)/(1+s)\le p_G(B)\le p_G(B^+).
+\]
+A law giving this lower bound is constructible. Whenever $B\cap\operatorname{int}M\ne\varnothing$, fixed positive $R_i$ work on all sufficiently fine meshes \eqref{eq:knots}, including for an entirely exact moment vector. Thus the value gap is $O(N^{-2})$, with a coefficient depending on the data's position in moment space.
+\end{theorem}
+\begin{proof}
+Rounding a compact optimizer preserves or increases its reward and increases each reading by at most $d_i$. If infinity is rewarded, the physical target is unbounded and has a finite point in the terminal cell. This proves the sandwich. Integrating the grid majorant after rounding gives \eqref{eq:dualgrid}.
+
+Take an outer optimizer with readings $y'$. Set $\Delta=(y'-U)_+$ componentwise, so $y=y'-\Delta\in B$. For $s'=\sum_i\Delta_i/R_i>0$, $y_0-\Delta/s'$ is a convex combination of the repair corners. Mix a grid law representing it with the outer optimizer in proportions $s':1$. The readings become $(s'y_0+y)/(1+s')$ and the reward is at least the outer reward divided by $1+s'$. For $s'=0$ nothing needs repair. Finally $s'\le s$. In the interior case Theorem~\ref{thm:face} supplies a finite polytope around $y_0$. Approximate its vertices by grid laws: even the first-channel mesh becomes dense on each bounded rate interval. The resulting polytope still contains a smaller fixed neighborhood, including all repair corners.
+\end{proof}
+
+The grid size has a sharp worst-case order for this secant construction. A finite cell with error at most $N^{-2}$ spans at most $\sqrt{2}/N$ in each square-root survival coordinate by \eqref{eq:sqgap}; the terminal cell satisfies the same bound. Choose times with successive ratio greater than two. The disjoint physical intervals $[1/t_i,2/t_i]$ each traverse $e^{-1/2}-e^{-1}$ in their own square-root coordinate. Each requires at least $(e^{-1/2}-e^{-1})N/\sqrt2-2$ interior knots. Thus $\Omega(nN)$ knots are necessary in the worst case for this common secant grid.
+
+For fixed times a smallest cell count for prescribed local error tolerances is also obtainable. From each endpoint take the furthest next point satisfying every exact cellwise inequality; stop when the remaining tail can be collapsed within tolerance. Convexity makes the finite-cell errors nondecreasing under interval inclusion. Inductively, each greedy endpoint reaches at least as far as the corresponding point of any admissible mesh, between successive mandatory target endpoints. If the terminal collapse is infeasible, some channel's error limit at a diverging right endpoint exceeds its allowance, so a furthest finite endpoint exists.
+\subsection{Exact Hausdorff matrices on a commensurate grid}\label{matrix:hausdorff}
+Suppose $t_i=\tau j_i$ with positive integers $j_i$ and $N=\max j_i$. All intermediate powers are retained as free moments. For an interval $D=[a,b]$, $a<b$, write $v_s(x)=(1,x,\ldots,x^s)^\top$ and
+\[
+ H_{s,g}(y)_{ij}=L_y(x^{i+j}g(x)),\quad 0\le i,j\le s,\qquad L_y(x^j)=y_j.
+\]
+Let $\mathcal H_N(D)$ consist of all $y=(y_0,\ldots,y_N)$ satisfying positive semidefiniteness of the following blocks:
+\[
+\begin{array}{c|cc}
+N& (s,g)& (s,g)\\ \hline
+2d &(d,1)&(d-1,(x-a)(b-x))\\
+2d+1 &(d,x-a)&(d,b-x).
+\end{array}
+\]
+Omit a negative-size index. For a singleton use $\mathcal H_N(\{a\})=\{\alpha v_N(a):\alpha\ge0\}$. These are exactly the truncated moment vectors of positive finite measures on $D$. This is the classical Hausdorff criterion (Curto and Fialkow, \href{https://hjm.math.uzh.ch/v017n4/0603CURTO.pdf}{Theorem 4.1 and Remark 4.4}, the latter attributing the even criterion to Kre\u{\i}n and Nudel'man). The zero-mass case follows by continuity, or by separation using the nonnegative-polynomial factorization on a compact interval.
+
+\paragraph{Point formula with singular data.}
+For $H\succeq0$ set $d(H,w)=+\infty$ for $w=0$, $d(H,w)=0$ for $w\notin\operatorname{range} H$, and $d(H,w)=1/(w^\top H^\dagger w)$ otherwise. At $z\in I$,
+\[
+ A_B(z)=\max_{\substack{y\in\mathcal H_N(I),\,y_0=1\\L_i\le y_{j_i}\le U_i}}\ \
+ \min_{(s,g)}d\big(H_{s,g}(y),\sqrt{g(z)}v_s(z)\big).
+\]
+Indeed a law with this moment vector can allocate mass $p$ to the anchor precisely when $y-pv_N(z)$ is an interval moment vector (as a submeasure; at maximal $p$ the residual has no anchor atom). Each block becomes $H-pww^\top$. Testing a kernel direction yields the range requirement, and Cauchy--Schwarz on the range gives the stated reciprocal. This recovers the classical maximal point mass for fixed truncated moments, with both support localizers and all intermediate unmeasured powers visible. Equivalently maximize $p$ under the affine block constraints on the residual vector. One global Hankel inverse alone can give a false answer.
+
+\paragraph{Closed unions.}
+For $T=\bigcup_{k=1}^{h}D_k\subset I$ a finite union of closed intervals and isolated points, the answer is
+\[
+ \begin{gathered}\max\ \sum_{k=1}^h y^{(k)}_0,\qquad
+ y^{(k)}\in\mathcal H_N(D_k),\quad r\in\mathcal H_N(I),\quad
+ \\ y=r+\sum_k y^{(k)},\quad y_0=1,\quad L_i\le y_{j_i}\le U_i.\end{gathered}
+\]
+Assign the target part of any law to the sets, dividing overlaps by a measurable partition. Conversely each feasible solution yields representing measures on the indicated intervals. Their sum assigns at least the objective to $T$. The compact feasible moment problem attains its maximum. This argument also covers the empty target. It is a direct specialization of classical moment bounds, including \href{https://doi.org/10.1137/S1052623401399903}{Bertsimas and Popescu}. No arbitrary rounding of noncommensurate times to integer powers is justified by this formula.
+
+\subsection{Certificate for the tablet profile}\label{app:tablet}
+Write $L_t,U_t$ for the lower and upper bands at time $t$. In $X=e^{-30K}$ write $a=e^{-30(0.008)}$, $b=e^{-30(0.032)}$, $m=L_{30}$ and $v=U_{90}$. A candidate law puts mass $p$ at $a$ and the rest at $d$. Enforcing the two active powers gives
+\[
+ d=\frac{-a+\sqrt{(a+2m)^2-4(v-m^3)/(a-m)}}{2},\qquad
+ p=\frac{m-d}{a-d}.
+\]
+For $G(x)=(x-d)^2(x+2d)$, the polynomial $G/G(a)$ majorizes the two-tail indicator. Indeed $0<b<d<a<1$, the gap decreases before $d$ and increases after it, and $G(b)/G(a)=1.37272959\ldots>1$. Its linear coefficient is negative and its cubic coefficient positive. The witness saturates the correct box sides and has second and sixth powers $0.38411869\ldots$ and $0.05981127\ldots$, both strictly inside their bands. Thus the globally sharp maximum is
+\[
+ \boxed{\quad p=0.039701199121\ldots = 3.9701199121\ldots\%\quad}
+\]
+and the unique extremizer allocates its entire outlying fraction to the slow side. Strict inequality on the fast side rules out positive fast mass in an optimizer. This finding concerns the distribution that maximizes the specified joint tail. Other feasible fits may contain fast material. The allowance is a deterministic modeling choice; it does not have a replicate-level coverage interpretation. Independent finite-grid verification at $N=256$ encloses the maximum between $3.9647\%$ and $3.9860\%$ (rounded outward). A separate arithmetic certificate encloses the exact formula above.
+
+\input{sections/grid-example-details}

@@ -1,0 +1,36 @@
+{
+  "source_hashes": {
+    "cert/shah_reference.csv": "983f3841d73c403de1b58bc3911a634e69d8e9c4e5c4a1e5f6a5b6386ca9f6c3",
+    "applications/optical/gate_counts.csv": "1a26aa6033cb400f554097e8ad70700072c0d9bbe514ef94092dc4731904a98b",
+    "applications/nmr/echo_windows.csv": "1cbf98b9303dbae3317486006a891ae11de5ed2f2b37de9960dec210fd4e4b56"
+  },
+  "programs": [
+    "applications/design/benchmark.py",
+    "applications/design/certificate.py",
+    "applications/design/figure.py",
+    "applications/design/sensitivity.py",
+    "applications/optical/analyse.py",
+    "applications/optical/fit_comparison.py",
+    "applications/optical/sensitivity.py",
+    "applications/optical/gate_selection.py",
+    "applications/optical/certify.py",
+    "applications/nmr/analyse.py",
+    "applications/nmr/selection_sensitivity.py",
+    "applications/nmr/check_nmr.py",
+    "applications/tablet/tablet_calibration.py",
+    "applications/tablet/tablet_fits.py",
+    "applications/windows/windows.py",
+    "applications/windows/check_windows.py",
+    "applications/windows/reference_panel.py",
+    "applications/windows/window_figure.py",
+    "applications/transition8/benchmark.py",
+    "applications/transition8/nmr_control.py",
+    "applications/transition8/check.py",
+    "applications/transition8/figure.py",
+    "applications/priors/solve_priors.py",
+    "applications/priors/check_priors.py",
+    "applications/measured_figure.py",
+    "research/check_interval.py",
+    "research/check_minor_examples.py"
+  ]
+}

@@ -1,0 +1,327 @@
+{
+  "runtime": "3.12.14",
+  "system": "Windows",
+  "artifact_hashes": {
+    "cluster/nested_results.json": "3c6f42e9627918dd820cf9edcc8015c3d061fb87e5b98d95cb504744a8013380",
+    "cluster/nested_remainder.json": "9f68bfb2cd87fd62eea4f0e82433c413b68e5d77dee419d7db3f38009513fec0",
+    "cluster/vanishing_results.json": "7cf9c3ddc19a1d25f033a01e496c3033e6975aa16763a7b6961131bec5a7e7ed",
+    "matrix/multicenter_results.json": "d5728d08b6b1eb2e6faa468d3b007a3c19100993d083e64481ffa25c9db77799",
+    "irregular/contact-results.json": "5c2a85a82d7b8887a9e49ca038ed8e4d03d643bc7c1bf53cee6194fa869d2a19",
+    "cert/tablet.json": "c14783aa95786366868e5958aa5cef77458c5abdef52dc505fc69bb85a4e3c15",
+    "cert/tablet-exact.json": "52eca4dc2ae3b63778e6d74da757f139b05f1785ad7899015a142fc7efb49516",
+    "cert/resolution.pdf": "485bde6561991e9036d9cd48d62764ff5b71751275e0284f4758e6de2c1ee7de"
+  },
+  "smt_entries": [
+    "example_union",
+    "example_infinity",
+    "example_sparse",
+    "degree_three_missing_second_moment",
+    "empty_target_no_readings",
+    "nonempty_target_no_readings",
+    "infeasible_readings"
+  ],
+  "certificates": [
+    {
+      "name": "determinate-proof.json",
+      "status": "certified",
+      "mesh": 32,
+      "nodes": null,
+      "previous_bound_match": true,
+      "lower": 1.0,
+      "upper": 1.0,
+      "verified_separation": null
+    },
+    {
+      "name": "escape-proof.json",
+      "status": "certified",
+      "mesh": 32,
+      "nodes": 32,
+      "previous_bound_match": true,
+      "lower": 0.3994134897360704,
+      "upper": 0.40039100684261997,
+      "verified_separation": null
+    },
+    {
+      "name": "exact-128-proof.json",
+      "status": "certified",
+      "mesh": 128,
+      "nodes": 385,
+      "previous_bound_match": true,
+      "lower": 0.7349115583610162,
+      "upper": 0.7357005655010888,
+      "verified_separation": null
+    },
+    {
+      "name": "exact-16-proof.json",
+      "status": "certified",
+      "mesh": 16,
+      "nodes": 50,
+      "previous_bound_match": true,
+      "lower": 0.7341540129480189,
+      "upper": 0.7849951208749512,
+      "verified_separation": null
+    },
+    {
+      "name": "exact-64-proof.json",
+      "status": "certified",
+      "mesh": 64,
+      "nodes": 193,
+      "previous_bound_match": true,
+      "lower": 0.7348492536601282,
+      "upper": 0.7380065272455311,
+      "verified_separation": null
+    },
+    {
+      "name": "exact-proof.json",
+      "status": "certified",
+      "mesh": 32,
+      "nodes": 98,
+      "previous_bound_match": true,
+      "lower": 0.734706476964151,
+      "upper": 0.7473518288545904,
+      "verified_separation": null
+    },
+    {
+      "name": "infeasible-proof.json",
+      "status": "infeasible",
+      "mesh": 32,
+      "nodes": null,
+      "previous_bound_match": true,
+      "lower": null,
+      "upper": null,
+      "verified_separation": "997419260718147304000921872559653866698139566392399391645151345505250918177754279493433350789363999575495798029/10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "name": "tablet-proof.json",
+      "status": "certified",
+      "mesh": 256,
+      "nodes": 988,
+      "previous_bound_match": true,
+      "lower": 0.03964751988770695,
+      "upper": 0.0398596813288568,
+      "verified_separation": null
+    },
+    {
+      "name": "union-128-proof.json",
+      "status": "certified",
+      "mesh": 128,
+      "nodes": 385,
+      "previous_bound_match": true,
+      "lower": 0.806321151586526,
+      "upper": 0.8071101587269266,
+      "verified_separation": null
+    },
+    {
+      "name": "union-16-proof.json",
+      "status": "certified",
+      "mesh": 16,
+      "nodes": 50,
+      "previous_bound_match": true,
+      "lower": 0.8060340625207666,
+      "upper": 0.8446497053981805,
+      "verified_separation": null
+    },
+    {
+      "name": "union-64-proof.json",
+      "status": "certified",
+      "mesh": 64,
+      "nodes": 193,
+      "previous_bound_match": true,
+      "lower": 0.8062863242941817,
+      "upper": 0.8094435978962653,
+      "verified_separation": null
+    },
+    {
+      "name": "union-proof.json",
+      "status": "certified",
+      "mesh": 32,
+      "nodes": 98,
+      "previous_bound_match": true,
+      "lower": 0.8062323260668887,
+      "upper": 0.818877677957328,
+      "verified_separation": null
+    }
+  ],
+  "wall_seconds": [
+    {
+      "command": "cluster/check_nested.py",
+      "seconds": 0.133
+    },
+    {
+      "command": "cluster/check_remainder.py",
+      "seconds": 0.438
+    },
+    {
+      "command": "cluster/check_vanishing.py",
+      "seconds": 0.101
+    },
+    {
+      "command": "matrix/check_multicenter.py",
+      "seconds": 0.113
+    },
+    {
+      "command": "irregular/verify_contacts.py",
+      "seconds": 1.27
+    },
+    {
+      "command": "cert/tablet_input.py",
+      "seconds": 0.09
+    },
+    {
+      "command": "cert/tablet_exact.py",
+      "seconds": 0.111
+    },
+    {
+      "command": "cert/make_figure.py",
+      "seconds": 0.264
+    },
+    {
+      "command": "matrix/reproduce.py --smt",
+      "seconds": 0.49
+    },
+    {
+      "command": "cert/check_certificate.py cert/determinate-proof.json",
+      "seconds": 0.105
+    },
+    {
+      "command": "cert/resolve.py cert/determinate.json --mesh 32 --output fresh.json",
+      "seconds": 0.958
+    },
+    {
+      "command": "cert/check_certificate.py fresh.json",
+      "seconds": 0.102
+    },
+    {
+      "command": "cert/check_certificate.py cert/escape-proof.json",
+      "seconds": 0.125
+    },
+    {
+      "command": "cert/resolve.py cert/escape.json --mesh 32 --output fresh.json",
+      "seconds": 1.052
+    },
+    {
+      "command": "cert/check_certificate.py fresh.json",
+      "seconds": 0.13
+    },
+    {
+      "command": "cert/check_certificate.py cert/exact-128-proof.json",
+      "seconds": 0.791
+    },
+    {
+      "command": "cert/resolve.py cert/exact.json --mesh 128 --output fresh.json",
+      "seconds": 2.353
+    },
+    {
+      "command": "cert/check_certificate.py fresh.json",
+      "seconds": 1.124
+    },
+    {
+      "command": "cert/check_certificate.py cert/exact-16-proof.json",
+      "seconds": 0.235
+    },
+    {
+      "command": "cert/resolve.py cert/exact.json --mesh 16 --output fresh.json",
+      "seconds": 1.215
+    },
+    {
+      "command": "cert/check_certificate.py fresh.json",
+      "seconds": 0.179
+    },
+    {
+      "command": "cert/check_certificate.py cert/exact-64-proof.json",
+      "seconds": 0.478
+    },
+    {
+      "command": "cert/resolve.py cert/exact.json --mesh 64 --output fresh.json",
+      "seconds": 1.717
+    },
+    {
+      "command": "cert/check_certificate.py fresh.json",
+      "seconds": 0.476
+    },
+    {
+      "command": "cert/check_certificate.py cert/exact-proof.json",
+      "seconds": 0.297
+    },
+    {
+      "command": "cert/resolve.py cert/exact.json --mesh 32 --output fresh.json",
+      "seconds": 1.336
+    },
+    {
+      "command": "cert/check_certificate.py fresh.json",
+      "seconds": 0.279
+    },
+    {
+      "command": "cert/check_certificate.py cert/infeasible-proof.json",
+      "seconds": 0.2
+    },
+    {
+      "command": "cert/resolve.py cert/infeasible.json --mesh 32 --output fresh.json",
+      "seconds": 1.235
+    },
+    {
+      "command": "cert/check_certificate.py fresh.json",
+      "seconds": 0.183
+    },
+    {
+      "command": "cert/check_certificate.py cert/tablet-proof.json",
+      "seconds": 2.53
+    },
+    {
+      "command": "cert/resolve.py cert/tablet.json --mesh 256 --output fresh.json",
+      "seconds": 5.361
+    },
+    {
+      "command": "cert/check_certificate.py fresh.json",
+      "seconds": 2.602
+    },
+    {
+      "command": "cert/check_certificate.py cert/union-128-proof.json",
+      "seconds": 0.873
+    },
+    {
+      "command": "cert/resolve.py cert/union.json --mesh 128 --output fresh.json",
+      "seconds": 2.447
+    },
+    {
+      "command": "cert/check_certificate.py fresh.json",
+      "seconds": 0.816
+    },
+    {
+      "command": "cert/check_certificate.py cert/union-16-proof.json",
+      "seconds": 0.185
+    },
+    {
+      "command": "cert/resolve.py cert/union.json --mesh 16 --output fresh.json",
+      "seconds": 1.158
+    },
+    {
+      "command": "cert/check_certificate.py fresh.json",
+      "seconds": 0.241
+    },
+    {
+      "command": "cert/check_certificate.py cert/union-64-proof.json",
+      "seconds": 0.536
+    },
+    {
+      "command": "cert/resolve.py cert/union.json --mesh 64 --output fresh.json",
+      "seconds": 1.736
+    },
+    {
+      "command": "cert/check_certificate.py fresh.json",
+      "seconds": 0.429
+    },
+    {
+      "command": "cert/check_certificate.py cert/union-proof.json",
+      "seconds": 0.278
+    },
+    {
+      "command": "cert/resolve.py cert/union.json --mesh 32 --output fresh.json",
+      "seconds": 1.312
+    },
+    {
+      "command": "cert/check_certificate.py fresh.json",
+      "seconds": 0.267
+    }
+  ]
+}

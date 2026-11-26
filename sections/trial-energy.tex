@@ -1,0 +1,29 @@
+\begin{proposition}[Normalized trial energy]\label{lem:trial-energy}
+Let $\|v\|=1$, $e=(v,1)$ and $G_0=\operatorname{diag}(I,\xi)$ with $\xi>0$.
+On $e^\top u=1$, the minimum of $u^\top G_0u$ is $f(\xi)=\xi/(1+\xi)$,
+attained at $u_0=(\xi v,1)/(1+\xi)$.
+For a symmetric $G$, suppose on $e^\perp$ that
+$h^\top Gh\ge c\|h\|^2$, $c>0$, and
+$|h^\top Gu_0|\le\delta\|h\|$. Then
+\[
+ u_0^\top Gu_0-\delta^2/c
+ \ \le\ \min_{e^\top u=1} u^\top G u
+ \ \le\ u_0^\top G u_0 .
+\]
+\end{proposition}
+\begin{proof}
+Write $u=u_0+h$. Since $G_0u_0=f(\xi)e$, the cross term for $G_0$ vanishes.
+For $G$ the change in energy is at least $c\|h\|^2-2\delta\|h\|\ge-\delta^2/c$;
+the trial value gives the upper bound. Coercivity on the constraint subspace
+gives attainment in finite dimension.
+\end{proof}
+For a uniformly positive $\xi$ bounded above, write
+$G-G_0=\left(\begin{smallmatrix} B&k\\ k^\top&0\end{smallmatrix}\right)$.
+If $B=O(\epsilon^2)$ and $k=O(\epsilon)$, then $c$ stays positive,
+$\delta=O(\epsilon)$, and the trial energy gives
+\[
+ \min_{e^\top u=1} u^\top G u
+ =f(\xi)+\frac{2\xi}{(1+\xi)^2}v^\top k+O(\epsilon^2).
+\]
+The evaluation of $v^\top k$ in the proof for consecutive readings determines
+the sign and magnitude of the correction.

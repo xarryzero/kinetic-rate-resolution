@@ -1,0 +1,250 @@
+{
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "median_proposal_and_proof_seconds": 0.013309900183230639,
+  "rows": [
+    {
+      "sign": -1,
+      "bins": 100,
+      "lower": 0.715503218034,
+      "upper": 0.7155369614755914,
+      "median_check_seconds": 0.0029000001959502697,
+      "fits": {
+        "NNLS": {
+          "window_fraction": 0.0,
+          "max_residual": 1.1102230246251565e-14,
+          "seconds": 0.00021709967404603958,
+          "support": 5
+        },
+        "Tikhonov": {
+          "window_fraction": 0.19842079814250796,
+          "max_residual": 0.001087203665233849,
+          "seconds": 0.04541469970718026,
+          "support": 86
+        },
+        "Two rates": {
+          "window_fraction": 0.0,
+          "max_residual": 0.000867148943118401,
+          "seconds": 0.14468460017815232,
+          "support": 2
+        }
+      }
+    },
+    {
+      "sign": -1,
+      "bins": 200,
+      "lower": 0.715503218034,
+      "upper": 0.7155369614755914,
+      "median_check_seconds": 0.0029000001959502697,
+      "fits": {
+        "NNLS": {
+          "window_fraction": 0.0,
+          "max_residual": 8.548717289613705e-15,
+          "seconds": 0.00017199991270899773,
+          "support": 5
+        },
+        "Tikhonov": {
+          "window_fraction": 0.19033896391828423,
+          "max_residual": 0.0012448747352617473,
+          "seconds": 0.16641779989004135,
+          "support": 176
+        },
+        "Two rates": {
+          "window_fraction": 0.0,
+          "max_residual": 0.000867148943118401,
+          "seconds": 0.17408289993181825,
+          "support": 2
+        }
+      }
+    },
+    {
+      "sign": -1,
+      "bins": 400,
+      "lower": 0.715503218034,
+      "upper": 0.7155369614755914,
+      "median_check_seconds": 0.0029000001959502697,
+      "fits": {
+        "NNLS": {
+          "window_fraction": 0.0,
+          "max_residual": 1.1324274851176597e-14,
+          "seconds": 0.00030999956652522087,
+          "support": 5
+        },
+        "Tikhonov": {
+          "window_fraction": 0.18649790866707697,
+          "max_residual": 0.0014294778822041554,
+          "seconds": 1.0039568999782205,
+          "support": 359
+        },
+        "Two rates": {
+          "window_fraction": 0.0,
+          "max_residual": 0.000867148943118401,
+          "seconds": 0.12849240005016327,
+          "support": 2
+        }
+      }
+    },
+    {
+      "sign": 0,
+      "bins": 100,
+      "lower": 0.721369700041,
+      "upper": 0.721408379427165,
+      "median_check_seconds": 0.0013477997854351997,
+      "fits": {
+        "NNLS": {
+          "window_fraction": 0.0,
+          "max_residual": 1.0547118733938987e-14,
+          "seconds": 0.00021820003166794777,
+          "support": 2
+        },
+        "Tikhonov": {
+          "window_fraction": 0.19861894479136694,
+          "max_residual": 0.0012240328256922506,
+          "seconds": 0.024062799755483866,
+          "support": 89
+        },
+        "Two rates": {
+          "window_fraction": 0.0,
+          "max_residual": 5.551115123125783e-17,
+          "seconds": 0.09875569958239794,
+          "support": 2
+        }
+      }
+    },
+    {
+      "sign": 0,
+      "bins": 200,
+      "lower": 0.721369700041,
+      "upper": 0.721408379427165,
+      "median_check_seconds": 0.0013477997854351997,
+      "fits": {
+        "NNLS": {
+          "window_fraction": 0.0,
+          "max_residual": 1.0436096431476471e-14,
+          "seconds": 0.00039379997178912163,
+          "support": 2
+        },
+        "Tikhonov": {
+          "window_fraction": 0.19056755085213964,
+          "max_residual": 0.0013724778719511888,
+          "seconds": 0.11666239984333515,
+          "support": 182
+        },
+        "Two rates": {
+          "window_fraction": 0.0,
+          "max_residual": 5.551115123125783e-17,
+          "seconds": 0.09421039978042245,
+          "support": 2
+        }
+      }
+    },
+    {
+      "sign": 0,
+      "bins": 400,
+      "lower": 0.721369700041,
+      "upper": 0.721408379427165,
+      "median_check_seconds": 0.0013477997854351997,
+      "fits": {
+        "NNLS": {
+          "window_fraction": 0.0,
+          "max_residual": 1.0325074129013956e-14,
+          "seconds": 0.0008654999546706676,
+          "support": 2
+        },
+        "Tikhonov": {
+          "window_fraction": 0.18672689759305028,
+          "max_residual": 0.0015410814990658162,
+          "seconds": 0.6804815996438265,
+          "support": 370
+        },
+        "Two rates": {
+          "window_fraction": 0.0,
+          "max_residual": 5.551115123125783e-17,
+          "seconds": 0.09541429998353124,
+          "support": 2
+        }
+      }
+    },
+    {
+      "sign": 1,
+      "bins": 100,
+      "lower": 0.700924898256,
+      "upper": 0.7009662565419662,
+      "median_check_seconds": 0.0016664001159369946,
+      "fits": {
+        "NNLS": {
+          "window_fraction": 0.0,
+          "max_residual": 0.0008658986510153843,
+          "seconds": 0.0002268003299832344,
+          "support": 4
+        },
+        "Tikhonov": {
+          "window_fraction": 0.19759517397937515,
+          "max_residual": 0.001742785036025929,
+          "seconds": 0.02225799998268485,
+          "support": 94
+        },
+        "Two rates": {
+          "window_fraction": 0.0,
+          "max_residual": 0.000864228229437658,
+          "seconds": 0.11963630001991987,
+          "support": 2
+        }
+      }
+    },
+    {
+      "sign": 1,
+      "bins": 200,
+      "lower": 0.700924898256,
+      "upper": 0.7009662565419662,
+      "median_check_seconds": 0.0016664001159369946,
+      "fits": {
+        "NNLS": {
+          "window_fraction": 0.0,
+          "max_residual": 0.0008648671557552334,
+          "seconds": 0.0003969999961555004,
+          "support": 4
+        },
+        "Tikhonov": {
+          "window_fraction": 0.18979355037054574,
+          "max_residual": 0.0017806405610820142,
+          "seconds": 0.1250471998937428,
+          "support": 189
+        },
+        "Two rates": {
+          "window_fraction": 0.0,
+          "max_residual": 0.000864228229437658,
+          "seconds": 0.10609999997541308,
+          "support": 2
+        }
+      }
+    },
+    {
+      "sign": 1,
+      "bins": 400,
+      "lower": 0.700924898256,
+      "upper": 0.7009662565419662,
+      "median_check_seconds": 0.0016664001159369946,
+      "fits": {
+        "NNLS": {
+          "window_fraction": 0.0,
+          "max_residual": 0.000864173626421938,
+          "seconds": 0.0007102000527083874,
+          "support": 4
+        },
+        "Tikhonov": {
+          "window_fraction": 0.18605553023693905,
+          "max_residual": 0.0018797200989190133,
+          "seconds": 0.7038666997104883,
+          "support": 380
+        },
+        "Two rates": {
+          "window_fraction": 0.0,
+          "max_residual": 0.000864228229437658,
+          "seconds": 0.10755200032144785,
+          "support": 2
+        }
+      }
+    }
+  ]
+}

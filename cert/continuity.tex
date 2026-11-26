@@ -1,0 +1,11 @@
+\section{Relation to single-rate and common-scale limits}\label{sec:earlier}
+The preceding finite-error results contain no reference law. A reference is needed to describe a particular trajectory of boxes as the tolerance shrinks. Two such regimes explain how the asymptotic and finite questions are related. Detailed derivations for these previously obtained regimes are included with the archived companion manuscript.
+
+First let the $r$ scaled nodes be fixed and distinct, with physical displacements $h z_i$, fixed weights $w_i$, and anchor $h z$. For degree $j<r$ denote the monic orthogonal polynomials of $\sum_iw_i\delta_{z_i}$ by $\pi_j$ and their squared norms by $H_j$. Use $\pi_r(x)=\prod_i(x-z_i)$, $H_r=0$. For $\eta/h^{2d}\to\gamma\in(0,\infty)$, $1\le d\le r$, the limiting anchor mass is
+\[
+ \left(\sum_{j<d}\frac{\pi_j(z)^2}{H_j}+
+       \frac{\pi_d(z)^2}{H_d+\gamma C_{*,2d}}\right)^{-1},
+\]
+where $C_{*,2d}$ is the design coefficient of Theorem~\ref{cl:nested} computed using $2d$ rows. In the corresponding truncated moment experiment only the largest squared norm changes. The equation is the Christoffel variational principle for that Gram matrix \cite{simon}. Adjacent critical levels have matching endpoints, and a root of $\pi_d$ suppresses the transition at that level. The product-of-gaps result in the main text recovers the finest common-scale profile and quantifies its finite-scale error, while permitting unequal gap powers. It does not by itself reprove all coarser common-scale plateaux.
+
+Second, if every band contains the single curve $e^{-k_0t}$, the exact maximum above a faster threshold $b>k_0$ is attained by $p\delta_b+(1-p)\delta_q$ with $q\le k_0$. This follows by conditional Jensen after transforming to one earlier power of one later survival reading and intersecting the allowed intervals for $q$. This smaller two-atom count uses the common feasible curve. For general convex losses near an exposed single rate the earlier analysis also treats non-indicator risks. If the exposing cost has order $r$ locally and $1\le p<r$, a local split contributes order $\eta^{p/r}$ to the $p$th transport cost, while an escaping mass at cap $H$ contributes order $\eta H^p$. Their crossover and the least-squares change of loss scale concern a different observable from an interval population fraction.

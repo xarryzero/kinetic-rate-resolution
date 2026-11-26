@@ -1,0 +1,146 @@
+{
+  "example_union": {
+    "sturm": {
+      "lower": "1/2",
+      "upper": "1/2",
+      "exact": true,
+      "raw_readings": {
+        "1": "1/2",
+        "2": "9/32"
+      },
+      "active_upper": [
+        2
+      ],
+      "active_lower": [
+        1
+      ]
+    },
+    "real_arithmetic": {
+      "status": "certified",
+      "lower": "1/2",
+      "upper": "1/2",
+      "degree": 2,
+      "measurements": 2,
+      "solver": "5.4.1",
+      "witness": [
+        {
+          "coordinate": "(/ 1.0 4.0)",
+          "weight": "(/ 1.0 4.0)"
+        },
+        {
+          "coordinate": "(/ 1.0 2.0)",
+          "weight": "(/ 1.0 2.0)"
+        },
+        {
+          "coordinate": "(/ 3.0 4.0)",
+          "weight": "(/ 1.0 4.0)"
+        }
+      ]
+    }
+  },
+  "example_infinity": {
+    "sturm": {
+      "lower": "2/5",
+      "upper": "2/5",
+      "exact": true,
+      "raw_readings": {
+        "1": "1/2",
+        "2": "2/5"
+      },
+      "active_upper": [
+        1
+      ],
+      "active_lower": [
+        2
+      ]
+    },
+    "real_arithmetic": {
+      "status": "certified",
+      "lower": "2/5",
+      "upper": "2/5",
+      "degree": 2,
+      "measurements": 2,
+      "solver": "5.4.1",
+      "witness": [
+        {
+          "coordinate": "0.0",
+          "weight": "(/ 3.0 10.0)"
+        },
+        {
+          "coordinate": "(/ 1.0 2.0)",
+          "weight": "(/ 2.0 5.0)"
+        },
+        {
+          "coordinate": "1.0",
+          "weight": "(/ 3.0 10.0)"
+        }
+      ]
+    }
+  },
+  "example_sparse": {
+    "sturm": {
+      "lower": "3/7",
+      "upper": "3/7",
+      "exact": true,
+      "raw_readings": {
+        "1": "4/7",
+        "2": "72/175",
+        "4": "276/875",
+        "5": "1318/4375"
+      },
+      "active_upper": [
+        1,
+        4
+      ],
+      "active_lower": [
+        2,
+        5
+      ]
+    }
+  },
+  "degree_three_missing_second_moment": {
+    "status": "certified",
+    "lower": "1",
+    "upper": "1",
+    "degree": 3,
+    "measurements": 2,
+    "solver": "5.4.1",
+    "witness": [
+      {
+        "coordinate": "(/ 1.0 2.0)",
+        "weight": "1.0"
+      }
+    ]
+  },
+  "empty_target_no_readings": {
+    "status": "certified",
+    "lower": "0",
+    "upper": "0",
+    "degree": 0,
+    "measurements": 0,
+    "solver": "5.4.1",
+    "witness": [
+      {
+        "coordinate": "0.0",
+        "weight": "1.0"
+      }
+    ]
+  },
+  "nonempty_target_no_readings": {
+    "status": "certified",
+    "lower": "1",
+    "upper": "1",
+    "degree": 0,
+    "measurements": 0,
+    "solver": "5.4.1",
+    "witness": [
+      {
+        "coordinate": "1.0",
+        "weight": "1.0"
+      }
+    ]
+  },
+  "infeasible_readings": {
+    "status": "infeasible"
+  }
+}

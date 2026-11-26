@@ -1,0 +1,23 @@
+\begin{proposition}[Agreement under the survival-coordinate transformation]
+\label{lem:coordinates}
+Take $2r$ consecutive times $j\tau$ in the interior single-cluster regime, with fixed positive
+widths $\sigma_j$. Let $a=e^{-\tau k_*}$ and $g=\tau a$. Subscripts $K$ and $X$ distinguish
+quantities in rate and survival coordinates. Then
+\[
+ S_X=S_K(1+O(H)),\qquad
+ d_X^2=g^{2r}d_K^2(1+O(H)),\qquad
+ \frac{\eta C_X}{d_X^2}=\frac{\eta C_K}{d_K^2}(1+O(H)).
+\]
+The constants are uniform over all relative gap sizes and positive weights.\end{proposition}
+\begin{proof}
+Each nonzero difference in $X=e^{-\tau K}$ is $-g$ times the corresponding difference
+in $K$, up to relative error $O(H)$ by the mean-value theorem.
+Substituting into each Lagrange ratio and each positive term of the harmonic formula
+for $d^{-2}$ proves the first two identities. The consecutive divided-difference row gives
+$C_K=\tau^{-2r}\sum_{j=1}^{2r}\sigma_j\binom{2r}{j}a^{-j}$.
+In survival coordinates the monic annihilating polynomial has roots $a+O(H)$,
+so $C_X=\sum_{j=1}^{2r}\sigma_j\binom{2r}{j}a^{2r-j}+O(H)=g^{2r}C_K+O(H)$.
+Positivity of $C_K$ gives the last identity.
+Finally, if $z_X$ and $x_{i,X}$ denote the survival anchor and reference nodes, then
+$\epsilon=\max_i |z_X-x_{i,X}|\sqrt{\pi_i}\le\max_i|z_X-x_{i,X}|=O(H)$.
+Thus both normalized transition predictions agree to the accuracy of the physical-rate law.\end{proof}

@@ -1,0 +1,28 @@
+{
+  "h_interval": "0 < h <= 1/32",
+  "positive_leading_minors": [
+    1,
+    1,
+    1,
+    1
+  ],
+  "coeff_signs_q_of_minus_x": [
+    1,
+    1,
+    1,
+    1
+  ],
+  "coeff_signs_q_of_one_plus_x": [
+    -1,
+    -1,
+    -1,
+    -1
+  ],
+  "mass_lower": "2/5",
+  "mass_upper": "2/5+h",
+  "degrees": [
+    148,
+    150,
+    150
+  ]
+}

@@ -1,0 +1,16 @@
+\subsection{An exact finite expression for a closed target}\label{sec:universal}
+On $\bar D$, put $h_B(b)=\sum_i(b_i^+U_i-b_i^-L_i)$. For every feasible box and nonempty compact target $T$, both extrema below are attained:
+\begin{equation}\label{eq:univ}
+\begin{split}
+ \bar P={}&\max_{\substack{w_j\ge0,\ \sum w_j=1,\ k_j\in\bar D\\
+                         \sum w_j F(k_j)\in B}}
+             \sum_{j=1}^{n+1}w_j{\bf1}_T(k_j)\\
+ ={}&\min_{c,b}\{c+h_B(b): c+b^\top F(k)\ge{\bf1}_T(k)
+                              \ \text{for all }k\in\bar D\}.
+\end{split}
+\end{equation}
+For the empty target use zero. For a physical target set $T=\bar A$ and apply Theorem~\ref{thm:face}. Matching values certify global optimality. Positive masses lie at contacts and every row with $b_i\ne0$ is fixed at its indicated box endpoint. Theorem~\ref{irregular:support} sharpens the count for interval unions. A monotonicity-interval test below uses target extrema and the critical points of an exponential sum. Equality tests on arbitrary real input may require an exact comparison oracle.
+
+Finite positive cubature gives at most $n+2$ atoms preserving the moments and mass of an optimizer \cite{didio}. Maximizing the reward again among its weights at fixed moments is a finite linear program with at most $n+1$ independent equalities. A basic optimum uses at most $n+1$ atoms. The hypograph of the greatest reward at a fixed moment is closed convex by compactness and upper semicontinuity. When $B$ meets $\operatorname{int}M$, its relative interior does too. The finite-dimensional convex sum rule for the negative of this value and the box indicator gives an optimal affine majorant at an optimizing moment, with the appropriate signed band endpoints. Testing on point masses gives the dual in \eqref{eq:univ}. Interior duality and finite cubature are classical moment tools \cite{bp,didio}.
+
+At boundary contact use the exposing contrast $h\ge0$ from Theorem~\ref{thm:face}, oriented so its maximal box expectation is zero. In $x=e^{-K}$ coordinates use only its active measured powers and the constant. At each positive zero of $h$, interpolate $V$ with value $\mathbf1_T$ and derivatives zero through one less than the order of the zero. If zero is a contact impose only its value there. These conditions have full row rank by the Chebyshev zero count: choose the constant and the requisite number of active powers; a zero at the origin removes the constant. Near a positive contact in $T$, $V-1=O(h)$. Near a contact outside $T$, closedness makes the indicator zero and $V=O(h)$. At an origin contact the lowest nonconstant power used by $V$ is at least the smallest active power of $h$, giving the same bound. Elsewhere away from contacts $h$ is bounded below. Thus $V+Ch$ majorizes the indicator for large $C$. Its measured coefficients then have the same signs as those of $h$. Their maximizing box endpoints are fixed by the unique feasible law, on whose support $V+Ch$ equals the reward. This proves dual attainment also at the boundary. For comparison, exact first and second moments of a point mass at an interior survival coordinate $a$ determine that law, yet the continuous reward $|x-a|$ cannot have a differentiable touching majorant at zero value. General continuous risks need not share indicator dual attainment on the boundary.

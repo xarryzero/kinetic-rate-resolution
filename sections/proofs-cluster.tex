@@ -1,0 +1,122 @@
+\section{Proofs of the transition laws}\label{app:cluster}
+\noindent The first proof constructs a physical distribution that hides the predicted fraction at the query, then constructs an upper bound from the measured exponential channels. The second proof exploits consecutive observations to identify the exact extremizer and bound the signed correction. The quadratic estimate below is common to both arguments.
+\input{sections/energy-details}
+\subsection{A cluster of physical rates}
+Use the notation of Section~\ref{cl:section} and abbreviate $M=2r$, $\Gamma=\eta/d^2$, so $\xi=\Gamma C$.
+\begin{proof}[Proof of Theorem~\ref{cl:nested}]
+Use centered physical displacement $x$, $\phi_j(x)=g_j e^{-t_jx}$, and $L_0 f=\sum_i w_i f(x_i)$. The linear program
+\[
+ \max u_M:\quad \left|g_j\sum_{m=1}^{M}(-t_j)^m u_m/m!\right|\le\sigma_j,\quad 1\le j\le n
+\]
+has value $C$. The dual minimizes $\sum_j\sigma_j|c_j|$ subject to the corresponding moment equalities for coefficients of degrees 1 to $M$. A basic solution uses at most $M$ nonzero coefficients and fewer cannot annihilate degrees $1,\ldots,M-1$ by Vandermonde invertibility. For each $M$-subset the coefficients are the top Lagrange divided-difference row, including time zero for normalization. This gives precisely the displayed formula. Fix one maximizing vector $u^*$.
+
+For $\theta\in[1/2,1]$, put $u=\theta u^*$, and define a perturbed functional $L$ on polynomials through degree $M$ by $L(1)=1$, $L(x^m)=L_0(x^m)+\eta u_m$ for $m>0$. In the degree-$r$ basis
+\[
+ \ell_1/\sqrt{w_1},\ldots,\ell_r/\sqrt{w_r},\ P/d ,
+\]
+the evaluation vector at $z$ is $\sqrt S\,e$, where $e=(\ell_1(z)/\sqrt{w_1S},\ldots,\ell_r(z)/\sqrt{w_r S},1)$ has norm $\sqrt2$. The Gram matrix of $L$ is
+\[
+ G=\operatorname{diag}\big(1,\ldots,1,\eta u_M/d^2\big)+O(H)
+\]
+in operator norm. Indeed, $|d/(\sqrt{w_i}P'(x_i))|=|z-x_i|\,|\ell_i(z)|/\sqrt{w_i S}\le 2H$. After multiplying each of the first $r$ basis elements by $d$, its coefficients are therefore $O(H)$; the coefficients of the monic polynomial $P$ are bounded, and all but its top coefficient are $O(H)$. In the top Gram entry the perturbation of $P^2$ hence gives $\eta(u_M+O(H))$. The unperturbed Gram form has diagonal $(1,\ldots,1,0)$. All estimates stay uniform if a reference weight tends to zero at an arbitrary speed.
+
+The matrix $G$ is uniformly positive definite. Proposition~\ref{lem:trial-energy} identifies the leading constrained energy in this normalized basis. The least $L(q^2)$ subject to $q(z)=\sqrt S$ is $\rho_0=(e^\top G^{-1}e)^{-1}=(1+d^2/(\eta u_M))^{-1}+O(H)$. Thus the least square cost at value one is $\rho=\rho_0/S$. The coefficients of the minimizer $q$ normalized at $\sqrt S$ are $\rho_0 G^{-1}e$. They are bounded and their last entry $b$ is bounded away from zero, since the last entry of $G^{-1}e$ is $d^2/(\eta u_M)+O(H)$ and $\rho_0$ is bounded below. The monic normalization $Q=(d/b)q$ satisfies
+\[
+ Q(x)=P(x)+\sum_i O(H)\prod_{j\ne i}(x-x_j),\qquad Q(z)=D/b .
+\]
+After rescaling by $H$, the factors $y-x_j/H$ have bounded coefficients and each multiple of a degree-$(r-1)$ product has prefactor $O(H)/H=O(1)$. Thus $H^{-r}Q(Hy)$ has bounded coefficients and all roots obey $|x|\le C_1 H$ by the monic root bound, independent of the smallest pairwise gap.
+
+There is a physical quadrature $\mu$ for $L$ consisting of mass $\rho$ at the anchor and positive weights at the $r$ distinct real roots of $Q$. In fact $L'=L-\rho\operatorname{ev}_z$ has a positive semidefinite degree-$r$ Gram form with kernel spanned by $Q$. Since $Q(z)=D/b\ne0$, the residual nodes exclude the anchor. The restriction to degree $<r$ is positive definite. In this smaller polynomial space, multiplication by $x$ modulo $Q$ is self-adjoint since $L'(Qp)=0$ for $\deg p\le r$. The constant vector is cyclic, hence its spectral measure has $r$ distinct real nodes and positive weights. Polynomial division recovers all residual moments up to $2r$. The roots obey the preceding bound, so the physical rates are interior for small $H$.
+
+To check the actual readings, interpolate $\phi_j$ by a polynomial $p_j$ of degree $M-1$ at each $x_i$ doubly. On the supports of both laws the Hermite remainder is
+\[
+ \phi_j(x)-p_j(x)=P(x)^2\left(\phi_j^{(M)}(0)/M!+O(H)\right).
+\]
+Uniformity, including arbitrarily close nodes, follows from the divided-difference mean-value formula. The coefficients of $p_j$ are $\phi_j^{(m)}(0)/m!+O(H)$, $0\le m<M$, by its Newton divided-difference representation. The remainder is zero on the reference support and $L(P^2)=\eta(u_M+O(H))$. Consequently
+\[
+ \int\phi_j\,d\mu-L_0\phi_j=
+ \eta\sum_{m=1}^{M}\frac{\phi_j^{(m)}(0)}{m!}u_m+O(\eta H).
+\]
+This estimate is proportional to the allowed error even when $D^2$ is much smaller than $H^{2r}$. Choosing $\theta=1-KH$ with $K$ larger than the uniform remainder constant divided by $\min_j\sigma_j$ enforces all bands. This gives the lower bound.
+
+For the upper bound use the uncontracted vector and the resulting $Q$. Fix a minimizing subset $I$ and write the roots of $Q$ as $a_1,\ldots,a_r$. In the span of $1,\{\phi_j:j\in I\}$ choose $\Psi$ to vanish doubly at the roots and to have $\Psi^{(M)}(0)/M!=1$. This system has a unique bounded solution for small $H$. To verify uniformity, impose the first $M$ homogeneous equations as consecutive Newton divided differences of orders $0,\ldots,M-1$ on the list $a_1,a_1,\ldots,a_r,a_r$. Each row differs by $O(H)$ from the derivative row at zero divided by its factorial. The limiting augmented matrix is an invertible exponential Vandermonde matrix. Its last inverse column gives the coefficients with weighted absolute sum $C$ over measured rows, so the finite sum is $C+O(H)$. The Hermite remainder gives $\Psi(x)=Q(x)^2(1+O(H))$ uniformly at the reference points and anchor. In particular $\Psi(z)>0$. A nonzero linear combination of $M+1$ exponentials, including the constant, has at most $M$ real zeros counted with multiplicity, by repeated Rolle differentiation after division by a nonvanishing exponential. Its $r$ double zeros exhaust the count. Thus $\Psi$ is globally nonnegative, also by continuity at an infinite rate. The quotient $\Psi/\Psi(z)$ majorizes the anchor indicator.
+
+Integrating that majorant bounds $A$ by $\{(1+O(H))L_0 Q^2+\eta(C+O(H))\}/\{Q(z)^2(1+O(H))\}$. Since $Q$ has $O(H)$ roots, $L(Q^2)=L_0 Q^2+\eta(C+O(H))$. Moreover $L(Q^2)/Q(z)^2=\rho$, while $\eta/Q(z)^2=\Gamma b^2/S=O(1/S)$ and $\rho=O(1/S)$. This gives $A\le\rho+O(H/S)$ and proves \eqref{cl:formula}.
+\end{proof}
+
+\begin{corollary}[Exact finite vertex on a controlling subgrid]\label{cl:corner}
+Under Theorem~\ref{cl:nested}, put $M=2r$. If $n=M$ then for all sufficiently small $H$ the exact optimizer on the half-line is unique, has $r+1$ atoms, and reaches the lower sides at odd-numbered times and the upper sides at even-numbered times in increasing order. With more rows, the same conclusion on a minimizing $M$-subset applies if the unique moment perturbation saturating its alternating vertex lies strictly inside every unused linearized band.
+\end{corollary}
+\begin{proof}
+Let $B_{jm}=\phi_j^{(m)}(0)/m!$ on the selected square subset and $v_j=\sigma_j\operatorname{sign}(c_j)$ for its nonzero top divided-difference coefficients $c_j$. Then $u^*=B^{-1}v$ has $u^*_M=C$. For $u$ in a fixed small ball around $u^*$ the preceding Gram estimates, quadrature and raw error bounds hold uniformly, since $u_M$ stays positive. For each fixed configuration the quadrature depends continuously on $u$: its distinct simple roots vary continuously, and its weights solve an invertible Vandermonde system. Thus its vector of raw deviations divided by $\eta$, denoted $T(u)$, is continuous and satisfies $T(u)=Bu+O(H)$ uniformly. The map $u\mapsto u+B^{-1}(v-T(u))$ takes the closed ball of radius $K H$ around $u^*$ into itself for fixed sufficiently large $K$. Brouwer's theorem gives an exact solution $T(u)=v$. The other bands, when present, follow from their strict slack.
+
+Use the exponential certificate $\Psi$ interpolated at the $r$ roots for this very quadrature. Its coefficients on the selected readings have the limiting signs of $c_j$, all nonzero. Hence its integral is largest at the alternating vertex. The constructed quadrature attains this bound. Equality forces this same vertex and support only at the anchor and the $r$ roots, since $\Psi$ is strictly positive off its specified zeros. Their weights are unique by the Chebyshev property. The sign pattern follows from $M$ even and the order of the selected times.
+\end{proof}
+
+
+\subsection{Consecutive readings and separated centers}
+In the following proof $\Gamma=\eta/d^2$, $\alpha=\Gamma C=\xi$, $M=M_1$ bounds the widths, and $|d|/(\sqrt{w_i}|P'(x_i)|)=|z-x_i|\sqrt{\pi_i}$.
+\begin{proof}[Proof of Theorem~\ref{thm:multicenter}]
+Let $L_*(X^j)=m_j^*$ and let $G$ be the Gram matrix of $L_*(fg)$ in the basis
+$b=(\ell_i/\sqrt{w_i},P/d)$. On the reference law the matrix is
+$\operatorname{diag}(I_r,0)$. The perturbation acts on $f$ as
+$\eta\sum_{j\ge1}(-1)^j\sigma_j[X^j]f$. The coefficients of $R_i$ and $P$
+are bounded in terms of $r$, and all coefficients of $P^2$ alternate in sign.
+The perturbation of the upper-left block is therefore $O(\epsilon^2)$,
+its off-diagonal column is $O(\epsilon)$ and its bottom-right entry is exactly $\Gamma C$.
+Here $c\le C\le M4^r$, which gives $G\succ0$ and
+$G^{-1}=\operatorname{diag}(I_r,1/(\Gamma C))+O(\epsilon)$.
+The first $r$ entries of $u=b(z)/\sqrt S$ have norm one, and its last entry is one.
+Thus $u^\top G^{-1}u=1+1/(\Gamma C)+O(\epsilon)$.
+For the correction write $u=(v,1)$, $G=\left(\begin{smallmatrix}I+B&k\\k^\top&\alpha\end{smallmatrix}\right)$.
+Proposition~\ref{lem:trial-energy} applied to $G$ gives the normalized constrained minimum $f(\alpha)+2\alpha v^\top k/(1+\alpha)^2+O(\epsilon^2)$. The degree-$2r-1$ polynomial $R_iP$
+has coefficient signs $(-1)^{j+1}$. Thus
+$k_i=-\Gamma d C_i/(\sqrt{w_i}P'(x_i))$, $v_i=d/((z-x_i)\sqrt{w_i}P'(x_i))$,
+and $v^\top k=-\Gamma\sum_i\pi_i(z-x_i)C_i$. Also $\pi_i=v_i^2$.
+Substitution and $\Gamma=\alpha/C$ give \eqref{eq:correction} once attainment is established.
+
+It remains to justify that the vertex is feasible and optimal on the physical interval.
+The last entry of $G^{-1}u$ is bounded away from zero. The polynomial
+$b(X)^\top G^{-1}u$ can therefore be rescaled to a monic polynomial
+$Q=P+\sum_i O(\epsilon)R_i$. Its reproducing identity gives
+$L_*[(X-z)Qv]=0$ whenever $\deg v\le r-1$. Set $F=(X-z)Q$. If $F$ had a
+repeated real root or a conjugate nonreal pair, divide $F$ by the corresponding
+quadratic factor $g$. Then $L_*[F(F/g)]=0$, whereas $F(F/g)=g(F/g)^2$ is
+a nonzero sum of squares of polynomials of degree at most $r$.
+This contradicts $G\succ0$. All roots of $F$ are therefore real and simple.
+In fact, writing $Q=P+\sum_i a_i R_i$, every real root $y$ satisfies
+$\min_i|y-x_i|\le\sum_i|a_i|$. For a nonreference root divide $Q(y)=0$
+by $P(y)$ and use $1\le\sum_i |a_i|/|y-x_i|$; at a reference root the
+bound holds directly. Thus each node lies within $O(\epsilon)$ of a reference
+node, uniformly in the gaps, and is in $(0,1)$ for small $\epsilon$.
+
+Let $l_y$ be the cardinal interpolation polynomials at the $r+1$ roots of $F$.
+Division by $F$ gives exact quadrature through degree $2r$, with weights
+$L_*(l_y)=L_*(l_y^2)>0$. The anchor weight is
+$L_*[(Q/Q(z))^2]=1/(S u^\top G^{-1}u)$ by the reproducing identity.
+Since all roots of $Q$ are positive, the coefficients of $Q^2$ strictly alternate.
+Thus the vertex maximizes the expectation of $(Q/Q(z))^2$ over the entire box.
+This square majorizes the point indicator, and the quadrature attains its bound.
+Equality forces support on the quadrature nodes and forces every nondegenerate
+band endpoint; interpolation fixes all the weights.
+\end{proof}
+
+\paragraph{Exact remainder for two readings.}
+For $r=1$ write $x$ for the reference survival, $s=z-x\ne0$,
+$e_j=\eta\sigma_j$, $\alpha=(e_2+2xe_1)/s^2=\xi$ and $\beta=e_1/s$.
+When $|\beta|\le1/4$, $\beta^2<\alpha$, and $z$ and
+$y=x-s(\alpha+\beta)/(1+\beta)$ lie in $(0,1]$, the optimal mass is
+$p=(\alpha-\beta^2)/(1+\alpha+2\beta)$. Indeed,
+$p\delta_z+(1-p)\delta_y$ has moments $x-e_1,x^2+e_2$ and meets the
+upper certificate $(X-y)^2/(z-y)^2$. Substitution gives the exact remainder
+\[
+ p-\left[f(\alpha)-\frac{2\alpha\beta}{(1+\alpha)^2}\right]
+ =-\frac{\beta^2(\alpha-1)^2}{(1+\alpha)^2(1+\alpha+2\beta)} .
+\]
+The linear approximation bounds the exact mass from above, with
+error at most $2\beta^2$. At $\alpha=1$ it is exact throughout this regime.
+Under the compact design bounds of Theorem~\ref{thm:multicenter},
+$|\beta|\le |s|\,(\sup\xi)M_1/c$ and both physical nodes lie in $(0,1)$
+for sufficiently small $|s|$, uniformly in the admissible widths.
+
+\input{sections/coordinate-agreement}

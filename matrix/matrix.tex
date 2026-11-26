@@ -1,0 +1,41 @@
+\section{Exact Hausdorff matrices and certified computation}\label{matrix:hausdorff}
+Suppose $t_i=\tau j_i$ with positive integers $j_i$ and $N=\max j_i$. All intermediate powers are retained as free moments. For an interval $D=[a,b]$, $a<b$, write $v_s(x)=(1,x,\ldots,x^s)^\top$ and
+\[
+ H_{s,g}(y)_{ij}=L_y(x^{i+j}g(x)),\quad 0\le i,j\le s,\qquad L_y(x^j)=y_j.
+\]
+Let $\mathcal H_N(D)$ consist of all $y=(y_0,\ldots,y_N)$ satisfying positive semidefiniteness of the following blocks:
+\[
+\begin{array}{c|cc}
+N& (s,g)& (s,g)\\ \hline
+2d &(d,1)&(d-1,(x-a)(b-x))\\
+2d+1 &(d,x-a)&(d,b-x).
+\end{array}
+\]
+Omit a negative-size index. For a singleton use $\mathcal H_N(\{a\})=\{\alpha v_N(a):\alpha\ge0\}$. These are exactly the truncated moment vectors of positive finite measures on $D$. This is the classical Hausdorff criterion (Curto and Fialkow, \href{https://hjm.math.uzh.ch/v017n4/0603CURTO.pdf}{Theorem 4.1 and Remark 4.4}, the latter attributing the even criterion to Kre\u{\i}n and Nudel'man). The zero-mass case follows by continuity, or by separation using the nonnegative-polynomial factorization on a compact interval.
+
+\paragraph{Point formula with singular data.}
+For $H\succeq0$ set $d(H,w)=+\infty$ for $w=0$, $d(H,w)=0$ for $w\notin\operatorname{range} H$, and $d(H,w)=1/(w^\top H^\dagger w)$ otherwise. At $z\in I$,
+\[
+ A_B(z)=\max_{\substack{y\in\mathcal H_N(I),\,y_0=1\\L_i\le y_{j_i}\le U_i}}\ \
+ \min_{(s,g)}d\big(H_{s,g}(y),\sqrt{g(z)}v_s(z)\big).
+\]
+Indeed a law with this moment vector can allocate mass $p$ to the anchor precisely when $y-pv_N(z)$ is an interval moment vector (as a submeasure; at maximal $p$ the residual has no anchor atom). Each block becomes $H-pww^\top$. Testing a kernel direction yields the range requirement, and Cauchy--Schwarz on the range gives the stated reciprocal. This recovers the classical maximal point mass for fixed truncated moments, with both support localizers and all intermediate unmeasured powers visible. Equivalently maximize $p$ under the affine block constraints on the residual vector. One global Hankel inverse alone can give a false answer.
+
+\paragraph{Closed unions.}
+For $T=\bigcup_{k=1}^{h}D_k\subset I$ a finite union of closed intervals and isolated points, the answer is
+\[
+ \max\ \sum_{k=1}^h y^{(k)}_0,\qquad
+ y^{(k)}\in\mathcal H_N(D_k),\quad r\in\mathcal H_N(I),\quad
+ y=r+\sum_k y^{(k)},\quad y_0=1,\quad L_i\le y_{j_i}\le U_i.
+\]
+Assign the target part of any law to the sets, dividing overlaps by a measurable partition. Conversely each feasible solution yields representing measures on the indicated intervals. Their sum assigns at least the objective to $T$. The compact feasible moment problem attains its maximum. This argument also covers the empty target. It is a direct specialization of classical moment bounds, including \href{https://doi.org/10.1137/S1052623401399903}{Bertsimas and Popescu}. No arbitrary rounding of noncommensurate times to integer powers is justified by this formula.
+
+\paragraph{Checks in exact arithmetic.}
+For $I=[0,1]$, exact first and second moments $1/2,2/5$, and $z=1/2$, the ordinary Gram bound equals one. The interval localizer gives $(1/2-2/5)/(1/4)=2/5$. It is attained by masses $3/10,2/5,3/10$ at $0,1/2,1$. In physical finite rates this supremum is approached but cannot be attained. A disconnected-target example has bands $1/2\le y_1\le51/100$, $27/100\le y_2\le9/32$ and target $[0,1/4]\cup[3/4,1]$. The sharp mass is $1/2$, by the certificate $16(x-1/2)^2$ and masses $1/4,1/2,1/4$ at $1/4,1/2,3/4$. The supplied generic solver uses exact rational-polynomial feasibility with singular semidefinite blocks allowed. It returns certified dyadic brackets and, on request, recovers an algebraic atomic lower witness independently from the block computation. Finite time limits can leave a decision unresolved. Principal-minor encoding grows exponentially in block dimension, so the decisive parameter for this implementation is the largest integer power after common-unit reduction.
+
+A sparse-time example on $[1/5,1]$ uses powers $(1,2,4,5)$, anchor $2/5$,
+and masses $(1,3,1,2)/7$ at $(1,2,3,5)/5$. Take these readings as the upper,
+lower, upper and lower bounds, respectively, widening each band by $1/100$ on the
+other side. The certificate $(6250/37)(x-1/5)(1-x)(x-3/5)^2(x+5/6)$ has
+zero cubic coefficient, equals one at the anchor, and gives the exact value $3/7$.
+All four nodes are necessary.

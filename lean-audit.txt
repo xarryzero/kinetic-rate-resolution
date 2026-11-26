@@ -1,0 +1,466 @@
+Phase 6 independent Lean source and axiom audit
+Toolchain specification: leanprover/lean4:v4.19.0
+Mode: reuse verified dependency build
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+Lake version 5.0.0-6caaee8 (Lean version 4.19.0)
+Dependency mathlib c44e0c8ee63ca166450922a373c7409c5d26b00b (tracked checkout clean)
+Dependency plausible 77e08eddc486491d7b9e470926b3dbe50319451a (tracked checkout clean)
+Dependency LeanSearchClient 25078369972d295301f5a1e53c3e5850cf6d9d4c (tracked checkout clean)
+Dependency importGraph e6a9f0f5ee3ccf7443a0070f92b62f8db12ae82b (tracked checkout clean)
+Dependency proofwidgets c4919189477c3221e6a204008998b0d724f49904 (tracked checkout clean)
+Dependency aesop 5d50b08dedd7d69b3d9b3176e0d58a23af228884 (tracked checkout clean)
+Dependency Qq fa4f7f15d97591a9cf3aa7724ba371c7fc6dda02 (tracked checkout clean)
+Dependency batteries f5d04a9c4973d401c8c92500711518f7c656f034 (tracked checkout clean)
+Dependency Cli 02dbd02bc00ec4916e99b04b2245b30200e200d0 (tracked checkout clean)
+Rebuilding local source imports: Acceptance3, BoundarySigns, CompleteFirst, CompleteSecond, CompleteThird, ExponentialZeros, NodalRecovery, PhysicalBasis, PhysicalLaw, RealNodes, T1, T2, T2Bounds, T2Gram, T2Primal, T3
+
+baseline/lean/Transverse.lean SHA256 d31abb8b352ab19d5e11e0e81c0876aafacc9ae28a6bf88c91e8744cb3f3d8cb
+Command: lake env lean -DwarningAsError=true baseline/lean/Transverse.lean
+'Transverse.regular_majorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transverse.drift_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transverse.moving_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transverse.two_cut_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transverse.optimal_vertex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transverse.one_shoulder_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. 6 theorem declarations checked.
+
+baseline/lean/CollisionProfiles.lean SHA256 bb38aace16764b98675e8a5177b035001d8970ebabb71efdedb86ca029fdb4f4
+Command: lake env lean -DwarningAsError=true baseline/lean/CollisionProfiles.lean
+'CollisionProfiles.diagonal_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollisionProfiles.extremal_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollisionProfiles.extremal_attains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollisionProfiles.midpoint_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollisionProfiles.midpoint_attains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollisionProfiles.gap_interval_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollisionProfiles.gap_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. 7 theorem declarations checked.
+
+baseline/lean/DesignTail.lean SHA256 92c3f24db9386d35ebebc0ec9511dc14108c77a1243aab80f56dca4e50144963
+Command: lake env lean -DwarningAsError=true baseline/lean/DesignTail.lean
+'DesignTail.gap_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DesignTail.gap_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DesignTail.gap_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DesignTail.majorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DesignTail.probability_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DesignTail.pair_necessity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DesignTail.common_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DesignTail.reverse_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DesignTail.all_bands_sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DesignTail.power_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DesignTail.power_physical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DesignTail.arbitrary_law_replacement' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. 12 theorem declarations checked.
+
+cert/GridCertificate.lean SHA256 8013a0f99e115a64f762af215767380ca3ef1374bb34a99ad15674b064632478
+Command: lake env lean -DwarningAsError=true cert/GridCertificate.lean
+'GridCertificate.convex_exponential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridCertificate.exponential_chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridCertificate.repair_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridCertificate.signed_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. 4 theorem declarations checked.
+
+irregular/ExpZeros.lean SHA256 908e8a7c56b1f03c4aa5888eec4d7810bcb72f2954d6c0beee00787668d0b26c
+Command: lake env lean -DwarningAsError=true irregular/ExpZeros.lean
+'ExpZeros.rolle_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExpZeros.derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExpZeros.distinct_zero_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExpZeros.rolle_tagged' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExpZeros.hermite_zero_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. 5 theorem declarations checked.
+
+cluster/ExponentialZeros.lean SHA256 604b941bb4f5d89dfc5e95337aaaa99c488bb826efae68d77696e8335c1ade9d
+Command: lake env lean -DwarningAsError=true cluster/ExponentialZeros.lean
+'ExponentialZeros.rolle_nodes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExponentialZeros.remove_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExponentialZeros.normalized_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExponentialZeros.no_full_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExponentialZeros.card_simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExponentialZeros.simple_and_double' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExponentialZeros.contacts_exhaust' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExponentialZeros.global_majorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. 8 theorem declarations checked.
+
+matrix/PointGram.lean SHA256 1b3c160c1a3cfa4af8b0bbb64ed0ca573e42e25cbc324bc94251e42957cb97ec
+Command: lake env lean -DwarningAsError=true matrix/PointGram.lean
+'PointGram.rankOneThreshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. 1 theorem declarations checked.
+
+matrix/AnchorEnergy.lean SHA256 a4706e262ffe6ff6baab82732f25bdb17a6f043d17bda97527fccd238acee60d
+Command: lake env lean -DwarningAsError=true matrix/AnchorEnergy.lean
+'AnchorEnergy.anchorSquareIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnchorEnergy.sharpAnchorEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnchorEnergy.trialInfimumBracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnchorEnergy.signedCorrectionError' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. 4 theorem declarations checked.
+
+formal/T1.lean SHA256 7702f60916a0540feb7dbb7a10cd93af9140aae2be25d3394a0bc580bfbe5770
+Command: lake env lean -DwarningAsError=true formal/T1.lean
+'T1.channel_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.channel_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.weak_duality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.matching_certifies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.hull_representation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.compact_hull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.compact_body' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.moments_mem_body' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.infeasibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.atoms_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.atoms_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.body_realized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.marked_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.law_marked_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.physical_reward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.physical_attainment_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.boundary_hull_representation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.top_fiber_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.marked_realized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.compact_primal_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.physical_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.interior_mem_of_mem_interior_closure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.lowerPhysical_closure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.lowerPhysical_realized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.interior_physical_approximation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.box_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.split_linear_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.interior_support_functional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.cost_of_separating_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.interior_dual_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.atoms_pad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.interior_finite_error_resolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.exponential_unisolvence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.positive_power_unisolvence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.positive_power_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.compact_power_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.compact_power_unisolvence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.body_has_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.boundary_exposing_contrast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.power_contact_finset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.linear_form_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.active_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.active_coordinate_equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.finite_contact_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.strict_cons_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.boundary_common_nodes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.boundary_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.boundary_physical_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.marked_upper_of_global_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.approximate_support_functional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.approximate_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.compact_primal_eq_dual_infimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.bound_le_of_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.boundary_dual_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.dual_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.repeated_rolle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.exp_confluent_unisolvence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.firstEqual_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.firstEqual_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.firstEqual_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.localOrder_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.hermiteRows_bijective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.mem_jetConditions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.expJet_vanish_of_monomials' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.bundled_jet_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.total_jet_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.prescribed_jet_interpolation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.first_jet_taylor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.jet_order_compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.expCombination_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.expCombination_derivatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.exists_nonzero_jet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.local_exponential_fit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.powerCombination_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.power_at_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.power_at_origin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.extend_exp_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.fromLog_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.positive_power_fit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.origin_power_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.power_cons_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.compact_contact_fit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.compact_barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.lift_active_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T1.boundary_local_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. 85 theorem declarations checked.
+
+formal/T2.lean SHA256 2e323ca6a4bbd4383dab38b284c363d1c2dc98826c5e25a13eb9c6ae430009ec
+Command: lake env lean -DwarningAsError=true formal/T2.lean
+'T2.slope_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2.annihilator_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2.gapScale_eq_harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2.harmonic_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2.coupling_square_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2.recover_supremum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2.local_rolle_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2.local_iterated_rolle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2.local_double_rolle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2.poly_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2.top_derivative_monic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2.hermite_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2.hermiteTerm_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2.hermiteTerm_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2.exists_hermite_interpolant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2.exponential_hermite_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2.lower_derivative_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2.chain_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2.hermite_coeff_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2.top_interpolate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2.design_row_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2.design_row_construct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2.design_all_channels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2.design_isGreatest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2.expJet_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2.dual_pointwise_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2.dual_global_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2.solve_nearby' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2.matrix_perturb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2.inverseJet_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2.baseJet_stability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2.baseCoeff_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2.baseJet_baseCoeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2.exponential_columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2.moving_contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2.moving_dual_synthesis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2.weighted_cost_stability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2.uniform_global_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2.nodal_square_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2.reading_surrogate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2.eval_by_raw_moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2.polynomial_moment_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2.raw_reading_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2.maximizing_jet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2.contracted_raw_feasible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2.physical_atomic_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. 46 theorem declarations checked.
+
+formal/T3.lean SHA256 67d4a63584289044efd730bf225de24b2eff7ae60e2268b2adbf7576702f7839
+Command: lake env lean -DwarningAsError=true formal/T3.lean
+'T3.signedRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T3.vertexRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T3.integratedPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T3.vertexPolynomialBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T3.majorantContact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T3.squareContacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T3.signAtSucc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T3.rootProductSigned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T3.rootPolyAppend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T3.rootPolyDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T3.finiteContactDetermination' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T3.rootPolyZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T3.squarePolyEval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T3.squarePolyDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T3.squarePolyStrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T3.polyIntegrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T3.uniqueOptimizerFromVertex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T3.christoffelFromQuadrature' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T3.perturbationRootLocation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T3.perturbationRootInterior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T3.rootCoeffBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T3.rootProdFactors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T3.monicFactorList' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T3.signedRootProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T3.signedPerturbationNeg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T3.priceNeg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T3.physicalSignedBlocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T3.factorSeparation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T3.normalizationPositive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T3.normalizedGeometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T3.rawBlockBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T3.weightedBlockEstimates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T3.topPrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T3.uniformGammaBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T3.signedPerturbationScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T3.LstarMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T3.LstarScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T3.referenceProducts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T3.normalizedGram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T3.blockSizeBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T3.rowSumBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T3.blockFormBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T3.normalizedCoercivity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T3.blockFormAddLeft' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T3.blockFormAddRight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T3.trialIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T3.trialRadius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T3.trialCorrection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T3.minEnergyRemainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T3.uniformVariationalResolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T3.improvingPointDistance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T3.monicRecoveryBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T3.monicRecoveryIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T3.uniformRecoveryWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T3.blockSclLeft' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T3.blockSclRight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T3.blockSymmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T3.coordinateGramSym' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T3.coordinateGramDiagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T3.sizeZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T3.attainedReproducer' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. 61 theorem declarations checked.
+
+formal/TwoReadings.lean SHA256 1c84a5376d64b8905c0678d71fd7f10e8618a110174b666f9135c69421ec687c
+Command: lake env lean -DwarningAsError=true formal/TwoReadings.lean
+'TwoReadings.oneRateHankel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoReadings.rawUniformOneRate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoReadings.equalitySupport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoReadings.pairDetermination' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoReadings.uniformOneRate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoReadings.attainedPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoReadings.exactOneRate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoReadings.pairIntegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoReadings.pairProbability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoReadings.pairAnchor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoReadings.pairSupport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoReadings.contactBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. 12 theorem declarations checked.
+
+formal/NodalRecovery.lean SHA256 4d05d3c5bc4d68a3716d0a6773872dc693605d58f7640a1dd061371bacad098e
+Command: lake env lean -DwarningAsError=true formal/NodalRecovery.lean
+'NodalRecovery.exactQuadrature' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NodalRecovery.positiveRecovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. 2 theorem declarations checked.
+
+formal/RealNodes.lean SHA256 79bfc49bfc2a49cbd6e97334464f9df7021ee93138178328773566ab1416a975
+Command: lake env lean -DwarningAsError=true formal/RealNodes.lean
+'RealNodes.hankelQuadrature' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RealNodes.hankelNonsingular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RealNodes.inverseReproduces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RealNodes.anchoredRecovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RealNodes.generateQuadrature' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RealNodes.splitsSimple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RealNodes.noQuadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. 7 theorem declarations checked.
+
+formal/PhysicalBasis.lean SHA256 133d00cc65160a86989ef8543c096f78e0aeee3a38217e7a7b7cfc77f1ac107e
+Command: lake env lean -DwarningAsError=true formal/PhysicalBasis.lean
+'PhysicalBasis.positiveSquares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalBasis.monicPerturbation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalBasis.evaluationCoordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalBasis.gramCoordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalBasis.monomials' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalBasis.cardinalIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalBasis.spanThroughDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. 7 theorem declarations checked.
+
+formal/PhysicalLaw.lean SHA256 5bcd348932c2fd0e9bc0019693adfbb848d688ef8a49edb8ea364ff61b9c8e3c
+Command: lake env lean -DwarningAsError=true formal/PhysicalLaw.lean
+'PhysicalLaw.fromQuadrature' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. 1 theorem declarations checked.
+
+formal/Acceptance3.lean SHA256 06be31444ea6ce4de07b0259e6de88c9cb45f521054269c280335b6433cea99b
+Command: lake env lean -DwarningAsError=true formal/Acceptance3.lean
+'Acceptance3.fullOfRecovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Acceptance3.christoffelAtAnchor' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. 2 theorem declarations checked.
+
+formal/CompleteThird.lean SHA256 53cad7f8a0e6f245084743454558ca669e65e203fa4e1c5c7f92a5e65743f744
+Command: lake env lean -DwarningAsError=true formal/CompleteThird.lean
+'CompleteThird.realization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompleteThird.paperTheorem3' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. 2 theorem declarations checked.
+
+formal/T2Nonvacuity.lean SHA256 e256a1e2e21b5e826608b1f7c1a3c6a4ae3c0a27efe19226c7a82ce43fe38688
+Command: lake env lean -DwarningAsError=true formal/T2Nonvacuity.lean
+'T2Nonvacuity.realized' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. 1 theorem declarations checked.
+
+formal/PaperCore.lean SHA256 124c7e91cb482c89895959a288eea6f8c2e778b0fae3ac2f9bfc221ac1f89955
+Command: lake env lean -DwarningAsError=true formal/PaperCore.lean
+'PaperCore.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. 1 theorem declarations checked.
+
+formal/BoundarySigns.lean SHA256 af2b54517605a5eb67c4af6b4ff67dafa11d0b8524517b5d191f4a989d03dd2a
+Command: lake env lean -DwarningAsError=true formal/BoundarySigns.lean
+'BoundarySigns.coordinateMinimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundarySigns.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. 2 theorem declarations checked.
+
+formal/CompleteFirst.lean SHA256 80607e9669c906d643cf52065f6ee64c372dd2ddb3f2a6ea19038ac3b826cc1f
+Command: lake env lean -DwarningAsError=true formal/CompleteFirst.lean
+'CompleteFirst.paperTheorem1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompleteFirst.normalizedWeights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompleteFirst.atomicReward' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. 3 theorem declarations checked.
+
+formal/T2Primal.lean SHA256 513d757652de434cf5ed5c64cb1c2b2130e2893a34eb32b1654c4b15f2254f9b
+Command: lake env lean -DwarningAsError=true formal/T2Primal.lean
+'T2Primal.recoverFinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2Primal.cardinalIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2Primal.span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2Primal.evalCombination' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2Primal.gramCombination' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2Primal.fromNormalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2Primal.nodalFactorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2Primal.gain_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2Primal.uniformPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2Primal.profile_shrink' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2Primal.physicalLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. 11 theorem declarations checked.
+
+formal/CompleteSecond.lean SHA256 b46e0bf6d48e3b6292e0b62f4d8a4538ef357dde28fcef671887bfbcd67fff1a
+Command: lake env lean -DwarningAsError=true formal/CompleteSecond.lean
+'CompleteSecond.universalUpper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompleteSecond.paperTheorem2' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. 2 theorem declarations checked.
+
+formal/RateCoordinates.lean SHA256 835880449c7e9a67e6d27f6e003e05512b3ddf86e48af899b7cc46bfd554fb88
+Command: lake env lean -DwarningAsError=true formal/RateCoordinates.lean
+'RateCoordinates.decodeEncode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RateCoordinates.encodeDecode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RateCoordinates.measurableEncode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RateCoordinates.measurableDecode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RateCoordinates.imagePhysical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RateCoordinates.inversePhysical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RateCoordinates.readingKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RateCoordinates.mapInversePhysical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RateCoordinates.mapForwardPhysical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RateCoordinates.observedIntegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RateCoordinates.atomMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RateCoordinates.physicalEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RateCoordinates.consecutiveMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. 12 theorem declarations checked.
+
+formal/T2Bounds.lean SHA256 c6a39e5ba29988d185ada041b41c6702215df8b8ab029cead6bed4e38335d08f
+Command: lake env lean -DwarningAsError=true formal/T2Bounds.lean
+'T2Bounds.designPositive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2Bounds.relativeUpperOnNodes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2Bounds.uniformMeasuredCertificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2Bounds.omitOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2Bounds.jetPrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2Bounds.designRealized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2Bounds.synthesizedPay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2Bounds.selectedUpper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2Bounds.sharpQuotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2Bounds.coordinateChange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2Bounds.compactSign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2Bounds.physicalUpper' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. 12 theorem declarations checked.
+
+formal/T2Gram.lean SHA256 6cf6afd26951c6f2f0895759f524718c861e598b4d7f5f667602844d4920679d
+Command: lake env lean -DwarningAsError=true formal/T2Gram.lean
+'T2Gram.lowerRootCoeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2Gram.pairCoeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2Gram.pairPerturb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2Gram.topPerturb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2Gram.scaleBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2Gram.normalizedBlockEstimates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2Gram.perturbationRootLocation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2Gram.physicalRootRadius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2Gram.rawMoments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2Gram.factorSeparation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2Gram.referenceBasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2Gram.perturbScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2Gram.perturbTwoScales' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2Gram.evalBasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2Gram.normGramEntries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2Gram.solveDiagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2Gram.measuredEntries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2Gram.diagonalCoercivity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2Gram.profileOfSolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2Gram.radiusFor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T2Gram.uniformMeasuredSolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. 21 theorem declarations checked.
+
+PASS. Recompiled 27 files and audited all 337 theorem declarations.
+Also audited 1 named measurable-equivalence definition.
+Allowed Lean axioms: Classical.choice, Quot.sound, propext.
+Scope: source compilation with pinned, precompiled dependencies; mathematical coverage is documented independently.

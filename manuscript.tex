@@ -1,0 +1,34 @@
+\documentclass[12pt]{article}
+\usepackage[a4paper,margin=25mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,graphicx,float,microtype,hyperref}
+\hypersetup{hidelinks,pdfauthor={Kaizhe Zhang},pdfsubject={School of Energy and Environment, City University of Hong Kong, Hong Kong SAR, China},pdftitle={How much rate heterogeneity can finite kinetic data hide?}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\res}{\mathcal R}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\title{\bfseries How much rate heterogeneity can finite kinetic data hide?}
+\author{Kaizhe Zhang\\[3pt]\small School of Energy and Environment\\
+\small City University of Hong Kong, Hong Kong SAR, China\\
+\small\href{mailto:kaizzhang9-c@my.cityu.edu.hk}{kaizzhang9-c@my.cityu.edu.hk}}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+Finite kinetic measurements can locate a substantial fraction of a decay signal while leaving its individual rates unresolved. The question is how much signal any positive mixture of first-order decays can place at a specified rate or in a lifetime window while matching all measured error bands. For physically feasible data, a bounding combination of observations certifies the maximum and explicit distributions attain it or approach it on the physical rate axis. For a cluster of approaching rates, two scales describe the transition: the participating fraction of the total signal and the error at which half that fraction can hide in the cluster limit. Once expressed on these scales, experiments with different sampling times, component weights and spacings follow the same limiting curve. On consecutive grids a signed correction predicts the finite-separation effect and an exact matrix formula identifies the extremizer under the stated conditions. Controlled comparisons quantify the accuracy of these predictions. In a measured two-dye solution, the designated higher-count histogram requires at least 54.49\% of the first retained gate's signal between 1 and 8 ns, yet admits zero between 2 and 6 ns. Across two designated subsamples of one acquisition, the half-width needed to guarantee half the signal in a window centered at 4.03 ns falls from about 6.91 to 3.23 ns as the photon budget increases from 12,800 to 100,000.
+\end{abstract}
+\noindent\textbf{Keywords.} kinetic inverse problems, Laplace mixtures, resolution limits, generalized moments, clustered rates
+\input{sections/introduction}
+\input{sections/finite}
+\input{sections/transitions}
+\input{sections/controlled-eight}
+\input{sections/experiments}
+\input{sections/discussion}
+\appendix
+\input{sections/proofs-finite}
+\input{sections/proofs-cluster}
+\input{sections/proofs-computation}
+\input{references}
+\end{document}

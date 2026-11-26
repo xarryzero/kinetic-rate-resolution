@@ -1,0 +1,58 @@
+\section{Reading the range of compatible fractions}\label{sec:finite}
+Suppose an experimentalist wants to rule out a large, rapidly decaying component. Three inputs suffice: the sampling times, an interval of plausible readings at each time, and the range of rates that would count as fast. The output is the largest fraction of signal that could come from that range. The guaranteed lower bound in an open range is one minus the supremum in its closed complement. This is an infimum over physical distributions, which a finite-rate distribution can sometimes only approach. Endpoints belong to the complement in that calculation.
+
+Let $\mu$ be a probability distribution on the physical rates $D=[0,\infty)$.
+With time and rate in reciprocal units, a normalized remaining signal has the form
+\[
+ s_\mu(t)=\int_D e^{-tk}\,d\mu(k).
+\]
+At distinct positive times $t_1<\dots<t_n$, record $L_i\le s_\mu(t_i)\le U_i$.
+These bounds may be asymmetric, and equality permits an exact reading.
+Intersect the bands at repeated times. A reading at zero tests $s_\mu(0)=1$.
+Put $F(k)=(e^{-t_i k})_{i=1}^n$ and $B=\prod_i[L_i,U_i]$.
+For a closed target $E\subset D$ define the \emph{resolution function}
+\begin{equation}\label{eq:resolution}
+ \res_B(E)=\sup\big\{\mu(E):\mu\text{ a probability on }D,\ \int F\,d\mu\in B\big\}.
+\end{equation}
+Feasibility is tested before interpreting a fraction. The empty target has value zero whenever feasible.
+
+\paragraph{Can three perfect readings hide a large component?}
+To see how the ambiguity arises, measure the fraction that survives a time $\tau$ and use $X=e^{-\tau K}$, so that $s_\mu(j\tau)=\mathbb E X^j$. Suppose the physical rate range is known to give $1/4\le X\le3/4$. Equal reference weights at $X=3/8,5/8$ yield $\mathbb E X=1/2$ and $\mathbb E(X-1/2)^2=1/64$. If the first reading is exact and the second has half-width $\eta$, any candidate putting mass $p$ at $X=1/2$ satisfies
+\[
+ (1/64-\eta)_+\le\mathbb E(X-1/2)^2\le(1-p)/16.
+\]
+This calculation uses the first two readings. Put the largest permitted $p$ at the midpoint and split the rest equally between the endpoints. This distribution attains both inequalities at the optimum. Thus $\res_B(\{\log(2)/\tau\})=1-16(1/64-\eta)_+$. At $\eta=0$ the answer is exactly $3/4$. If the tolerance is zero, both distributions are symmetric about $1/2$. Their shared first two moments then also determine their third, so a third exact reading at $3\tau$ leaves them indistinguishable. Their readings at $4\tau$ differ by $3/4096$. If the first four readings all equal the reference values exactly, then $\mathbb E[(X-3/8)^2(X-5/8)^2]=0$, and every possible population is supported on the two reference rates. An exact fourth reading thus resolves the ambiguity in this example.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{cert/concept.pdf}
+\caption{Two populations with the same first three kinetic readings. The queried rate is $K\tau=\log 2$. Left, the bars show the exact amplitude fractions in the reference and in a population maximizing the queried fraction. Right, the signed difference of their normalized readings is magnified and expressed in percentage points. The shaded band is an illustrative $\pm0.03$ percentage-point allowance about the reference. The difference at the fourth reading exceeds twice this half-width, so the two possible observation intervals there are disjoint.}\label{fig:concept}
+\end{figure}
+
+\paragraph{How can a bound cover every possible rate?}
+An upper certificate is a weighted sum of the measured channels. If its curve stays above one on the target and above zero everywhere else, averaging this inequality bounds the target mass of every compatible population. A second calculation exhibits rates and nonnegative weights that reach the bound or approach it with finite rates.
+
+To include arbitrarily fast decays, adjoin the endpoint $k=\infty$ with $F(\infty)=0$. It represents an arbitrarily fast process with no signal at any positive measurement time. Write $\bar D=[0,\infty]$, $T=\overline E^{\,\bar D}$, $M=\operatorname{conv}F(\bar D)$ and $\bar{\res}$ for the compactified maximum. The convex hull $M$ is the set of physically limiting reading vectors. For $b\in\mathbb R^n$ set $h_B(b)=\sum_i(b_i^+U_i-b_i^-L_i)$ where $b_i^\pm=\max(\pm b_i,0)$.
+
+\begin{theorem}[Finite-error resolution]\label{thm:face}
+If $M\cap B\ne\varnothing$, the compactified value has two attained expressions,
+\begin{equation}\label{eq:univ}
+\begin{aligned}
+ \bar{\res}
+ &=\max_{\substack{k_j\in\bar D,\ w_j\ge0,\ \sum_jw_j=1\\\sum_jw_jF(k_j)\in B}}
+       \sum_{j=1}^{n+1}w_j{\bf1}_T(k_j)\\
+ &=\min_{\substack{c\in\mathbb R,\ b\in\mathbb R^n\\
+          c+b^\top F(k)\ge{\bf1}_T(k)\ \forall k\in\bar D}}
+        \{c+h_B(b)\}.
+\end{aligned}
+\end{equation}
+If $B$ meets the interior of $M$, $\res_B(E)=\bar{\res}$, including for exact readings. In this case finite physical mixtures approach the value. It is attained physically precisely when a compact optimizer places zero mass at infinity. If $B$ meets only the boundary of $M$, it admits a unique compact law, whose mass at infinity determines physical feasibility. If $B\cap M$ is empty, no law is compatible.
+\end{theorem}
+
+Read the two lines of \eqref{eq:univ} in opposite directions. The first gives an example. Its weights are the fractions one could actually assign to the target, apart from the expressly identified limiting rate at infinity. The second gives a guarantee. A positive coefficient uses the upper end of its reading interval and a negative coefficient uses the lower end. When the example and guarantee agree, further fitting cannot change the bound. Rates with positive weight lie where the bounding curve touches the target indicator.
+
+The proof in Appendix~\ref{app:finite} separates feasible reading vectors from larger target fractions. On the boundary, a nonnegative combination of exponential channels vanishes at all possible support points. Counting its zeros determines whether the optimizer uses the limiting fast rate. For instance, if the only reading is $\mathbb E e^{-K}=m\in(0,1)$, at most $m$ can lie at $K=0$. A mixture at $0$ and $R$ places $(m-e^{-R})/(1-e^{-R})$ there and approaches $m$ as $R$ grows. If a second exact reading gives $\mathbb E e^{-2K}=m$ as well, then $e^{-K}(1-e^{-K})$ must vanish almost surely. The two required sites are $K=0$ and $K=\infty$. This second experiment has no distribution on the physical finite-rate axis.
+
+\paragraph{Using the result.}
+For arbitrary sampling times, the numerical procedure proposes a discrete distribution and a bounding curve. A separate calculation checks the distribution against the original bands and the curve between grid points. Refining the grid narrows the resulting interval. For example, three readings at times $1/2,\sqrt{2},3$ give the finite-data brackets in Appendix~\ref{app:practical}. Consecutive readings also admit a matrix calculation. For $b$ disjoint closed target intervals the sharp worst-case support count is $\min(n+1,\lfloor n/2\rfloor+2b+1)$ on a compact axis. Appendix~\ref{irregular:section} proves this count and Appendix~\ref{matrix:hausdorff} treats missing or singular moments.
+
+The finite-error calculation can be repeated on a new dataset. What it does not by itself reveal is how the required precision changes when two reference rates approach each other. That is the subject of the next section.

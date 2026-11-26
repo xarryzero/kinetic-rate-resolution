@@ -1,0 +1,115 @@
+\section{Resolution inside a nested cluster}\label{cl:section}
+Consecutive powers of a single common gap do not describe all finite-reading experiments. Here the prescribed component and $r$ true rates approach an interior rate $k_*>0$ at possibly different speeds. Write the true rates as $k_*+x_i$, with positive weights $w_i$ summing to one, and the anchor as $k_*+z$. The displacements and weights may vary along a sequence; the $x_i$ are distinct at each step and $z$ differs from every $x_i$. Put
+\[
+ H=\max\big\{|z|,\max_i|x_i|\big\}\to0,\quad
+ P(x)=\prod_{i=1}^r(x-x_i),\quad D=P(z),
+\]
+\[
+ \ell_i(x)=\frac{\prod_{j\ne i}(x-x_j)}{P'(x_i)},\quad
+ S=\sum_i\frac{\ell_i(z)^2}{w_i}.
+\]
+The intrinsic tolerance scale $d^2$ and the natural mass scale $1/S$ are
+\[
+ d=D/\sqrt S,\qquad d^2=\left(\sum_i\frac{1}{w_i(z-x_i)^2\prod_{j\ne i}(x_i-x_j)^2}\right)^{-1},\qquad
+ S\ge1
+\]
+by $\sum_i\ell_i(z)=1$ and weighted Cauchy--Schwarz. At each of $n\ge M=2r$ fixed distinct positive times $t_j$, the reading is allowed to differ from the reference mixture by at most $\eta\sigma_j$, $\sigma_j>0$ fixed. The competing law can be any probability on physical rates $[0,\infty)$. Denote its largest possible anchor mass (supremum) by $A$. Set $g_j=e^{-k_*t_j}$ and
+\[
+ C=\min_{\substack{I\subset\{1,\dots,n\}\\ |I|=M}}
+ M!\sum_{j\in I}\frac{\sigma_j}{g_j\left|\prod_{i\in I\cup\{0\},i\ne j}(t_j-t_i)\right|},
+ \qquad t_0=0 .
+\]
+\begin{theorem}[Weighted gap products at the finest transition]\label{cl:nested}
+Fix $0<\gamma_-<\gamma_+<\infty$. Uniformly over all configurations and positive weights with $\Gamma=\eta/d^2\in[\gamma_-,\gamma_+]$, one has
+\begin{equation}\label{cl:formula}
+ SA=\frac{\Gamma C}{1+\Gamma C}+O(H).
+\end{equation}
+The implied constant depends only on the fixed data design, $r,k_*,\gamma_-,\gamma_+$. The lower bound uses at most $r+1$ physical atoms, including the anchor. The upper bound holds even if a component of infinite rate is allowed by compactification.
+\end{theorem}
+
+If $w_i\asymp h^{\beta_i}$, $|z-x_i|\asymp h^{a_i}$ and $|x_i-x_j|\asymp h^{b_{ij}}$, this gives the explicit exponent
+\[
+ d^2\asymp h^\kappa,\qquad
+ \kappa=\max_i\left(\beta_i+2a_i+2\sum_{j\ne i}b_{ij}\right),\qquad
+ 1/S\asymp h^{\kappa-2\sum_i a_i}.
+\]
+Thus the mass undergoing the transition can itself vanish, and several nodes may tie in determining the tolerance. Actual leading constants in the squared gap products enter the harmonic formula for $d^2$. This law concerns the finest anchored transition; after the first transition further clusters can separate on other scales.
+
+\begin{proof}[Proof of the uniform estimate]
+Use centered physical displacement $x$, $\phi_j(x)=g_j e^{-t_jx}$, and $L_0 f=\sum_i w_i f(x_i)$. The linear program
+\[
+ \max u_M:\quad \left|g_j\sum_{m=1}^{M}(-t_j)^m u_m/m!\right|\le\sigma_j,\quad 1\le j\le n
+\]
+has value $C$. The dual minimizes $\sum_j\sigma_j|c_j|$ subject to the corresponding moment equalities for coefficients of degrees 1 to $M$. A basic solution uses at most $M$ nonzero coefficients and fewer cannot annihilate degrees $1,\ldots,M-1$ by Vandermonde invertibility. For each $M$-subset the coefficients are the top Lagrange divided-difference row, including time zero for normalization. This gives precisely the displayed formula. Fix one maximizing vector $u^*$.
+
+For $\theta\in[1/2,1]$, put $u=\theta u^*$, and define a perturbed functional $L$ on polynomials through degree $M$ by $L(1)=1$, $L(x^m)=L_0(x^m)+\eta u_m$ for $m>0$. In the degree-$r$ basis
+\[
+ \ell_1/\sqrt{w_1},\ldots,\ell_r/\sqrt{w_r},\ P/d ,
+\]
+the evaluation vector at $z$ is $\sqrt S\,e$, where $e=(\ell_1(z)/\sqrt{w_1S},\ldots,\ell_r(z)/\sqrt{w_r S},1)$ has norm $\sqrt2$. The Gram matrix of $L$ is
+\[
+ G=\operatorname{diag}\big(1,\ldots,1,\eta u_M/d^2\big)+O(H)
+\]
+in operator norm. Indeed, $|d/(\sqrt{w_i}P'(x_i))|=|z-x_i|\,|\ell_i(z)|/\sqrt{w_i S}\le 2H$. After multiplying each of the first $r$ basis elements by $d$, its coefficients are therefore $O(H)$; the coefficients of the monic polynomial $P$ are bounded, and all but its top coefficient are $O(H)$. In the top Gram entry the perturbation of $P^2$ hence gives $\eta(u_M+O(H))$. The unperturbed Gram form has diagonal $(1,\ldots,1,0)$. All estimates stay uniform if a reference weight tends to zero at an arbitrary speed.
+
+The matrix $G$ is uniformly positive definite. The least $L(q^2)$ subject to $q(z)=\sqrt S$ is $\rho_0=(e^\top G^{-1}e)^{-1}=(1+d^2/(\eta u_M))^{-1}+O(H)$. Thus the least square cost at value one is $\rho=\rho_0/S$. The coefficients of the minimizer $q$ normalized at $\sqrt S$ are $\rho_0 G^{-1}e$. They are bounded and their last entry $b$ is bounded away from zero, since the last entry of $G^{-1}e$ is $d^2/(\eta u_M)+O(H)$ and $\rho_0$ is bounded below. The monic normalization $Q=(d/b)q$ satisfies
+\[
+ Q(x)=P(x)+\sum_i O(H)\prod_{j\ne i}(x-x_j),\qquad Q(z)=D/b .
+\]
+Thus $H^{-r}Q(Hy)$ has bounded coefficients and all roots obey $|x|\le C_1 H$ by the monic root bound, independent of the smallest pairwise gap.
+
+There is a physical quadrature $\mu$ for $L$ consisting of mass $\rho$ at the anchor and positive weights at the $r$ distinct real roots of $Q$. In fact $L'=L-\rho\operatorname{ev}_z$ has a positive semidefinite degree-$r$ Gram form with kernel spanned by $Q$. Its restriction to degree $<r$ is positive definite. In this smaller polynomial space, multiplication by $x$ modulo $Q$ is self-adjoint since $L'(Qp)=0$ for $\deg p\le r$. The constant vector is cyclic, hence its spectral measure has $r$ distinct real nodes and positive weights. Polynomial division recovers all residual moments up to $2r$. The roots obey the preceding bound, so the physical rates are interior for small $H$.
+
+To check the actual readings, interpolate $\phi_j$ by a polynomial $p_j$ of degree $M-1$ at each $x_i$ doubly. On the supports of both laws the Hermite remainder is
+\[
+ \phi_j(x)-p_j(x)=P(x)^2\left(\phi_j^{(M)}(0)/M!+O(H)\right).
+\]
+Uniformity, including arbitrarily close nodes, follows from the divided-difference mean-value formula. The coefficients of $p_j$ are $\phi_j^{(m)}(0)/m!+O(H)$, $0\le m<M$, by its Newton divided-difference representation. The remainder is zero on the reference support and $L(P^2)=\eta(u_M+O(H))$. Consequently
+\[
+ \int\phi_j\,d\mu-L_0\phi_j=
+ \eta\sum_{m=1}^{M}\frac{\phi_j^{(m)}(0)}{m!}u_m+O(\eta H).
+\]
+This estimate is proportional to the allowed error even when $D^2$ is much smaller than $H^{2r}$. Choosing $\theta=1-KH$ with $K$ larger than the uniform remainder constant divided by $\min_j\sigma_j$ enforces all bands. This gives the lower bound.
+
+For the upper bound use the uncontracted vector and the resulting $Q$. Fix a minimizing subset $I$ and write the roots of $Q$ as $a_1,\ldots,a_r$. In the span of $1,\{\phi_j:j\in I\}$ choose $\Psi$ to vanish doubly at the roots and to have $\Psi^{(M)}(0)/M!=1$. This system has a unique bounded solution for small $H$. To verify uniformity, impose the first $M$ homogeneous equations as consecutive Newton divided differences of orders $0,\ldots,M-1$ on the list $a_1,a_1,\ldots,a_r,a_r$. Each row differs by $O(H)$ from the derivative row at zero divided by its factorial. The limiting augmented matrix is an invertible exponential Vandermonde matrix. Its last inverse column gives the coefficients with weighted absolute sum $C$ over measured rows, so the finite sum is $C+O(H)$. The Hermite remainder gives $\Psi(x)=Q(x)^2(1+O(H))$ uniformly at the reference points and anchor. In particular $\Psi(z)>0$. A nonzero linear combination of $M+1$ exponentials, including the constant, has at most $M$ real zeros counted with multiplicity, by repeated Rolle differentiation after division by a nonvanishing exponential. Its $r$ double zeros exhaust the count. Thus $\Psi$ is globally nonnegative, also by continuity at an infinite rate. The quotient $\Psi/\Psi(z)$ majorizes the anchor indicator.
+
+Integrating that majorant bounds $A$ by $\{(1+O(H))L_0 Q^2+\eta(C+O(H))\}/\{Q(z)^2(1+O(H))\}$. Since $Q$ has $O(H)$ roots, $L(Q^2)=L_0 Q^2+\eta(C+O(H))$. Moreover $L(Q^2)/Q(z)^2=\rho$, while $\eta/Q(z)^2=O(1/S)$ and $\rho=O(1/S)$. This gives $A\le\rho+O(H/S)$ and proves \eqref{cl:formula}.
+\end{proof}
+
+\begin{corollary}[Exact finite vertex on a controlling subgrid]\label{cl:corner}
+Under Theorem~\ref{cl:nested}, if $n=M$ then for all sufficiently small $H$ the exact optimizer on the half-line is unique, has $r+1$ atoms, and reaches the lower sides at odd-numbered times and the upper sides at even-numbered times in increasing order. With more rows, the same conclusion on a minimizing $M$-subset applies if the unique moment perturbation saturating its alternating vertex lies strictly inside every unused linearized band.
+\end{corollary}
+\begin{proof}
+Let $B_{jm}=\phi_j^{(m)}(0)/m!$ on the selected square subset and $v_j=\sigma_j\operatorname{sign}(c_j)$ for its nonzero top divided-difference coefficients $c_j$. Then $u^*=B^{-1}v$ has $u^*_M=C$. For $u$ in a fixed small ball around $u^*$ the preceding Gram estimates, quadrature and raw error bounds hold uniformly, since $u_M$ stays positive. For each fixed configuration the quadrature depends continuously on $u$: its distinct simple roots vary continuously, and its weights solve an invertible Vandermonde system. Thus its vector of raw deviations divided by $\eta$, denoted $T(u)$, is continuous and satisfies $T(u)=Bu+O(H)$ uniformly. The map $u\mapsto u+B^{-1}(v-T(u))$ takes the closed ball of radius $K H$ around $u^*$ into itself for fixed sufficiently large $K$. Brouwer's theorem gives an exact solution $T(u)=v$. The other bands, when present, follow from their strict slack.
+
+Use the exponential certificate $\Psi$ interpolated at the $r$ roots for this very quadrature. Its coefficients on the selected readings have the limiting signs of $c_j$, all nonzero. Hence its integral is largest at the alternating vertex. The constructed quadrature attains this bound. Equality forces this same vertex and support only at the anchor and the $r$ roots, since $\Psi$ is strictly positive off its specified zeros. Their weights are unique by the Chebyshev property. The sign pattern follows from $M$ even and the order of the selected times.
+\end{proof}
+
+\paragraph{A critical exponent of ten from three rates.}
+For times $1,\ldots,6$ with equal widths, take $k_*=\log2$, equal weights at displacements $0,2\log(1+h^2),\log(1+h)$, and anchor $z=\log(1+h^2)$. Here $S\to3/2$, $D^2/h^{10}\to1$, and $C=728$. At $\eta/h^{10}\to\lambda>0$ the sharp limit is $(3/2+1/(728\lambda))^{-1}$. At $\eta\ll h^{10}$ the limit is zero by monotonicity. Throughout $h^{10}\ll\eta\ll h^2$ the limit is $2/3$. For the lower bound send $\lambda$ to infinity at the finer transition. For the upper bound, with $X=e^{-K}$ let $a=e^{-(k_*+\log(1+h))}$ and $b=e^{-(k_*+z)}$. The globally nonnegative quadratic $(X-a)^2/(b-a)^2$ is one at the anchor, costs $2/3+O(h)$ on the reference and amplifies the reading errors by $O(h^{-2})$. Thus even error much larger than $h^{10}$ can leave a macroscopic portion of the total mass unavailable at the anchor. When $\eta\gg h^2$ the limit is one: an interior rate at distance $O(h)$ from the anchor and mass $O(1)$ can match its first displacement moment. More explicitly, for fixed $\epsilon\in(0,1)$ give $1-\epsilon$ to the anchor, and $\epsilon$ to the unique rate matching the mean displacement of the reference. Its displacement is $O(h/\epsilon)$ and it is physical for small $h$. Taylor's theorem bounds every resulting reading discrepancy by $O_\epsilon(h^2)$. Send $\epsilon\downarrow0$.
+
+At the intermediate coarse transition $\eta/h^2\to\lambda>0$, the scaled reference tends to mass $2/3$ at zero and $1/3$ at one, and the scaled anchor tends to zero. With $C_{*,2}=4$ from the same six readings, the limiting anchor mass is
+\[
+ \left(1+\frac{1/9}{2/9+4\lambda}\right)^{-1}.
+\]
+Indeed, use the degree-two construction with the ordinary scaled first two moments of this reference. Their limiting values both equal $1/3$; adding the sharp positive $4\lambda$ to the second gives the stated degree-one Christoffel kernel at zero. Its monic orthogonal polynomial $x-1/3$ has nonzero value at zero. The degree-one anchored quadrature has positive weights at the anchor and one simple distinct finite node, so its Jacobian stays nonsingular under the moving moments and anchor. Taylor recovery at all six times and a two-time global double-zero majorant give the same upper and lower limits as in the common-scale polynomial reduction. Thus the transition powers in this example are ten and two, with no transition at six or four.
+
+\paragraph{A finite remainder certified on a full interval of scales.}
+For the example at $\eta=h^{10}/728$ the exact finite answer satisfies
+\begin{equation}\label{cl:intervalrate}
+ 2/5<A_h<2/5+h\qquad (0<h\le1/32).
+\end{equation}
+Here is a reproducible integer-polynomial certificate. Write $u=1/2$, $b=u/(1+h^2)$, $X=e^{-K}$, and let $m_0=1$ and
+\[
+ m_j=\frac{u^j}{3}\{1+(1+h^2)^{-2j}+(1+h)^{-j}\}+(-1)^j h^{10}/728,\quad 1\le j\le6.
+\]
+These are the moments at the alternating raw vertex. Set $G=(m_{i+j})_{0\le i,j\le3}$ and $v=(1,b,b^2,b^3)^\top$. The exact value is $\rho=1/(v^\top G^{-1}v)$. Indeed all leading minors of $G$ are positive. If $q$ is the polynomial with coefficients $\operatorname{adj}(G)v$, every coefficient of $q(-X)$ is positive and every coefficient of $q(1+X)$ is negative. Consequently $q$ has degree three, and its three roots, real and simple by the preceding rank-one quadrature construction, all lie in $(0,1)$. The square of $q/q(b)$ bounds the anchor indicator, its nonconstant coefficients have alternating signs, and its integral over the whole raw box is largest at this vertex. The residual quadrature gives equality.
+
+For mechanical verification, clear the common moment denominator $L=3\cdot64\cdot728(1+h^2)^{12}(1+h)^6$, put $W=8(1+h^2)^3$, and form
+\[
+ N=W^2\det(LG),\qquad E=L(Wv)^\top\operatorname{adj}(LG)(Wv).
+\]
+Then $\rho=N/E$. The code verifies all minor and coefficient signs, and positivity of $E$, $5N-2E$, and $(2+5h)E-5N$. For each integer polynomial it removes its initial power of $h$. If the remaining degree is $n$, the substitution $h=t/[32(1+t)]$, followed by multiplication by $(32(1+t))^n$, yields coefficients all of the required strict sign; the leading coefficient covers the right endpoint. Only integer sums and products are used. An independent nine-point check builds the alternating moment form as the reference measure plus $\eta(\delta_{-1}-\delta_0)$, evaluates the Lagrange kernel after adding the node $-1$, then applies a rank-one downdate at zero. It agrees in exact fractions with the direct Gram calculation. The values at $h=1/32,1/256,1/2048$ are $0.41670655,0.40208802,0.40026062$, respectively, rounded. The uniform interval certificate concerns this specified example.
+
+\paragraph{A vanishing visible fraction.}
+For times $1,2,3,4$, equal widths, and $k_*=\log2$, take weights $h,1-h$ at displacements $0,2\log(1+h)$ and the midpoint $z=\log(1+h)$. Now $S=1/[4h(1-h)]$ diverges, $d^2=4h(1-h)\log^4(1+h)\sim4h^5$, and $C=80$. At tolerance $\eta=h^5/20$, \eqref{cl:formula} gives $SA\to1/2$ and $A/h\to2$. Direct exact comparison at the raw alternating vertex gives $SA=0.507194,0.501795,0.500897$ at $h=1/256,1/1024,1/2048$, respectively. The Gram calculation, residual interval localizer and independent rank-one kernel update use rational arithmetic. A fourth-power tolerance with constant weights would miss both the fifth-power tolerance and the vanishing scale of the mass in this example.

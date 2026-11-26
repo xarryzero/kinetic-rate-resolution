@@ -1,0 +1,632 @@
+[
+ {
+  "fraction": "1/10",
+  "gap_half": "7/100",
+  "eta": "1/2000",
+  "upper_percent": 97.63686876772213,
+  "all_single_rates_separated": true
+ },
+ {
+  "fraction": "1/10",
+  "gap_half": "7/100",
+  "eta": "1/1000",
+  "upper_percent": 98.41011920061663,
+  "all_single_rates_separated": false
+ },
+ {
+  "fraction": "1/10",
+  "gap_half": "7/100",
+  "eta": "1/500",
+  "upper_percent": 99.08243727598565,
+  "all_single_rates_separated": false
+ },
+ {
+  "fraction": "1/10",
+  "gap_half": "7/100",
+  "eta": "1/200",
+  "upper_percent": 99.51254480286738,
+  "all_single_rates_separated": false
+ },
+ {
+  "fraction": "1/10",
+  "gap_half": "7/100",
+  "eta": "1/100",
+  "upper_percent": 100.0,
+  "all_single_rates_separated": false
+ },
+ {
+  "fraction": "1/10",
+  "gap_half": "1/10",
+  "eta": "1/2000",
+  "upper_percent": 76.43445340288604,
+  "all_single_rates_separated": true
+ },
+ {
+  "fraction": "1/10",
+  "gap_half": "1/10",
+  "eta": "1/1000",
+  "upper_percent": 79.85062417775207,
+  "all_single_rates_separated": true
+ },
+ {
+  "fraction": "1/10",
+  "gap_half": "1/10",
+  "eta": "1/500",
+  "upper_percent": 84.1576264119827,
+  "all_single_rates_separated": false
+ },
+ {
+  "fraction": "1/10",
+  "gap_half": "1/10",
+  "eta": "1/200",
+  "upper_percent": 90.43432451308293,
+  "all_single_rates_separated": false
+ },
+ {
+  "fraction": "1/10",
+  "gap_half": "1/10",
+  "eta": "1/100",
+  "upper_percent": 95.22489829571077,
+  "all_single_rates_separated": false
+ },
+ {
+  "fraction": "1/10",
+  "gap_half": "3/20",
+  "eta": "1/2000",
+  "upper_percent": 50.0210724046929,
+  "all_single_rates_separated": true
+ },
+ {
+  "fraction": "1/10",
+  "gap_half": "3/20",
+  "eta": "1/1000",
+  "upper_percent": 55.514056228508956,
+  "all_single_rates_separated": true
+ },
+ {
+  "fraction": "1/10",
+  "gap_half": "3/20",
+  "eta": "1/500",
+  "upper_percent": 60.10407275674068,
+  "all_single_rates_separated": true
+ },
+ {
+  "fraction": "1/10",
+  "gap_half": "3/20",
+  "eta": "1/200",
+  "upper_percent": 69.5988319352006,
+  "all_single_rates_separated": false
+ },
+ {
+  "fraction": "1/10",
+  "gap_half": "3/20",
+  "eta": "1/100",
+  "upper_percent": 77.99612848676013,
+  "all_single_rates_separated": false
+ },
+ {
+  "fraction": "1/10",
+  "gap_half": "1/5",
+  "eta": "1/2000",
+  "upper_percent": 33.33902144370748,
+  "all_single_rates_separated": true
+ },
+ {
+  "fraction": "1/10",
+  "gap_half": "1/5",
+  "eta": "1/1000",
+  "upper_percent": 39.64952153847296,
+  "all_single_rates_separated": true
+ },
+ {
+  "fraction": "1/10",
+  "gap_half": "1/5",
+  "eta": "1/500",
+  "upper_percent": 46.22557926793148,
+  "all_single_rates_separated": true
+ },
+ {
+  "fraction": "1/10",
+  "gap_half": "1/5",
+  "eta": "1/200",
+  "upper_percent": 54.0422972915824,
+  "all_single_rates_separated": true
+ },
+ {
+  "fraction": "1/10",
+  "gap_half": "1/5",
+  "eta": "1/100",
+  "upper_percent": 63.72499677032112,
+  "all_single_rates_separated": false
+ },
+ {
+  "fraction": "1/10",
+  "gap_half": "1/4",
+  "eta": "1/2000",
+  "upper_percent": 23.243714681743043,
+  "all_single_rates_separated": true
+ },
+ {
+  "fraction": "1/10",
+  "gap_half": "1/4",
+  "eta": "1/1000",
+  "upper_percent": 27.767182352204312,
+  "all_single_rates_separated": true
+ },
+ {
+  "fraction": "1/10",
+  "gap_half": "1/4",
+  "eta": "1/500",
+  "upper_percent": 34.90941151167508,
+  "all_single_rates_separated": true
+ },
+ {
+  "fraction": "1/10",
+  "gap_half": "1/4",
+  "eta": "1/200",
+  "upper_percent": 43.6864955295286,
+  "all_single_rates_separated": true
+ },
+ {
+  "fraction": "1/10",
+  "gap_half": "1/4",
+  "eta": "1/100",
+  "upper_percent": 51.60453908592658,
+  "all_single_rates_separated": false
+ },
+ {
+  "fraction": "1/10",
+  "gap_half": "3/10",
+  "eta": "1/2000",
+  "upper_percent": 15.483897808914351,
+  "all_single_rates_separated": true
+ },
+ {
+  "fraction": "1/10",
+  "gap_half": "3/10",
+  "eta": "1/1000",
+  "upper_percent": 19.592186884461814,
+  "all_single_rates_separated": true
+ },
+ {
+  "fraction": "1/10",
+  "gap_half": "3/10",
+  "eta": "1/500",
+  "upper_percent": 25.771949781376772,
+  "all_single_rates_separated": true
+ },
+ {
+  "fraction": "1/10",
+  "gap_half": "3/10",
+  "eta": "1/200",
+  "upper_percent": 36.76712731196292,
+  "all_single_rates_separated": true
+ },
+ {
+  "fraction": "1/10",
+  "gap_half": "3/10",
+  "eta": "1/100",
+  "upper_percent": 42.96425403303851,
+  "all_single_rates_separated": true
+ },
+ {
+  "fraction": "1/4",
+  "gap_half": "7/100",
+  "eta": "1/2000",
+  "upper_percent": 99.43277777777779,
+  "all_single_rates_separated": true
+ },
+ {
+  "fraction": "1/4",
+  "gap_half": "7/100",
+  "eta": "1/1000",
+  "upper_percent": 99.60979797979797,
+  "all_single_rates_separated": true
+ },
+ {
+  "fraction": "1/4",
+  "gap_half": "7/100",
+  "eta": "1/500",
+  "upper_percent": 99.8861259277608,
+  "all_single_rates_separated": false
+ },
+ {
+  "fraction": "1/4",
+  "gap_half": "7/100",
+  "eta": "1/200",
+  "upper_percent": 100.0,
+  "all_single_rates_separated": false
+ },
+ {
+  "fraction": "1/4",
+  "gap_half": "7/100",
+  "eta": "1/100",
+  "upper_percent": 100.0,
+  "all_single_rates_separated": false
+ },
+ {
+  "fraction": "1/4",
+  "gap_half": "1/10",
+  "eta": "1/2000",
+  "upper_percent": 96.62113590993786,
+  "all_single_rates_separated": true
+ },
+ {
+  "fraction": "1/4",
+  "gap_half": "1/10",
+  "eta": "1/1000",
+  "upper_percent": 97.68255494001075,
+  "all_single_rates_separated": true
+ },
+ {
+  "fraction": "1/4",
+  "gap_half": "1/10",
+  "eta": "1/500",
+  "upper_percent": 98.35959595959596,
+  "all_single_rates_separated": true
+ },
+ {
+  "fraction": "1/4",
+  "gap_half": "1/10",
+  "eta": "1/200",
+  "upper_percent": 99.20527815264657,
+  "all_single_rates_separated": false
+ },
+ {
+  "fraction": "1/4",
+  "gap_half": "1/10",
+  "eta": "1/100",
+  "upper_percent": 99.7695361140349,
+  "all_single_rates_separated": false
+ },
+ {
+  "fraction": "1/4",
+  "gap_half": "3/20",
+  "eta": "1/2000",
+  "upper_percent": 78.7397916696981,
+  "all_single_rates_separated": true
+ },
+ {
+  "fraction": "1/4",
+  "gap_half": "3/20",
+  "eta": "1/1000",
+  "upper_percent": 83.44121340083338,
+  "all_single_rates_separated": true
+ },
+ {
+  "fraction": "1/4",
+  "gap_half": "3/20",
+  "eta": "1/500",
+  "upper_percent": 89.12357096737409,
+  "all_single_rates_separated": true
+ },
+ {
+  "fraction": "1/4",
+  "gap_half": "3/20",
+  "eta": "1/200",
+  "upper_percent": 94.05888068727111,
+  "all_single_rates_separated": true
+ },
+ {
+  "fraction": "1/4",
+  "gap_half": "3/20",
+  "eta": "1/100",
+  "upper_percent": 94.98207885304659,
+  "all_single_rates_separated": false
+ },
+ {
+  "fraction": "1/4",
+  "gap_half": "1/5",
+  "eta": "1/2000",
+  "upper_percent": 55.27598958932476,
+  "all_single_rates_separated": true
+ },
+ {
+  "fraction": "1/4",
+  "gap_half": "1/5",
+  "eta": "1/1000",
+  "upper_percent": 65.39951872226052,
+  "all_single_rates_separated": true
+ },
+ {
+  "fraction": "1/4",
+  "gap_half": "1/5",
+  "eta": "1/500",
+  "upper_percent": 72.1408379427165,
+  "all_single_rates_separated": true
+ },
+ {
+  "fraction": "1/4",
+  "gap_half": "1/5",
+  "eta": "1/200",
+  "upper_percent": 84.31231210518165,
+  "all_single_rates_separated": true
+ },
+ {
+  "fraction": "1/4",
+  "gap_half": "1/5",
+  "eta": "1/100",
+  "upper_percent": 88.81771944440385,
+  "all_single_rates_separated": true
+ },
+ {
+  "fraction": "1/4",
+  "gap_half": "1/4",
+  "eta": "1/2000",
+  "upper_percent": 34.86216660667074,
+  "all_single_rates_separated": true
+ },
+ {
+  "fraction": "1/4",
+  "gap_half": "1/4",
+  "eta": "1/1000",
+  "upper_percent": 47.32729541548774,
+  "all_single_rates_separated": true
+ },
+ {
+  "fraction": "1/4",
+  "gap_half": "1/4",
+  "eta": "1/500",
+  "upper_percent": 55.76654319749266,
+  "all_single_rates_separated": true
+ },
+ {
+  "fraction": "1/4",
+  "gap_half": "1/4",
+  "eta": "1/200",
+  "upper_percent": 70.01030664155977,
+  "all_single_rates_separated": true
+ },
+ {
+  "fraction": "1/4",
+  "gap_half": "1/4",
+  "eta": "1/100",
+  "upper_percent": 80.74675485264365,
+  "all_single_rates_separated": true
+ },
+ {
+  "fraction": "1/4",
+  "gap_half": "3/10",
+  "eta": "1/2000",
+  "upper_percent": 20.903059852987116,
+  "all_single_rates_separated": true
+ },
+ {
+  "fraction": "1/4",
+  "gap_half": "3/10",
+  "eta": "1/1000",
+  "upper_percent": 31.88377770568418,
+  "all_single_rates_separated": true
+ },
+ {
+  "fraction": "1/4",
+  "gap_half": "3/10",
+  "eta": "1/500",
+  "upper_percent": 41.684304976774165,
+  "all_single_rates_separated": true
+ },
+ {
+  "fraction": "1/4",
+  "gap_half": "3/10",
+  "eta": "1/200",
+  "upper_percent": 54.89121430951369,
+  "all_single_rates_separated": true
+ },
+ {
+  "fraction": "1/4",
+  "gap_half": "3/10",
+  "eta": "1/100",
+  "upper_percent": 69.30878381204224,
+  "all_single_rates_separated": true
+ },
+ {
+  "fraction": "1/2",
+  "gap_half": "7/100",
+  "eta": "1/2000",
+  "upper_percent": 99.43434343434343,
+  "all_single_rates_separated": true
+ },
+ {
+  "fraction": "1/2",
+  "gap_half": "7/100",
+  "eta": "1/1000",
+  "upper_percent": 99.62676767676768,
+  "all_single_rates_separated": true
+ },
+ {
+  "fraction": "1/2",
+  "gap_half": "7/100",
+  "eta": "1/500",
+  "upper_percent": 99.91078670446518,
+  "all_single_rates_separated": true
+ },
+ {
+  "fraction": "1/2",
+  "gap_half": "7/100",
+  "eta": "1/200",
+  "upper_percent": 100.0,
+  "all_single_rates_separated": false
+ },
+ {
+  "fraction": "1/2",
+  "gap_half": "7/100",
+  "eta": "1/100",
+  "upper_percent": 100.0,
+  "all_single_rates_separated": false
+ },
+ {
+  "fraction": "1/2",
+  "gap_half": "1/10",
+  "eta": "1/2000",
+  "upper_percent": 97.03479123320695,
+  "all_single_rates_separated": true
+ },
+ {
+  "fraction": "1/2",
+  "gap_half": "1/10",
+  "eta": "1/1000",
+  "upper_percent": 97.68255444928165,
+  "all_single_rates_separated": true
+ },
+ {
+  "fraction": "1/2",
+  "gap_half": "1/10",
+  "eta": "1/500",
+  "upper_percent": 98.43535353535353,
+  "all_single_rates_separated": true
+ },
+ {
+  "fraction": "1/2",
+  "gap_half": "1/10",
+  "eta": "1/200",
+  "upper_percent": 99.43944439857246,
+  "all_single_rates_separated": false
+ },
+ {
+  "fraction": "1/2",
+  "gap_half": "1/10",
+  "eta": "1/100",
+  "upper_percent": 100.0,
+  "all_single_rates_separated": false
+ },
+ {
+  "fraction": "1/2",
+  "gap_half": "3/20",
+  "eta": "1/2000",
+  "upper_percent": 84.77113136831304,
+  "all_single_rates_separated": true
+ },
+ {
+  "fraction": "1/2",
+  "gap_half": "3/20",
+  "eta": "1/1000",
+  "upper_percent": 91.022995929278,
+  "all_single_rates_separated": true
+ },
+ {
+  "fraction": "1/2",
+  "gap_half": "3/20",
+  "eta": "1/500",
+  "upper_percent": 93.03689165333353,
+  "all_single_rates_separated": true
+ },
+ {
+  "fraction": "1/2",
+  "gap_half": "3/20",
+  "eta": "1/200",
+  "upper_percent": 95.70959595959596,
+  "all_single_rates_separated": true
+ },
+ {
+  "fraction": "1/2",
+  "gap_half": "3/20",
+  "eta": "1/100",
+  "upper_percent": 97.47979797979798,
+  "all_single_rates_separated": true
+ },
+ {
+  "fraction": "1/2",
+  "gap_half": "1/5",
+  "eta": "1/2000",
+  "upper_percent": 62.00693637056952,
+  "all_single_rates_separated": true
+ },
+ {
+  "fraction": "1/2",
+  "gap_half": "1/5",
+  "eta": "1/1000",
+  "upper_percent": 75.61009685845247,
+  "all_single_rates_separated": true
+ },
+ {
+  "fraction": "1/2",
+  "gap_half": "1/5",
+  "eta": "1/500",
+  "upper_percent": 84.88926487921756,
+  "all_single_rates_separated": true
+ },
+ {
+  "fraction": "1/2",
+  "gap_half": "1/5",
+  "eta": "1/200",
+  "upper_percent": 88.77584417566578,
+  "all_single_rates_separated": true
+ },
+ {
+  "fraction": "1/2",
+  "gap_half": "1/5",
+  "eta": "1/100",
+  "upper_percent": 92.17676767676768,
+  "all_single_rates_separated": true
+ },
+ {
+  "fraction": "1/2",
+  "gap_half": "1/4",
+  "eta": "1/2000",
+  "upper_percent": 38.95147612803738,
+  "all_single_rates_separated": true
+ },
+ {
+  "fraction": "1/2",
+  "gap_half": "1/4",
+  "eta": "1/1000",
+  "upper_percent": 55.25343813529585,
+  "all_single_rates_separated": true
+ },
+ {
+  "fraction": "1/2",
+  "gap_half": "1/4",
+  "eta": "1/500",
+  "upper_percent": 69.840170727031,
+  "all_single_rates_separated": true
+ },
+ {
+  "fraction": "1/2",
+  "gap_half": "1/4",
+  "eta": "1/200",
+  "upper_percent": 78.59181800075193,
+  "all_single_rates_separated": true
+ },
+ {
+  "fraction": "1/2",
+  "gap_half": "1/4",
+  "eta": "1/100",
+  "upper_percent": 83.83877620777383,
+  "all_single_rates_separated": true
+ },
+ {
+  "fraction": "1/2",
+  "gap_half": "3/10",
+  "eta": "1/2000",
+  "upper_percent": 22.839790252446605,
+  "all_single_rates_separated": true
+ },
+ {
+  "fraction": "1/2",
+  "gap_half": "3/10",
+  "eta": "1/1000",
+  "upper_percent": 36.64622499228078,
+  "all_single_rates_separated": true
+ },
+ {
+  "fraction": "1/2",
+  "gap_half": "3/10",
+  "eta": "1/500",
+  "upper_percent": 52.497676798177615,
+  "all_single_rates_separated": true
+ },
+ {
+  "fraction": "1/2",
+  "gap_half": "3/10",
+  "eta": "1/200",
+  "upper_percent": 66.59001289746664,
+  "all_single_rates_separated": true
+ },
+ {
+  "fraction": "1/2",
+  "gap_half": "3/10",
+  "eta": "1/100",
+  "upper_percent": 72.44887731654022,
+  "all_single_rates_separated": true
+ }
+]

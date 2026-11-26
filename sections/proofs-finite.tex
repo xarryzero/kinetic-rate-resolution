@@ -1,0 +1,140 @@
+\section{Finite-error certificates and the physical endpoint}\label{app:finite}
+\paragraph{Proof of Theorem~\ref{thm:face}.}
+The affine hull of $M$ is $\mathbb R^n$ by the linear independence of the constant and the $n$ exponentials. A compactified optimizer exists by weak compactness and upper semicontinuity of the mass of a closed set. In the proof below use $A=E$ for the physical target.
+
+Separate the open convex set $\operatorname{int}M$ from $B$ in the boundary case, obtaining $b\ne0$ with $c=\max_M b^\top y=\min_B b^\top y$. Each nonzero $b_i$ fixes the corresponding feasible reading to a particular endpoint of its interval. Write $h=c-b^\top F$, $Z=\{k:h(k)=0\}$, and let $m$ be the number of nonzero measured coefficients. Every feasible law is supported on $Z$. On finite real intervals a nonzero sum of $l$ exponentials has at most $l-1$ zeros counting multiplicity, by induction after dividing out one term and applying Rolle's theorem to the derivative. Interior zeros of a nonnegative contrast have even order. If infinity is a zero then $c=0$ and one fewer exponential remains. Thus $2|Z\cap(0,\infty)|+|Z\cap\{0,\infty\}|\le m$, including the possible zero at the finite endpoint. The evaluation matrix of the constant and $|Z|-1$ distinct active channels on $Z$ is nonsingular: a vanishing combination would violate the same zero count, dropping the constant if infinity is among the zeros. The active readings and total mass therefore fix every weight. Separation also certifies emptiness when the two compact convex sets are disjoint (clip bands to $[0,1]$ first).
+
+For an interior feasible moment $y_0$, a whole neighborhood belongs to the convex hull of a fixed finite collection of \emph{finite} rate vectors. Indeed the finite-rate convex hull is convex and dense in $M$. Choose an interior simplex around $y_0$ inside $M$, express its vertices by finite compactified mixtures and approximate any atom at infinity by a finite one. The perturbed simplex still contains a neighborhood. Now take a compactified optimizer at readings $y$. It can be made atomic while preserving all readings and target mass by finite positive cubature on $(1,F,{\bf1}_{\bar A})$. Replace any mass at infinity by finite rates tending to infinity, choosing rates in $A$ if infinity is rewarded. This increases readings by a vector $e\to0$ and preserves or increases the target mass. For any $0<\theta<1$ sufficiently small errors permit a finite law with readings $y_0-(1-\theta)e/\theta$. Mix this repair law with weight $\theta$ and the replaced law with weight $1-\theta$. The resulting readings $(1-\theta)y+\theta y_0$ belong to $B$. A diagonal choice $\theta\downarrow0$ proves equality of the suprema. A physical optimizer, if present, can be made finite atomic by the same cubature principle.
+
+
+Finite positive cubature gives at most $n+2$ atoms preserving the moments and mass of an optimizer \cite{didio}. Maximizing the reward again among its weights at fixed moments is a finite linear program with at most $n+1$ independent equalities. A basic optimum uses at most $n+1$ atoms. The hypograph of the greatest reward at a fixed moment is closed convex by compactness and upper semicontinuity. When $B$ meets $\operatorname{int}M$, its relative interior does too. The finite-dimensional convex sum rule for the negative of this value and the box indicator gives an optimal affine majorant at an optimizing moment, with the appropriate signed band endpoints. Testing on point masses gives the dual in \eqref{eq:univ}. Interior duality and finite cubature are classical moment tools \cite{bp,didio}.
+
+At boundary contact use the exposing contrast $h\ge0$ from Theorem~\ref{thm:face}, oriented so its maximal box expectation is zero. In $x=e^{-K}$ coordinates use only its active measured powers and the constant. At each positive zero of $h$, interpolate $V$ with value $\mathbf1_T$ and derivatives zero through one less than the order of the zero. If zero is a contact impose only its value there. These conditions have full row rank by the Chebyshev zero count: choose the constant and the requisite number of active powers; a zero at the origin removes the constant. Near a positive contact in $T$, $V-1=O(h)$. Near a contact outside $T$, closedness makes the indicator zero and $V=O(h)$. At an origin contact the lowest nonconstant power used by $V$ is at least the smallest active power of $h$, giving the same bound. Elsewhere away from contacts $h$ is bounded below. Thus $V+Ch$ majorizes the indicator for large $C$. Its measured coefficients then have the same signs as those of $h$. Their maximizing box endpoints are fixed by the unique feasible law, on whose support $V+Ch$ equals the reward. This proves dual attainment also at the boundary. For comparison, exact first and second moments of a point mass at an interior survival coordinate $a$ determine that law, yet the continuous reward $|x-a|$ cannot have a differentiable touching majorant at zero value. General continuous risks need not share indicator dual attainment on the boundary.
+\subsection{A sharp support count for unions of intervals}\label{irregular:section}
+Write $x=e^{-K}$ in fixed time units and $I=[l,1]$, $0\le l<1$.
+Positive $l$ imposes a physical upper rate, while $l=0$ includes the compactifying point.
+The $n\ge1$ distinct positive reading times $t_i$ give $\phi(x)=(x^{t_1},\ldots,x^{t_n})$.
+For a union $A\subset I$ of $b\ge1$ disjoint nonempty closed intervals (singletons allowed),
+maximize $\mu(A)$ over probability laws with $\int\phi\,d\mu$ in a feasible closed box $B$.
+Upper semicontinuity and compactness give attainment. A certificate $Q=c_0+\sum c_i x^{t_i}$
+majorizes $\mathbf1_A$. Its upper bound equals $c_0+\sup_{y\in B}\sum c_i y_i$.
+Equality forces support on the contact set and fixes the observed moment at the appropriate
+band endpoint for every nonzero $c_i$.
+
+\begin{theorem}[Sharp number of rates for interval unions]\label{irregular:support}
+For every specified grid of $n$ times and each $I$ above, the worst-case minimum number
+of atoms in an optimizing law, over feasible boxes and targets with $b$ components, is
+\[
+ S(n,b)=\min\{n+1,\ \lfloor n/2\rfloor+2b+1\}.
+\]
+The worst case can be realized with strictly positive widths on all bands and with all $b$
+intervals nondegenerate. For a nonconstant optimal certificate with $m$ nonconstant terms,
+its $k$ contact points satisfy $2k\le m+e+T$. Here $e$ counts contacts at a domain endpoint
+or target boundary and $T$ counts changes of the indicator among the ordered contacts.
+\end{theorem}
+\begin{proof}
+A nonzero combination of $s$ distinct powers has at most $s-1$ positive zeros counted with
+multiplicity: divide by the smallest power, differentiate and apply Rolle's theorem
+inductively. For a system including the constant, a zero at $0$ may be counted once by
+deleting the vanishing constant coefficient before applying the positive zero bound.
+This also implies nonsingularity of Hermite interpolation with interior derivative
+conditions. The derivative of $Q$ has at most $m-1$ positive zeros. All contacts are among
+the zeros of $Q$ or $Q-1$, hence finite. Each of the $k-e$ ordinary interior contacts is a
+stationary point. An additional derivative zero lies strictly between consecutive contacts
+of the same height. Thus $(k-e)+(k-1-T)\le m-1$. Since $e\le2b+2$, $T\le2b$, this
+proves the bound whenever a nonconstant certificate is available. Carath\'eodory reduces
+the support to $n+1$ while preserving every moment within the contact set.
+
+Write $M=\operatorname{conv}\phi(I)$. It has nonempty interior by independence.
+If $B$ meets $\operatorname{int}M$ and the maximum is below one, a nonconstant certificate
+exists. Indeed the upper hypograph of attainable moment--mass pairs is closed convex. Its
+upper boundary as a function of $y\in M$ is concave and upper semicontinuous. The convex
+sum rule applied to its negative and the box indicator gives a supporting affine majorant at
+the optimizing $y$ with the required endpoint signs: $\operatorname{ri} B$ intersects
+$\operatorname{int}M$ by taking a short segment from $B\cap\operatorname{int}M$ toward
+$\operatorname{ri}B$. Testing this majorant on point masses gives the certificate.
+A constant majorant for a nonempty $A$ cannot attain a value below one.
+If $B$ only touches $\partial M$, separation gives a nonconstant nonnegative generalized
+polynomial vanishing on the support of every feasible law: subtract the separating
+functional's support value and choose its sign. Interior zeros count at least twice,
+endpoints at least once. There are at most $\lfloor(n+2)/2\rfloor$ distinct zeros.
+
+If the maximum is one, fix a feasible exact moment $y$ generated entirely on $A$.
+If $A$ consists of isolated points, ordinary Carath\'eodory gives at most $\min(n+1,b)$
+atoms. Otherwise $M_A=\operatorname{conv}\phi(A)$ has nonempty interior. At its boundary,
+a nonzero supporting polynomial is nonnegative on $A$ and zero at all representing nodes.
+For $y$ in its interior, maximize a new channel $x^\tau$ at that fixed $y$ with $\tau>0$
+distinct from all the times. Its finite concave value has a supporting affine majorant at
+the interior point. Subtract $x^\tau$ from that majorant on $\phi(A)$ to obtain a nonzero
+generalized polynomial nonnegative on $A$, zero on an optimizing representation.
+There are at most $n+1$ zeros counted with multiplicity. All except at most $2b$ endpoints
+count at least twice. Thus some optimizer uses at most $\lfloor(n+1+2b)/2\rfloor$ atoms,
+also subject to the $n+1$ bound.
+
+For sharpness first use $2d$ times, $d\ge1$, and put $b'=\min(b,d)$.
+Choose $d+1$ ordered valley nodes, including both endpoints of $I$. Prescribe value zero
+at both endpoints and at $b'-1$ interior valleys, and value one at the other $d-b'$ valleys.
+Prescribe zero first derivative at every interior valley. These $2d$ Hermite conditions on
+the $2d+1$ dimensional space including the constant are independent: the first $2d$ basis
+functions have an invertible interpolation matrix by the zero count. The homogeneous solution
+$h$ is unique up to scaling. Its value vanishes at the endpoints, its interior valley zeros
+are exactly double, and it has no further zeros. Choose its sign positive between valleys.
+To any interpolant add a sufficiently large positive multiple of $h$ that the value at one
+selected point of each inter-valley gap exceeds one. Each gap now has an interior
+maximum. These $d$ maxima and $d-1$ stationary valleys use up the entire derivative zero
+count. Each intervening arc is strictly monotone and $Q$ is nonnegative.
+The superlevel set $A_0=\{Q\ge1\}$ consists of $b'$ nondegenerate intervals. There are
+$b'+1$ zero valleys, $d-b'$ unit valleys and $2b'$ level crossings. These give the full
+contact list of $k=d+2b'+1$ points. The derivative count forces all $2d$ nonconstant
+coefficients to be nonzero. If $b>b'$, delete $b-b'$ small, disjoint open subintervals
+strictly within a region where $Q>1$. The resulting target has $b$ intervals and keeps
+the same contacts.
+
+For $n=2d$ or $2d+1$, apply the construction with any $2d$ of the specified times.
+On the contact list take all $n$ moments, including the remaining time in the odd case.
+Any $\min(k,n+1)$ distinct images are affinely independent by the generalized Vandermonde
+property. Their full convex hull has dimension $s-1$ for $s=\min(k,n+1)$. Choose in its
+relative interior a vector $y$ outside the finite union of hulls generated by fewer than
+$s$ contacts. It has positive distance from that compact union and admits a representation
+positive on every contact (subtract a small multiple of the full barycenter and renormalize).
+Set each used row's upper endpoint to $y_i$ if $c_i>0$, and its lower endpoint to $y_i$
+if $c_i<0$, with positive width on the other side. For the unused time, if any, give it a
+positive-width band centered at $y_i$ with half-width less than the preceding distance.
+Equality with the integrated certificate holds for the chosen law. It forces every optimum
+to use only contacts and to match $y_i$ on all $2d$ used rows. Every permitted optimal
+moment vector is thus too close to $y$ to be representable by fewer than $s$ contacts.
+Since $s=S(n,b)$, this proves sharpness. For even $n$ with $k\le n+1$, all the weights
+are unique by affine independence.
+For $n=1$, take a nondegenerate closed target interval below the upper domain endpoint in
+$x$. Set the reading's lower bound strictly between the channel values at the interval's
+right end and the upper domain endpoint. The affine function in $x^{t_1}$ equal to one
+at the former and zero at the latter is a majorant. A law giving positive mass to both
+contacts to match the lower band endpoint reaches its bound. Additional intervals strictly
+to the left, disjoint and avoiding contacts, preserve the example. This gives $S(1,b)=2$.
+\end{proof}
+This is a worst-case minimum over optimizing laws. Each finite physical cap has the same
+sharp result. In the compactification an optimizer putting mass at $x=0$ requires a
+separate attainment analysis in the space of finite rates.
+
+In particular this gives an exact finite-dimensional primal formula without first
+finding the supporting hyperplane. Write $s=S(n,b)$. For each integer $j=0,\ldots,s$,
+maximize $\sum_{i=1}^j w_i$ over the simplex of $s$ weights with
+$x_1,\ldots,x_j\in A$, $x_{j+1},\ldots,x_s\in I$, and
+$\sum_i w_i\phi(x_i)\in B$. Take the largest value among the feasible programs.
+Every objective so obtained is bounded above by the target mass of its own law.
+Conversely one can order a sharp atomic optimizer with all target nodes first
+and pad with zero weights. Each problem is compact, has at most $2s-1$ real
+parameters after normalization, and can be nonconvex. The sharpness concerns the
+atom count. It makes no claim about optimal arithmetic running time.
+
+\paragraph{Checking a certificate for an arbitrary compact target.}
+Nonnegativity on $I$ requires testing both endpoints and the interior critical points. On
+each closed monotonicity interval of $Q$ test $Q\ge1$ at the downhill-most point of $A$
+in that interval, if the intersection is nonempty. These at most $m$ target tests suffice
+for any compact $A$. Finite interval unions allow direct intersection queries; an abstract
+closed set requires an extremal-point oracle. Critical points can be isolated in exact real
+arithmetic by repeatedly dividing by the lowest power, differentiating, and solving at most
+one strictly monotone equation per resulting interval, checking stationary endpoints for
+multiple roots. Exact sign or equality information is needed for coincidences. The
+sign-variation version of the zero bound can further reduce the count
+\cite{jameson}.

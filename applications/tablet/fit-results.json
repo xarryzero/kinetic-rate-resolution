@@ -1,0 +1,150 @@
+{
+  "grid_range_per_minute": [
+    0.001,
+    0.1
+  ],
+  "time_minutes": [
+    30,
+    60,
+    90,
+    180
+  ],
+  "zero_order_penalty": "lambda*sum(bin_mass^2)/delta_log_k",
+  "grids": [
+    {
+      "fits": [
+        {
+          "lambda_zero_order": 0.0,
+          "grid_size": 61,
+          "loo_mse": 0.0013334647737573094,
+          "rmse_pp": 2.416481061431075,
+          "target_fraction": 0.0,
+          "support_above_1e_7": 2,
+          "max_calibrated_error_ratio": 1.162356016408973
+        },
+        {
+          "lambda_zero_order": 1e-06,
+          "grid_size": 61,
+          "loo_mse": 0.001334832073897686,
+          "rmse_pp": 2.416508303976002,
+          "target_fraction": 0.0,
+          "support_above_1e_7": 2,
+          "max_calibrated_error_ratio": 1.1577185207704943
+        },
+        {
+          "lambda_zero_order": 0.0001,
+          "grid_size": 61,
+          "loo_mse": 0.0013681040992623572,
+          "rmse_pp": 2.4775523703537004,
+          "target_fraction": 0.0,
+          "support_above_1e_7": 6,
+          "max_calibrated_error_ratio": 1.186453194371944
+        },
+        {
+          "lambda_zero_order": 0.001,
+          "grid_size": 61,
+          "loo_mse": 0.00148713660426899,
+          "rmse_pp": 2.7018789174333624,
+          "target_fraction": 0.0,
+          "support_above_1e_7": 12,
+          "max_calibrated_error_ratio": 1.3151654435631903
+        },
+        {
+          "lambda_zero_order": 0.01,
+          "grid_size": 61,
+          "loo_mse": 0.0020304207517113236,
+          "rmse_pp": 3.5652097572130135,
+          "target_fraction": 0.08710322488577131,
+          "support_above_1e_7": 25,
+          "max_calibrated_error_ratio": 1.7861059330008018
+        },
+        {
+          "lambda_zero_order": 0.1,
+          "grid_size": 61,
+          "loo_mse": 0.004888091469215115,
+          "rmse_pp": 6.425425937325069,
+          "target_fraction": 0.43947520579602206,
+          "support_above_1e_7": 50,
+          "max_calibrated_error_ratio": 3.3791905222263936
+        }
+      ],
+      "loo_selected_lambda": 0.0
+    },
+    {
+      "fits": [
+        {
+          "lambda_zero_order": 0.0,
+          "grid_size": 121,
+          "loo_mse": 0.0013357445713662267,
+          "rmse_pp": 2.4148294972748547,
+          "target_fraction": 0.0,
+          "support_above_1e_7": 2,
+          "max_calibrated_error_ratio": 1.1592926348685986
+        },
+        {
+          "lambda_zero_order": 1e-06,
+          "grid_size": 121,
+          "loo_mse": 0.0013382614014107793,
+          "rmse_pp": 2.4171010390738448,
+          "target_fraction": 0.0,
+          "support_above_1e_7": 3,
+          "max_calibrated_error_ratio": 1.1652571191233627
+        },
+        {
+          "lambda_zero_order": 0.0001,
+          "grid_size": 121,
+          "loo_mse": 0.0013693589061362973,
+          "rmse_pp": 2.4799948431753194,
+          "target_fraction": 0.0,
+          "support_above_1e_7": 12,
+          "max_calibrated_error_ratio": 1.1878575369889905
+        },
+        {
+          "lambda_zero_order": 0.001,
+          "grid_size": 121,
+          "loo_mse": 0.0014874687767601907,
+          "rmse_pp": 2.7041692227235243,
+          "target_fraction": 0.0,
+          "support_above_1e_7": 24,
+          "max_calibrated_error_ratio": 1.3171983086204473
+        },
+        {
+          "lambda_zero_order": 0.01,
+          "grid_size": 121,
+          "loo_mse": 0.002030114718340219,
+          "rmse_pp": 3.565464339834692,
+          "target_fraction": 0.08639849959222166,
+          "support_above_1e_7": 49,
+          "max_calibrated_error_ratio": 1.7865873779245816
+        },
+        {
+          "lambda_zero_order": 0.1,
+          "grid_size": 121,
+          "loo_mse": 0.004876140816089023,
+          "rmse_pp": 6.416375369186684,
+          "target_fraction": 0.4391175930041119,
+          "support_above_1e_7": 99,
+          "max_calibrated_error_ratio": 3.3703287711768573
+        }
+      ],
+      "loo_selected_lambda": 0.0
+    }
+  ],
+  "two_rate": {
+    "rmse_pp": 2.4133635481292792,
+    "target_fraction": 0.0,
+    "support_above_1e_7": 2,
+    "max_calibrated_error_ratio": 1.1634103623916259,
+    "rates": [
+      0.015730525510481708,
+      0.015730525522573632
+    ],
+    "weights": [
+      0.5619023231324828,
+      0.4380976768675172
+    ],
+    "number_of_starts": 18
+  },
+  "grid_lp_extra_halfwidth": 0.004167104469678776,
+  "grid_lp_survival_nodes": 2001
+}

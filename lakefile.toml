@@ -1,0 +1,119 @@
+name = "FiniteKineticResolution"
+version = "1.0.0"
+defaultTargets = ["Transverse", "CollisionProfiles", "DesignTail", "GridCertificate", "ExpZeros", "ExponentialZeros", "PointGram", "AnchorEnergy", "T1", "T2", "T3", "TwoReadings", "NodalRecovery", "RealNodes", "PhysicalBasis", "PhysicalLaw", "Acceptance3", "CompleteThird", "T2Bounds", "T2Gram", "BoundarySigns", "CompleteFirst", "T2Primal", "CompleteSecond", "RateCoordinates", "PaperCore", "T2Nonvacuity"]
+
+[leanOptions]
+warningAsError = true
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "c44e0c8ee63ca166450922a373c7409c5d26b00b"
+
+[[lean_lib]]
+name = "Transverse"
+srcDir = "baseline/lean"
+
+[[lean_lib]]
+name = "CollisionProfiles"
+srcDir = "baseline/lean"
+
+[[lean_lib]]
+name = "DesignTail"
+srcDir = "baseline/lean"
+
+[[lean_lib]]
+name = "GridCertificate"
+srcDir = "cert"
+
+[[lean_lib]]
+name = "ExpZeros"
+srcDir = "irregular"
+
+[[lean_lib]]
+name = "ExponentialZeros"
+srcDir = "cluster"
+
+[[lean_lib]]
+name = "PointGram"
+srcDir = "matrix"
+
+[[lean_lib]]
+name = "AnchorEnergy"
+srcDir = "matrix"
+
+[[lean_lib]]
+name = "T1"
+srcDir = "formal"
+
+[[lean_lib]]
+name = "T2"
+srcDir = "formal"
+
+[[lean_lib]]
+name = "T3"
+srcDir = "formal"
+
+[[lean_lib]]
+name = "TwoReadings"
+srcDir = "formal"
+
+[[lean_lib]]
+name = "NodalRecovery"
+srcDir = "formal"
+
+[[lean_lib]]
+name = "RealNodes"
+srcDir = "formal"
+
+[[lean_lib]]
+name = "PhysicalBasis"
+srcDir = "formal"
+
+[[lean_lib]]
+name = "PhysicalLaw"
+srcDir = "formal"
+
+[[lean_lib]]
+name = "Acceptance3"
+srcDir = "formal"
+
+[[lean_lib]]
+name = "CompleteThird"
+srcDir = "formal"
+
+[[lean_lib]]
+name = "T2Bounds"
+srcDir = "formal"
+
+[[lean_lib]]
+name = "T2Gram"
+srcDir = "formal"
+
+[[lean_lib]]
+name = "BoundarySigns"
+srcDir = "formal"
+
+[[lean_lib]]
+name = "CompleteFirst"
+srcDir = "formal"
+
+[[lean_lib]]
+name = "T2Primal"
+srcDir = "formal"
+
+[[lean_lib]]
+name = "CompleteSecond"
+srcDir = "formal"
+
+[[lean_lib]]
+name = "RateCoordinates"
+srcDir = "formal"
+
+[[lean_lib]]
+name = "PaperCore"
+srcDir = "formal"
+
+[[lean_lib]]
+name = "T2Nonvacuity"
+srcDir = "formal"

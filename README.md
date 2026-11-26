@@ -16,7 +16,7 @@ Zhang, K. (2026). *How much rate heterogeneity can finite kinetic data hide?* (V
 
 [Preprint PDF](https://zenodo.org/api/records/24566956/files/Kinetic-Rate-Resolution-v1.0-Manuscript.pdf/content) · [Mathematical supplement PDF](https://zenodo.org/api/records/24566956/files/Kinetic-Rate-Resolution-v1.0-Supplement.pdf/content) · [Public reproduction ZIP](https://zenodo.org/api/records/24566956/files/Kinetic-Rate-Resolution-v1.0-Reproduction.zip/content)
 
-[Zenodo record](https://doi.org/10.5281/zenodo.24566956) · [Published file checksums](https://zenodo.org/api/records/24566956/files/SHA256SUMS/content)
+[Zenodo preprint record](https://doi.org/10.5281/zenodo.24566956) · [Zenodo software archive, v1.0.0](https://doi.org/10.5281/zenodo.24567773) · [Published file checksums](https://zenodo.org/api/records/24566956/files/SHA256SUMS/content)
 
 A decay trace can fit a small number of exponentials even when many different rate distributions match the same readings. This work takes finite sampling times and measurement bands as inputs. It bounds the signal that any compatible positive mixture of first-order decays can place at a prescribed rate or in a chosen lifetime window.
 
@@ -63,6 +63,6 @@ AI tools assisted with mathematical exploration, candidate derivations, Lean and
 
 ## Cite and reuse
 
-[CITATION.cff](CITATION.cff) records the preferred paper citation. Cite the preprint DOI [10.5281/zenodo.24566956](https://doi.org/10.5281/zenodo.24566956) for the mathematical and scientific results. Cite the separate software DOI for the archived implementation once the software release has been deposited.
+[CITATION.cff](CITATION.cff) records the preferred paper citation. Cite the preprint DOI [10.5281/zenodo.24566956](https://doi.org/10.5281/zenodo.24566956) for the mathematical and scientific results. For the archived implementation, cite *Kinetic rate resolution: formal proofs and reproduction software*, version 1.0.0, DOI [10.5281/zenodo.24567773](https://doi.org/10.5281/zenodo.24567773).
 
 Original code is available under the [MIT License](LICENSE). The preprint, supplement and original illustrations are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The NMR echo excerpt and its combined Figure 4 adaptation are under CC BY-SA 4.0. Other upstream records retain their respective source terms. [Full licence and data notes](public_release/RIGHTS.md)

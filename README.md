@@ -3,7 +3,7 @@
 [![Zenodo preprint DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24566956.svg)](https://doi.org/10.5281/zenodo.24566956)
 
 **How much rate heterogeneity can finite kinetic data hide?**  
-Kaizhe Zhang  
+[Kaizhe Zhang](https://orcid.org/0009-0007-5676-122X)  
 School of Energy and Environment  
 City University of Hong Kong, Hong Kong SAR, China  
 kaizzhang9-c@my.cityu.edu.hk

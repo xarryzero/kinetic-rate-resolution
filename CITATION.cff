@@ -8,6 +8,7 @@ repository-code: "https://github.com/xarryzero/kinetic-rate-resolution"
 authors:
   - family-names: Zhang
     given-names: Kaizhe
+    orcid: "https://orcid.org/0009-0007-5676-122X"
     affiliation: "School of Energy and Environment, City University of Hong Kong, Hong Kong SAR, China"
     email: kaizzhang9-c@my.cityu.edu.hk
 keywords:
@@ -22,6 +23,7 @@ preferred-citation:
   authors:
     - family-names: Zhang
       given-names: Kaizhe
+      orcid: "https://orcid.org/0009-0007-5676-122X"
       affiliation: "School of Energy and Environment, City University of Hong Kong, Hong Kong SAR, China"
   year: 2026
   doi: "10.5281/zenodo.24566956"

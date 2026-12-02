@@ -3,6 +3,7 @@ message: "Cite the preferred reference for the paper and this record for the acc
 title: "Kinetic rate resolution: formal proofs and reproduction software"
 type: software
 version: "1.1.0"
+doi: "10.5281/zenodo.24757730"
 repository-code: "https://github.com/xarryzero/kinetic-rate-resolution"
 authors:
   - family-names: Zhang

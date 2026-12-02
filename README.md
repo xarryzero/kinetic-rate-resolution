@@ -2,7 +2,7 @@
 
 **Software 1.1.0.** Kaizhe Zhang, School of Energy and Environment, City University of Hong Kong. [ORCID](https://orcid.org/0009-0007-5676-122X)
 
-This package accompanies the revision of *How much rate heterogeneity can finite kinetic data hide?* The tagged article source in paper-v2/main.tex preserves the mathematical text approved for v2. Final publication identifiers accompany the [versioned article](https://doi.org/10.5281/zenodo.24757539). Compile it with pdfLaTeX. The paper asks how much specified-rate or window mass a positive distribution can hide within given exponential measurement bands. The earlier article and supplement in the repository root document the released 1.0 work.
+This package accompanies the revision of *How much rate heterogeneity can finite kinetic data hide?* The revised article source is [paper-v2/main.tex](paper-v2/main.tex). It contains the final publication identifiers for the [versioned article](https://doi.org/10.5281/zenodo.24757539). Compile it with pdfLaTeX. The paper asks how much specified-rate or window mass a positive distribution can hide within given exponential measurement bands. The earlier article and supplement in the repository root document the released 1.0 work.
 
 The formal project adds research/TrialEnergy.lean and now builds the window and three-atom supplements by default. The baseline map THEOREM_LEAN_MAP.md records the original three acceptance declarations. The extension checks the stationary energy decrement, minimality on the admissible slice and a residual estimate. The numerical readers include the independently evaluated rational projection and extreme geometry cases.
 
@@ -21,7 +21,7 @@ python reproduction/extreme_paths.py
 
 For experimental replays use the locked versions in reproduction/. Run the two source restorers and the mathematical replay as described below. Upstream dataset rights apply separately. The [v1.1.0 release](https://github.com/xarryzero/kinetic-rate-resolution/releases/tag/v1.1.0) identifies this implementation. The concept DOI links the software version history.
 
-[First paper and version history](https://arxiv.org/abs/2611.36950) · [Archived software 1.0.0](https://doi.org/10.5281/zenodo.24567773) · [Software concept record](https://doi.org/10.5281/zenodo.24567772)
+[Software v1.1.0](https://doi.org/10.5281/zenodo.24757730) · [Paper v2](https://doi.org/10.5281/zenodo.24757539) · [First paper and version history](https://arxiv.org/abs/2611.36950) · [Archived software 1.0.0](https://doi.org/10.5281/zenodo.24567773) · [Software concept record](https://doi.org/10.5281/zenodo.24567772)
 
 ## Archived v1.0 release notes and data instructions
 

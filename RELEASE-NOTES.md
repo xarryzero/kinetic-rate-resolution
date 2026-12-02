@@ -8,4 +8,4 @@ This software accompanies Kaizhe Zhang's revised preprint *How much rate heterog
 - The revised grid guidance states the interior repair hypothesis. Exact boundary data can select a point outside every finite mesh. The physical endpoint and continuum certificates remain part of the analysis.
 - The raw photon data are restored from their attributed upstream source. The code is MIT licensed. Original article text and figures use CC BY 4.0; the adapted NMR figure and NMR excerpt retain CC BY-SA 4.0.
 
-[Versioned paper](https://doi.org/10.5281/zenodo.24757539) · [arXiv version history](https://arxiv.org/abs/2611.36950) · [Software version history](https://doi.org/10.5281/zenodo.24567772) · [Earlier software v1.0.0](https://doi.org/10.5281/zenodo.24567773)
+[Archived software v1.1.0](https://doi.org/10.5281/zenodo.24757730) · [Versioned paper](https://doi.org/10.5281/zenodo.24757539) · [arXiv version history](https://arxiv.org/abs/2611.36950) · [Software version history](https://doi.org/10.5281/zenodo.24567772) · [Earlier software v1.0.0](https://doi.org/10.5281/zenodo.24567773)

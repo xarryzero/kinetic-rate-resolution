@@ -1,7 +1,7 @@
 {
   "title": "Kinetic rate resolution: formal proofs and reproduction software",
   "upload_type": "software",
-  "description": "Lean 4 proofs, numerical certificates and replay code accompanying the preprint How much rate heterogeneity can finite kinetic data hide? (DOI 10.5281/zenodo.24566956). The original software is MIT-licensed. The original publication materials are CC BY 4.0. The NMR echo excerpt and combined Figure 4 adaptation retain CC BY-SA 4.0. See public_release/RIGHTS.md for source credit and terms.",
+  "description": "Lean proofs, kernel-axiom inventory and scientific replay code for the kinetic rate resolution preprint. Includes the trial-energy module and exact-rational regression checks. See public_release/RIGHTS.md for rights and original data.",
   "creators": [
     {
       "name": "Zhang, Kaizhe",
@@ -10,7 +10,7 @@
     }
   ],
   "license": "mit",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "keywords": [
     "kinetic inverse problems",
     "Laplace mixtures",
@@ -22,7 +22,12 @@
   "access_right": "open",
   "related_identifiers": [
     {
-      "identifier": "https://doi.org/10.5281/zenodo.24566956",
+      "identifier": "10.5281/zenodo.24757539",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2611.36950",
       "relation": "isSupplementTo",
       "resource_type": "publication-preprint"
     }

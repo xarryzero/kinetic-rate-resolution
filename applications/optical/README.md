@@ -46,7 +46,7 @@ python gate_selection.py
 python certify.py
 ~~~
 
-The extraction downloads the two fixed-version source objects into a temporary directory or uses a supplied --source-dir. Their expected SHA-256 hashes are in the extractor. gate_counts.csv contains 600 rows of aggregated observation counts. The release redistributes these factual gate totals and our scripts/derived results. The original source objects and MATLAB programs are available at the authors' repository. The first draw's statistical coverage applies jointly to the two specified budgets; the 300-draw histograms are a separate descriptive stability exercise. On the approximation grid used to propose candidates, NNLS and Tikhonov have 101 variables; the main linear programs use 4,001 regular locations plus two threshold endpoints. Only the exact primal/dual audit is used to certify a continuum limit.
+The extraction downloads the two fixed-version source objects into a temporary directory or uses a supplied --source-dir. Their expected SHA-256 hashes are in the extractor. gate_counts.csv contains 600 rows of aggregated observation counts. The release supplies the extraction script and aggregate analysis. It restores the per-draw gate counts from the fixed upstream files. The original source objects and MATLAB programs are available at the authors' repository. The first draw's statistical coverage applies jointly to the two specified budgets; the 300-draw histograms are a separate descriptive stability exercise. On the approximation grid used to propose candidates, NNLS and Tikhonov have 101 variables; the main linear programs use 4,001 regular locations plus two threshold endpoints. Only the exact primal/dual audit is used to certify a continuum limit.
 
 ## Other candidate sources screened
 

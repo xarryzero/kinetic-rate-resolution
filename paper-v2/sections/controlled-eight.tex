@@ -1,0 +1,31 @@
+\subsection{When does the common curve predict a finite experiment?}\label{sec:controlled8}
+A measured sample usually has an unknown rate distribution. To test a formula for the largest hidden fraction, one needs a known reference and an independent calculation of that maximum. The following controls supply both. The reference rates and weights are prescribed. The reference centers are noiseless. In the instrument-based controls, the error widths come from the measured fluorescence or NMR records.
+
+\paragraph{A common curve for nearby rates.}
+For two equally weighted rates, start with displacements $0$ and $2\log(1+h)$ in fixed reciprocal-time units. Query the midpoint $\log(1+h)$, which carries zero reference mass. Reducing $h$ brings the rates together. Other controls reduce one weight to $h$, double the sampling interval, add a seventh-time reading, use a sparse pair of times, or adopt the relative widths of the fluorescence gates. The sparse pair uses one reference rate. For each design we choose five tolerances spanning $\xi=1/4$ to $4$. Theorem~\ref{cl:nested} predicts that dividing the allowed mass by $\omega$ brings these different experiments onto the same curve.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{applications/transition8/collapse.pdf}
+\caption{How closely does the transition law predict a finite measurement? In A the line gives $\xi/(1+\xi)$. A vertical value of $0.5$ means that half the participating fraction $\omega$ can hide. The endpoints of each vertical range are the smallest and largest certified normalized masses among six designs at one tolerance. Shading connects the five tested tolerances. Reducing the physical-rate separation brings the points closer to the line. In B two pairs of survival coordinates remain separated as the spacing $h$ within each pair decreases. Each marker gives the largest absolute error in $A/\omega$ across four configurations and three tolerances. Including the signed term in Theorem~\ref{thm:multicenter} improves finite-parameter accuracy.}\label{fig:collapse8}
+\end{figure}
+
+Across the six designs, the largest absolute discrepancy in $A/\omega$ is below $0.181$, $0.0490$ and $0.0125$ at $h=1/8,1/32,1/128$, respectively. At $\xi=1$ the fluorescence-shaped design gives $0.5610$, $0.5166$ and $0.5042$, approaching the predicted half-mass level. These calculations scale down the observed \emph{relative} error profile. At $h=1/32$, for example, the required absolute half-width in the first channel is $4.82\times10^{-8}$. The measured high-count half-width is about $0.044$. If the measured half-widths are centered on a generated two-rate trace at their actual size, all nine fluorescence bands for equally weighted sites $X=0.84,0.87$ admit a single site at $X=0.855$. This remains true down to $11.243\%$ of the measured widths. The finite-band calculation detects saturation well outside the tested transition.
+
+\paragraph{How much does the first correction buy?}
+For two separated pairs we vary the distance between the pairs, the local weights, the channel precision profile and the tolerance. At within-pair spacing $1/256$ the largest normalized error in the leading law is $6.91\times10^{-4}$ to three significant digits. The largest error after the signed correction is below $1.47\times10^{-6}$ (Figure~\ref{fig:collapse8}B). All four-site maxima satisfy the finite-parameter vertex and positive-quadrature checks.
+
+A second control centers synthetic echo readings on a known reference at $X=0.60$ and queries $X=0.69$. Its two half-widths, $0.01745$ and $0.01193$ to five decimals, come from the measured toluene echoes. A physical two-rate population and a quadratic upper certificate give the finite maximum in Table~\ref{tab:nmr-predictions}. The signed correction reduces the survival-coordinate error from $6.403$ to $0.252$ percentage points.
+
+\begin{table}[htbp]\centering
+\begin{tabular}{@{}lrr@{}}\toprule
+Calculation & Signal at query (\%) & Absolute error (pp)\\\midrule
+Certified finite maximum & 73.825 & 0.000\\
+Physical-rate leading law & 82.375 & 8.550\\
+Survival-coordinate leading law & 80.227 & 6.403\\
+Survival law with signed correction & 74.077 & 0.252\\\bottomrule
+\end{tabular}
+\caption{A known reference at measured NMR precision. Errors are percentage points of total signal, calculated before rounding. The generated signal centers allow each forecast to be checked against the physical extremum.}\label{tab:nmr-predictions}
+\end{table}
+
+\paragraph{A finite-precision decision rule.}
+Choose the acceptable error on the hidden mass before using a prediction $\omega p$. If a feasible population and a global certificate enclose the true maximum between $L$ and $U$, the error is at most $\max\{|L-\omega p|,|U-\omega p|\}$. Use the formula at the requested accuracy when this bound fits the tolerance. Otherwise report the certified interval or tighten it. For the NMR control, a tolerance of half a percentage point accepts the signed prediction. The proof of the asymptotic law supplies uniformity as the separation shrinks. This finite calculation supplies the numerical error at the chosen experiment.

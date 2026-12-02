@@ -1,6 +1,6 @@
 name = "FiniteKineticResolution"
-version = "1.0.0"
-defaultTargets = ["Transverse", "CollisionProfiles", "DesignTail", "GridCertificate", "ExpZeros", "ExponentialZeros", "PointGram", "AnchorEnergy", "T1", "T2", "T3", "TwoReadings", "NodalRecovery", "RealNodes", "PhysicalBasis", "PhysicalLaw", "Acceptance3", "CompleteThird", "T2Bounds", "T2Gram", "BoundarySigns", "CompleteFirst", "T2Primal", "CompleteSecond", "RateCoordinates", "PaperCore", "T2Nonvacuity"]
+version = "1.1.0"
+defaultTargets = ["Transverse", "CollisionProfiles", "DesignTail", "GridCertificate", "ExpZeros", "ExponentialZeros", "PointGram", "AnchorEnergy", "T1", "T2", "T3", "TwoReadings", "NodalRecovery", "RealNodes", "PhysicalBasis", "PhysicalLaw", "Acceptance3", "CompleteThird", "T2Bounds", "T2Gram", "BoundarySigns", "CompleteFirst", "T2Primal", "CompleteSecond", "RateCoordinates", "PaperCore", "T2Nonvacuity", "WindowCertificate", "ThreeAtom", "TrialEnergy"]
 
 [leanOptions]
 warningAsError = true
@@ -117,3 +117,15 @@ srcDir = "formal"
 [[lean_lib]]
 name = "T2Nonvacuity"
 srcDir = "formal"
+
+[[lean_lib]]
+name = "WindowCertificate"
+srcDir = "research"
+
+[[lean_lib]]
+name = "ThreeAtom"
+srcDir = "research"
+
+[[lean_lib]]
+name = "TrialEnergy"
+srcDir = "research"

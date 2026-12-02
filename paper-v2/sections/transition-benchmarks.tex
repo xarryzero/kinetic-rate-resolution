@@ -1,0 +1,38 @@
+\section{Transition-law benchmarks}
+\paragraph{Three nearby rates and one extra reading.}
+Take six equally precise readings at times $1,\ldots,6$ and $k_*=\log 2$ in reciprocal time units. Give equal weights to three physical displacements $0$, $2\log(1+h^2)$ and $\log(1+h)$, and query the intermediate displacement $\log(1+h^2)$. One reference gap is of order $h^2$, while the outer rate is of order $h$ away. The anchor has zero weight in the reference. Nevertheless $S\to3/2$, $D^2/h^{10}\to1$, and the grid-design formula of the main article gives $C=728$. At tolerance $\eta=h^{10}/728$ the largest compatible anchor fraction tends to $2/5$.
+
+The finite-$h$ statement is stronger than a fitted slope. For every $0<h\le1/32$ an integer-polynomial certificate gives $2/5<A_h<2/5+h$. At $h=1/32$ the maximum is $0.4167065509$ to ten decimal places. The raw moment matrix at this scale has infinity-norm condition number $6.79\times10^{17}$. Rounding its exact entries to binary64 and solving directly gives $0.2587118847$ on the recorded implementation. Assembling the normalized form from the reference parameters and its structured moment update gives $0.4167065509$, with condition number about $1.68$. These are different input scenarios. Re-expressing already rounded raw moments cannot recover discarded information. The exact checks in the finite-scale certificate in Section~\ref{app:nested-examples} use rational arithmetic.
+
+There is a concrete design consequence. Keep the same tolerance at every measurement and add a reading at time seven. Minimizing the design cost over the seven possible six-row subsets now gives $C=2132/7$ at $(1,2,3,4,6,7)$. The new limiting hidden fraction is
+\[
+ \left(\frac32+\frac{728}{2132/7}\right)^{-1}=\frac{82}{319}=0.25705\ldots .
+\]
+The seventh reading excludes about fourteen additional percentage points of hidden mass in this asymptotic experiment. The reference rates and the precision of each instrument reading have stayed fixed at each $h$. No claim of global optimality over all additional times is needed for this comparison. In general, a candidate time can be evaluated by recomputing this design cost, with its achievable precision reflected in $\sigma_j$.
+
+A weak component changes both the tolerance and the mass scale. With two reference rates at displacements $0,2\log(1+h)$, weights $h,1-h$, four consecutive readings with unit widths, and query $\log(1+h)$, one has $\omega=4h(1-h)$, $d^2\sim4h^5$ and $C=80$. At tolerance $h^5/20$, the largest hidden fraction is $2h+o(h)$. In the three-rate example it stays of order one.
+
+\paragraph{Timing a measurement of a suspected split.}
+If the competing physical models are specified in advance, their useful measurement times can sometimes be found without solving an extremal problem. Compare a rate $k$ with an equal split at $k-s,k+s$, where $0<s<k$. The difference in surviving signal is
+\[
+ \Delta(t)=e^{-kt}\{\cosh(st)-1\}.
+\]
+With the same absolute precision available at all times, its maximum occurs at
+\[
+ t_{\rm pair}=\frac{2}{s}\operatorname{atanh}(s/k)\ \longrightarrow\ 2/k
+ \quad (s/k\to0,\ k\ \text{fixed}).
+\]
+Indeed, the derivative at $t>0$ has the sign of $s-k\tanh(st/2)$. Thus a reading near two central lifetimes is most informative for this particular pair when the split is small. To exclude one prediction for every allowed reading from the other, the signal difference must exceed twice the absolute half-width. The unrestricted population question uses the resolution function of the main article.
+
+\paragraph{Two separated pairs.}
+For the separated-rate theorem of the main article, take survival coordinates
+$x=(1/4,1/4+h,3/4,3/4+h)$, $z=1/4+h/2$ and weights $(1,2,3,4)/10$.
+Use $\eta/d^2=1/16$ and $\sigma=(1,2,1,2,1,2,1,2)$. The product formula gives $\epsilon=O(h)$ even though the two centers remain half a survival unit apart. The entries in Table~\ref{tab:separated} are rounded from exact fractions. For $h=1/128$ the absolute normalized error decreases from $9.04\times10^{-4}$ to $4.32\times10^{-6}$ when the signed correction is included.
+\begin{table}[htbp]\centering
+\begin{tabular}{@{}lrrr@{}}\toprule
+$h$ & Exact $A/\omega$ & $f(\xi)$ & Including correction\\\midrule
+$1/64$ & 0.689686488 & 0.691356788 & 0.689704726\\
+$1/128$ & 0.685900931 & 0.686804748 & 0.685905249\\\bottomrule
+\end{tabular}
+\caption{Two separated pairs of rates. The exact values use both the admissible moment vertex and a positive physical quadrature.}\label{tab:separated}
+\end{table}

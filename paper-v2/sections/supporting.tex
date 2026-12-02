@@ -1,0 +1,90 @@
+\section{Additional limiting regimes and certified examples}
+These derivations accompany the article. In \eqref{eq:supp-nested-summary}, $A_h$ denotes the nested three-rate example. In general $A$ is the maximum allowed mass at the queried rate, $S=\omega^{-1}$, $d^2=P(z)^2/S$, $\eta$ is the raw half-width multiplier, and $C$ denotes the design coefficient in the single-cluster theorem. The finite envelope below pertains to the nested three-rate data at $\eta=h^{10}/728$.
+\begin{equation}\label{eq:supp-nested-summary}
+ 2/5<A_h<2/5+h,\qquad 0<h\le1/32 .
+\end{equation}
+\paragraph{A critical exponent of ten from three rates.}
+For times $1,\ldots,6$ with equal widths, take $k_*=\log2$, equal weights at displacements $0,2\log(1+h^2),\log(1+h)$, and anchor $z=\log(1+h^2)$. Here $S\to3/2$, $D^2/h^{10}\to1$, and $C=728$. At $\eta/h^{10}\to\lambda>0$ the sharp limit is $(3/2+1/(728\lambda))^{-1}$. At $\eta\ll h^{10}$ the limit is zero by monotonicity. Throughout $h^{10}\ll\eta\ll h^2$ the limit is $2/3$. For the lower bound send $\lambda$ to infinity at the finer transition. For the upper bound, with $X=e^{-K}$ let $a=e^{-(k_*+\log(1+h))}$ and $b=e^{-(k_*+z)}$. The globally nonnegative quadratic $(X-a)^2/(b-a)^2$ is one at the anchor, costs $2/3+O(h)$ on the reference and amplifies the reading errors by $O(h^{-2})$. Thus even error much larger than $h^{10}$ can leave a macroscopic portion of the total mass unavailable at the anchor. When $\eta\gg h^2$ the limit is one: an interior rate at distance $O(h)$ from the anchor and mass $O(1)$ can match its first displacement moment. More explicitly, for fixed $\epsilon\in(0,1)$ give $1-\epsilon$ to the anchor, and $\epsilon$ to the unique rate matching the mean displacement of the reference. Its displacement is $O(h/\epsilon)$ and it is physical for small $h$. Taylor's theorem bounds every resulting reading discrepancy by $O_\epsilon(h^2)$. Send $\epsilon\downarrow0$.
+
+At the intermediate coarse transition $\eta/h^2\to\lambda>0$, the scaled reference tends to mass $2/3$ at zero and $1/3$ at one, and the scaled anchor tends to zero. With $C_{*,2}=4$ from the same six readings, the limiting anchor mass is
+\[
+ \left(1+\frac{1/9}{2/9+4\lambda}\right)^{-1}.
+\]
+Indeed, use the degree-two construction with the ordinary scaled first two moments of this reference. Their limiting values both equal $1/3$; adding the sharp positive $4\lambda$ to the second gives the stated degree-one Christoffel kernel at zero. Its monic orthogonal polynomial $x-1/3$ has nonzero value at zero. The degree-one anchored quadrature has positive weights at the anchor and one simple distinct finite node, so its Jacobian stays nonsingular under the moving moments and anchor. Taylor recovery at all six times and a two-time global double-zero majorant give the same upper and lower limits as in the common-scale polynomial reduction. Thus the transition powers in this example are ten and two, with no transition at six or four.
+
+\paragraph{Two separated tails on an irrational time grid.}
+Take $t_1=1$, $t_2=\rho=\sqrt 2$ and $A=[0,a]\cup[b,1]$, $a=1/4$, $b=3/4$.
+The observed bands are $[0.50,0.51]$ and $[0.38,0.39]$.
+Put $m=(b^\rho-a^\rho)/(b-a)$ and $c=(m/\rho)^{1/(\rho-1)}$.
+Strict convexity gives $a<c<b$. The tangent gap
+$g(x)=x^\rho-c^\rho-m(x-c)$ is minimized at $c$, and $g(a)=g(b)>0$.
+Thus $Q=g/g(a)$ majorizes the two-tail indicator with exactly three contacts $a,c,b$.
+The maximum fraction and realizing weights are
+\[
+ p=\frac{0.39-c^\rho-m(0.50-c)}{g(a)},\qquad
+ w_c=1-p,\quad w_b=\frac{0.50-c-p(a-c)}{b-a},\quad w_a=p-w_b .
+\]
+All three weights are positive and give moments $0.50$ and $0.39$ by substitution.
+The two nonzero coefficients and affine independence give uniqueness.
+Numerical enclosures and a separate original-band linear program are supplied in the archive.
+All three optimizing physical rates are finite.
+
+The directed calculation gives $p=0.52829535744388\ldots$; a mesh with $12\,801$
+points that omits $c$ gives $0.528295356697$. As a sharp one-interval example take physical
+survival support $[1/5,1]$, times $1,2,3,4$, and target $[2/5,4/5]$. Write
+$Y=(5x-3)/2$ and $Q=1+(1/4-Y^2)Y^2/(3/4)$. It majorizes the target indicator,
+with contacts exactly at $x=i/5$, $i=1,\ldots,5$. Take the equal-weight moments there,
+and place each at its corresponding band endpoint according to the sign of the coefficient
+of $Q$, with width $1/1000$ on the other side. The sharp fraction is $3/5$ and the
+Vandermonde determinant is $288/9765625$. Hence every optimizing law uses all five
+rates with equal weights. All moment bounds and this certificate are checked in rational
+arithmetic in the supplied program.
+\paragraph{Checks in exact arithmetic.}
+For $I=[0,1]$, exact first and second moments $1/2,2/5$, and $z=1/2$, the ordinary Gram bound equals one. The interval localizer gives $(1/2-2/5)/(1/4)=2/5$. It is attained by masses $3/10,2/5,3/10$ at $0,1/2,1$. In physical finite rates this supremum is approached but cannot be attained. A disconnected-target example has bands $1/2\le y_1\le51/100$, $27/100\le y_2\le9/32$ and target $[0,1/4]\cup[3/4,1]$. The sharp mass is $1/2$, by the certificate $16(x-1/2)^2$ and masses $1/4,1/2,1/4$ at $1/4,1/2,3/4$. The supplied generic solver uses exact rational-polynomial feasibility with singular semidefinite blocks allowed. It returns certified dyadic brackets and, on request, recovers an algebraic atomic lower witness independently from the block computation. Finite time limits can leave a decision unresolved. Principal-minor encoding grows exponentially in block dimension, so the decisive parameter for this implementation is the largest integer power after common-unit reduction.
+
+A sparse-time example on $[1/5,1]$ uses powers $(1,2,4,5)$, anchor $2/5$,
+and masses $(1,3,1,2)/7$ at $(1,2,3,5)/5$. Take these readings as the upper,
+lower, upper and lower bounds, respectively, widening each band by $1/100$ on the
+other side. The certificate $(6250/37)(x-1/5)(1-x)(x-3/5)^2(x+5/6)$ has
+zero cubic coefficient, equals one at the anchor, and gives the exact value $3/7$.
+All four nodes are necessary.
+\section{Alternating certificates for a prescribed rate}\label{p4:alternating}
+Put $x=e^{-\tau K}$ for any time unit $\tau>0$. Write $I=[l,u]\subset[0,1]$, $l<u$, with $l=0$ allowing the infinitely fast endpoint. Let $0=\lambda_0<\lambda_1<\cdots<\lambda_n$, with $\lambda_i=t_i/\tau$ and $x^0=1$ everywhere. Let the finite closed box $B=\prod_{i=1}^n[L_i,U_i]$ meet the normalized moment body $M=\operatorname{conv}\{(x^{\lambda_1},\ldots,x^{\lambda_n}):x\in I\}$. For $Q=\sum c_i x^{\lambda_i}$ write
+\begin{equation}\label{eq:supp-box}
+ F_B(Q)=c_0+\sum_{c_i>0,\ i>0}c_iU_i+\sum_{c_i<0,\ i>0}c_iL_i.
+\end{equation}
+At $z\in I$ seek $A_B(z)=\max_{\mu:\,m(\mu)\in B}\mu(\{z\})$, with probabilities on $I$. Compactness and upper semicontinuity give attainment.
+
+The alternating geometry of moment boxes is classical. Kre\u{\i}n and Nudel'man, \href{https://doi.org/10.1090/mmono/050}{Chapter VI, Theorems 1.1, 4.4 and 5.1--5.3}, analyze alternating supporting normals, motion of prescribed maximal atoms, and extrema for one-sided integral objectives. We give a self-contained selected-row formula for power readings, including singular boxes.
+
+\begin{theorem}[Alternating subgrid formula]\label{matrix:alternating}
+For every such box, including zero widths, and any prescribed point including an endpoint, the maximizing law is unique. The sharp value is the following finite-dimensional minimum.
+
+Select a nonempty subset $J\subset\{0,\ldots,n\}$, $m=|J|$. Choose a multiset of $m-1$ roots in $I\cap(0,\infty)$ away from $z$; interior roots have even multiplicity. In the selected span require all these zeros with their multiplicities. The nullspace is one-dimensional. Take the nonnegative orientation and normalize at $z$ whenever its value there is positive. At $l=0$, there is also a compulsory zero there when $0\notin J$. Then
+\begin{equation}\label{eq:supp-subgrid}
+ A_B(z)=\min_{J,\ {\rm roots}} F_B(Q),\qquad Q(z)=1 .
+\end{equation}
+The nonzero coefficients strictly alternate in increasing exponent order. By \eqref{eq:supp-box}, only alternating band endpoints on the selected measurement rows enter a certificate. The optimizer is supported on $z$ and the zeros of an optimal certificate. Its weights solve linear equations on these nodes using normalization and the selected endpoint readings. For $n\ge1$ at most $\lfloor n/2\rfloor+2$ rates suffice. This uniform count is sharp on compact physical rate intervals.
+\end{theorem}
+\begin{proof}
+To prove \eqref{eq:supp-subgrid}, first observe that $A_B(z)$ is the infimum of $F_B(Q)$ over $Q\ge0$, $Q(z)=1$. The convex set $\{(m(\mu),s):s\le\mu(\{z\})\}$ is closed by weak compactness. Separate it strictly from the compact $B\times\{A_B(z)+\epsilon\}$. The coefficient on $s$ is nonnegative by downward closure and is positive since the moment projections intersect. Division gives an affine majorant of the indicator (test point masses) with box upper expectation below $A_B(z)+\epsilon$. Scaling down to $Q(z)=1$ preserves the bound since $F_B(Q)\ge0$ for nonnegative $Q$ by feasibility. The converse follows by integration.
+
+We show dual attainment without requiring positive widths. If $B$ contains a point $y$ interior to $M$, its expectation functional $L_y$ is strictly positive on every nonzero nonnegative $Q$. A nonconstant $Q$ vanishing in expectation there would give a supporting hyperplane through an interior point. Compactness on a coefficient unit sphere gives $F_B(Q)\ge L_y(Q)\ge c\|\operatorname{coeff}(Q)\|$ on the nonnegative cone for some $c>0$. This bounds a minimizing sequence. The body has full dimension by linear independence.
+
+Otherwise separate $B$ from the open interior of $M$. Since they meet in closure, there is a nonconstant $Q_0\ge0$ with $F_B(Q_0)=0$. Every feasible law is supported on its zeros, and every nonzero measured coefficient fixes its individual box endpoint. Let $J$ be its nonzero coefficient support, $\lambda_*=\min_{i\in J}\lambda_i$, and write $Q_0=x^{\lambda_*}R$. The positive zeros have total multiplicity $k\le |J|-1$ by the exponential zero bound (in logarithmic coordinates, divide by the first exponential, differentiate, and apply Rolle with multiplicities). At $l=0$, $R(0)\ne0$. For $z$ off the zero set, $Q_0/Q_0(z)$ gives value zero. For $z$ on it, interpolate $V$ on the positive zeros with values $\mathbf1_{\{z\}}$ and with derivatives zero up to one less than each multiplicity. The $k$ Hermite conditions on the selected powers have full row rank since any $k$ distinct selected powers have nonsingular interpolation matrix by the same zero bound. If $l=0$ and $\lambda_*>0$, include the fixed independent constant $\mathbf1_{\{z=0\}}$ and solve the same conditions in the selected powers. Otherwise take $V$ entirely in the selected span. Near a positive nonanchor zero, $V/Q_0$ stays bounded. Near a zero anchor $V$ is positive. At a compulsory zero at the origin, either $V(0)=1$ or $V=O(x^{\lambda_*})$. Hence $V+D Q_0\ge0$ on $I$ for all large $D$. Its measured coefficients retain the signs of $Q_0$. Every feasible measure integrates it to its box upper value, which equals the mass at $z$. This gives attainment also at a boundary box. In this case there is only one feasible law: its weights on the positive zeros are determined by selected readings and normalization (adjoin the constant row for a possible atom at zero). Generalized Vandermonde matrices at distinct positive nodes have full column rank when they have enough rows by the zero bound. A node at zero is separated by the constant row and the positive powers.
+
+Intersect the nonnegative cone with the attained certificate's closed coefficient orthant, also splitting the constant sign. There $F_B$ is linear. A compact base obtained by normalizing Lebesgue integration on $I$ shows every element is a finite sum of extreme rays. Each ray $P$ has $F_B(P)\ge0$, and if $P(z)>0$, $F_B(P)/P(z)\ge A_B(z)$. At least one ray with positive evaluation thus attains the optimal ratio.
+
+In an extreme ray's nonzero support $J$ factor out the smallest power. If the remaining positive zeros on $I$ have total multiplicity below $m-1$, there is an independent polynomial satisfying their homogeneous Hermite conditions in the same span. Its quotient by the ray stays bounded on $I$ (factor out the same power at zero). Adding and subtracting small multiples preserves nonnegativity and coefficient signs, contradicting extremality. Thus there are exactly $m-1$ positive zeros counted with multiplicity. The interpolation kernel has dimension one. Generalized Descartes' rule implies at least $m-1$ changes of coefficient sign. For completeness, divide by the lowest power on $x>0$ and differentiate; the derivative has the signs of the remaining coefficients. If the first two signs agree and a positive zero exists, the derivative has a further zero before the first one, because the function starts by moving away from zero. Rolle's theorem at the remaining zeros with multiplicities completes induction. Opposite first signs allow the single extra zero.
+
+Complementary slackness confines all maximizing laws to the zeros and $z$ and fixes every selected reading at its indicated endpoint. For $l>0$ there are at most $m-1$ distinct zeros. For $l=0$ with smallest exponent positive there may be one additional zero; adjoining normalization gives one additional row. Generalized Vandermonde rank gives unique weights, also when $Q$ is constant. Counting interior zeros twice and positive endpoints once yields the sharper support bound. For $l>0$ there are at most $\lfloor(m+1)/2\rfloor$ distinct zeros. For $l=0$ there are at most $\lfloor m/2\rfloor$ positive zeros, and one extra zero only when $m\le n$ and the constant is absent. Add the prescribed point in each case.
+
+For sharpness take $l>0$ and all $n+1$ powers. For $n=2d$ place simple zeros at both endpoints and double zeros at $d-1$ interior points. For $n=2d+1$ take one simple endpoint zero and $d$ double interior zeros. The resulting interpolant has fixed sign throughout $I$ and no other zero. Add a distinct target $z$. Give positive weights to all these nodes. Set each resulting reading at the band endpoint selected by the certificate and widen the band on the opposite side. These data attain the bound, and uniqueness forces every one of the $\lfloor n/2\rfloor+2$ atoms.
+\end{proof}
+The certificate is a determinant with root evaluations and derivatives as rows and the evaluation at $x$ as last row, divided by its value at $z$. The number of continuously variable interior root locations is at most $\lfloor n/2\rfloor$. The number of candidate subgrids can be exponential. Unselected readings can place the optimum strictly inside some bands. For example $\delta_z$ may fit strictly inside the whole box.
+
+For a finite anchor on the physical half-open interval, Theorem~\ref{thm:face} identifies this compact value with the physical supremum whenever the physical problem is feasible. By uniqueness, attainment is equivalent to zero mass at the infinitely fast endpoint in the compact optimizer.
+
+
+\section{Checking a product-yield observable}
+For PET photoreforming, Qin et al.\ report soluble terephthalic-acid-equivalent conversion at eight times \href{https://doi.org/10.1021/jacs.5c08549.s001}{(supporting data, Table S7)}. If one interprets its complement as a normalized static-rate signal, the reported means at 8 and 20 hours give $s(8)=0.50$ and $s(20)=0.01$. Jensen's inequality requires $s(20)\ge s(8)^{5/2}$. The smallest uniform allowance for all eight means is $9.4626$ percentage points, with the two indicated times binding. In the four-hour survival coordinate, the unique root $u\in(0,1)$ of $u^2+u^5=0.51$ gives a single rate attaining that discrepancy; the other six readings have strict slack (supplementary certificate). The measured product yield and remaining polymer are distinct observables. This example tests the proposed observation model for product formation and by itself assigns neither rate fractions nor a reaction mechanism to the experiment.

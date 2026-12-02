@@ -1,0 +1,110 @@
+\section{When does an extra rate become distinguishable?}\label{sec:transition}
+Imagine two calibrated components whose rates are close. Could a third rate between them carry an appreciable fraction without changing any reading beyond its error bar? The answer depends on how much signal each reference component contributes, how far the rates are apart, and when and how accurately the instrument samples. The target in this section is a \emph{single specified rate}. A guarantee for a whole window uses the finite-data calculation in Section~\ref{sec:finite}.
+
+Consider a reference population with $r\ge1$ distinct rates and positive weights $w_i$ summing to one. We query one additional rate, called the \emph{anchor}. Each measured channel may depart from the reference by $\eta\sigma_j$, where $\eta$ is an absolute signal tolerance and $\sigma_j$ describes relative precision. Denote the largest possible anchor fraction by $A$. All competing populations, including continuous distributions, enter its definition.
+
+\paragraph{Three quantities to read first.}
+The mass scale $\omega$ describes how much of the reference signal participates in the transition. The critical error $\eta_*$ is the precision at which roughly half of that mass can hide. The ratio $\xi=\eta/\eta_*$ places the actual experiment on this scale. At $\xi=1/3,1,3$ the leading prediction for the hidden share of $\omega$ is $1/4,1/2,3/4$. For example, if $\omega=0.20$ and $\xi=1$, the predicted hidden mass is about $0.10$ of the entire signal. A larger permitted error gives a larger compatible fraction. A weak component can make $\omega$ much smaller than one.
+
+\paragraph{Computing the scales from the reference.}
+In either of the coordinates specified below write the reference locations as $x_i$ and the anchor as $z\notin\{x_i\}$. Define
+\begin{equation}\label{eq:cardinal}
+ P(x)=\prod_{i=1}^r(x-x_i),\qquad D=P(z),\qquad
+ \ell_i(x)=\frac{P(x)}{(x-x_i)P'(x_i)}
+\end{equation}
+with the quotient interpreted as a polynomial. The number $\ell_i(z)$ records how strongly reference site $i$ contributes when interpolating a polynomial of degree less than $r$ at the query. Thus the effect of a weak component depends on its position. The signed gap product $D=P(z)$ is zero precisely at a reference point. Here the query is distinct. Using \eqref{eq:cardinal}, define the mass scale $\omega$ and the signed normalization $d$ by
+\begin{equation}\label{eq:scales}
+ S=\sum_i\frac{\ell_i(z)^2}{w_i},\qquad
+ \omega=S^{-1},\qquad d=D\sqrt{\omega},\qquad
+ d^2=\left[\sum_i\frac{1}{w_i(z-x_i)^2 P'(x_i)^2}\right]^{-1}.
+\end{equation}
+Since $\sum_i\ell_i(z)=1$, one has $0<\omega\le1$. A small reference weight matters most when its interpolation coefficient is appreciable. The squared product in the last expression depends on the distance from each rate to the anchor and to every other reference rate.
+
+For each sampling geometry below let $C$ be its specified design coefficient. Define
+\begin{equation}\label{eq:master}
+ \eta_*=\frac{d^2}{C},\qquad \xi=\frac{\eta}{\eta_*},\qquad
+ f(\xi)=\frac{\xi}{1+\xi}.
+\end{equation}
+Thus $\xi$ compares experimental tolerance with the tolerance at which half the available mass scale $\omega$ can be hidden to leading order. The formulas below concern the transition where this ratio remains bounded away from zero and infinity. Other transitions can involve additional mass at larger tolerances.
+
+\subsection{One cluster, with arbitrary fixed sampling times}\label{cl:section}
+To predict the hardest part of a measurement, bring all the reference rates towards a common interior rate. Keep the instrument's sampling times fixed. Some rates may approach one another much faster than others, and a weak component may fade at the same time.
+
+Write the physical reference rates as $k_*+x_i$ and the query as $k_*+z$ with fixed $k_*>0$. The cluster size $H=\max(|z|,\max_i|x_i|)$ tends to zero. Each configuration has distinct reference rates, and their gaps and positive weights may shrink at unrelated speeds. Fix $n\ge2r$ distinct positive times and fixed $\sigma_j>0$. Set $M_0=2r$, $t_0=0$, $g_j=e^{-k_*t_j}$ and
+\begin{equation}\label{eq:design}
+ C=\min_{|I|=M_0} M_0!\sum_{j\in I}
+ \frac{\sigma_j}{g_j\left|\prod_{i\in I\cup\{0\},\,i\ne j}(t_j-t_i)\right|},
+ \qquad I\subset\{1,\ldots,n\}.
+\end{equation}
+The minimization selects the most informative set of $2r$ readings for the leading bound. A change from rate coordinates $x$ to $a x$, with times divided by $a$, multiplies both $C$ and $d^2$ by $a^{2r}$. The normalized tolerance $\xi$ is dimensionless.
+
+\paragraph{The scales in one calculation.}
+Take one reference at $k_*=\log 2$ with weight one. Query $k_*+h$, initially at $h=0.1$, using times 1 and 2 with $\sigma_1=\sigma_2=1$. The reference displacement is zero, so $\ell_1=1$, $\omega=1$ and $d^2=h^2=0.01$. The reference readings are $g_1=1/2$ and $g_2=1/4$. The two time products in \eqref{eq:design} have absolute values 1 and 2. Hence
+\[
+ C=2!\left(\frac{1}{(1/2)\,1}+\frac{1}{(1/4)\,2}\right)=8,
+ \qquad \eta_*=\frac{0.01}{8}=0.00125 .
+\]
+At $\eta=\eta_*$, the normalized error is $\xi=1$. If the displacement shrinks with $\eta=h^2/8$, the largest hidden fraction tends to one half. At the finite displacement $0.1$, the two-reading calculation gives $0.53787$ to five decimal places. The difference measures the finite-separation effect in this example.
+
+\begin{theorem}[Resolution at the finest cluster scale]\label{cl:nested}
+For fixed $r,k_*$ and design as above, uniformly over all configurations with $\xi$ in a fixed compact subinterval of $(0,\infty)$,
+\begin{equation}\label{cl:formula}
+                 A=\omega\big[f(\xi)+O(H)\big]\qquad (H\to0).
+\end{equation}
+The constant is independent of every relative gap and weight, in the fixed rate units. At most $r+1$ finite physical atoms, including the anchor, suffice for the lower estimate. The upper estimate also holds on the compactified rate axis.
+\end{theorem}
+
+Equation~\eqref{cl:formula} predicts a fraction of signal, in units of $\omega$. Dividing the error by $\eta_*$ puts different reference configurations on the same horizontal scale. Shrinking the entire cluster improves the approximation even when an internal gap or weight shrinks especially fast. For a fixed choice of sampling times and channel precisions, the normalized error bound works uniformly over gaps and weights on the stated range of $\xi$. Changing the design changes the constant.
+
+One can read a critical exponent directly from the geometry. Suppose $w_i\asymp h^{\beta_i}$, $|z-x_i|\asymp h^{a_i}$ and $|x_i-x_j|\asymp h^{b_{ij}}$. Then
+\[
+ d^2\asymp h^\kappa,\quad
+ \kappa=\max_i\big(\beta_i+2a_i+2\sum_{j\ne i}b_{ij}\big),\qquad
+ \omega\asymp h^{\kappa-2\sum_i a_i}.
+\]
+Here $u\asymp v$ means their ratio stays bounded above and below by positive constants. Crowding can reduce the error needed to resolve a rate by many powers of its separation. If $\omega$ also shrinks, only a small fraction participates, even at the critical tolerance. Formula~\eqref{eq:scales} retains the constants that power counting alone loses.
+
+With exactly $2r$ channels the maximizing distribution is unique for sufficiently small $H$. In increasing time order its readings reach the lower, upper, lower, upper ends of the bands in succession. With extra channels this exact conclusion holds on a minimizing subset if its alternating linearized perturbation lies strictly within the unused bands (Corollary~\ref{cl:corner}). This strict-slack condition is needed only for that exact subset conclusion. Theorem~\ref{cl:nested} uses the full design in all cases.
+
+\paragraph{Why a rational transition appears.}
+Take a polynomial with value one at the query. Its square bounds the mass at that point after averaging. Minimizing the mean square over polynomials of the allowed degree gives the Christoffel value. The minimizer vanishes at the other nodes of an attaining quadrature when the matching construction applies. In a basis scaled by the reference weights and the gap product, the leading quadratic form has an identity block for the reference population and a final entry $\xi$ supplied by the error allowance. Its minimum under the normalized evaluation constraint is $f(\xi)$. Constructing a positive physical distribution attaining the lower estimate and transferring the polynomial upper bound to the original exponential data are the substantive steps. Appendix~\ref{app:cluster} gives both.
+
+\subsection{Separated clusters on a consecutive grid}\label{sec:multicenter}
+Some experiments follow two groups that stay well separated, even as the rates inside each group come together. For equally spaced readings one can ask a stronger question. Which exact readings inside the error bars hide the most signal, and which mixture produces them?
+
+Now assume the sampling times are $\tau,2\tau,\ldots,2r\tau$. Use the dimensionless survival coordinate $X=e^{-\tau K}$: the readings are moments $\mathbb E X^j$. In \eqref{eq:scales} the $x_i$ and $z$ now denote survival coordinates, all in a fixed interval $[a,b]\subset(0,1)$. Feasible laws may use all of $[0,1]$. Define $R_i(X)=P(X)/(X-x_i)$ and, with $[X^j]$ denoting the coefficient of $X^j$, put
+\begin{equation}\label{eq:consecutive-design}
+ C=\sum_{j=1}^{2r}\sigma_j|[X^j]P^2|,\quad
+ C_i=\sum_{j=1}^{2r}\sigma_j|[X^j]R_iP|,\quad
+ \pi_i=\frac{d^2}{w_i(z-x_i)^2 P'(x_i)^2}.
+\end{equation}
+Equations~\eqref{eq:scales} and \eqref{eq:consecutive-design} give $\sum_i\pi_i=1$. The coupling parameter
+\begin{equation}\label{eq:coupling}
+ \epsilon=\max_i |z-x_i|\sqrt{\pi_i}
+\end{equation}
+can be small even when several reference clusters stay a fixed distance apart. Both $\epsilon$ and $\xi$ can be computed without assigning the rates to clusters.
+
+A quadrature here means a finite list of sites and positive weights that reproduces the measured moments. The theorem identifies exactly one such maximizing list under its hypotheses.
+
+\begin{theorem}[Separated rates and the first correction]\label{thm:multicenter}
+Fix $r,[a,b]$ as above, $0\le\sigma_j\le M_1$ and $\sigma_{2r}\ge c>0$. As $\epsilon\to0$, let $\xi$ stay in a fixed compact subinterval of $(0,\infty)$. For all sufficiently small $\epsilon$ the exact optimizer is the unique positive quadrature on the anchor and $r$ distinct additional points in $(0,1)$. Its raw moments are
+\begin{equation}\label{eq:alternating-vertex}
+ m_0^*=1,\qquad m_j^*=\sum_iw_i x_i^j+(-1)^j\eta\sigma_j,\quad 1\le j\le 2r .
+\end{equation}
+Writing $G_*=(m^*_{i+j})_{0\le i,j\le r}$ and $v(z)=(1,z,\ldots,z^r)^\top$, the exact mass is
+\begin{equation}\label{eq:inverse-gram}
+ A=\bigl(v(z)^\top G_*^{-1}v(z)\bigr)^{-1}.
+\end{equation} With \eqref{eq:consecutive-design}--\eqref{eq:coupling}, its expansion is
+\begin{equation}\label{eq:correction}
+ \frac A\omega=f(\xi)-2 f(\xi)^2
+       \sum_i \pi_i(z-x_i)\frac{C_i}{C}+O(\epsilon^2).
+\end{equation}
+The remainder constant depends only on $r,a,b,M_1,c$ and the fixed bounds for $\xi$.
+\end{theorem}
+
+Equation~\eqref{eq:alternating-vertex} selects the moment matrix in \eqref{eq:inverse-gram}. The optimizing reading is the lower band edge at the first time, the upper edge at the second, and so on. The matrix $G_*$ collects precisely these readings along its diagonals of constant index sum. Appendix~\ref{app:cluster} constructs its sites and proves that its bounding polynomial dominates every compatible distribution.
+
+The signed displacement in \eqref{eq:correction} lets rates on opposite sides of the query contribute corrections of opposite signs. The total linear term is $O(\epsilon)$ since $\sum_i\sqrt{\pi_i}\le\sqrt r$ and $C_i/C$ is uniformly bounded. The zeroth-order law is therefore the same $f(\xi)$ as in Theorem~\ref{cl:nested}. On the common domain of the two theorems the change of coordinate gives $\xi_X/\xi_K=1+O(H)$ and $\omega_X/\omega_K=1+O(H)$; Proposition~\ref{lem:coordinates} proves these estimates uniformly even for vanishing weights. Inverting a raw numerical moment matrix near a collision can be unstable; the normalized form used in the proof gives a well-conditioned alternative when the individual reference parameters are available.
+
+\paragraph{How large is the first correction?}
+For two separated pairs with within-pair survival spacing $1/128$, the certified normalized maximum is $0.685900931$ to the displayed precision. The leading prediction is $0.686804748$. Including the signed correction gives $0.685905249$. The supplementary material specifies every rate, weight and tolerance. Section~\ref{sec:controlled8} compares exact finite-data answers with both predictions as the spacing changes.

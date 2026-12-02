@@ -1,6 +1,6 @@
 # Reuse and provenance
 
-The author selected the following licences on 26 November 2026. Public release is a separate author decision. The files can be circulated in accordance with the permissions below.
+The author selected the following licences on 26 November 2026. The files can be circulated in accordance with the permissions below.
 
 | Item | Permission and origin |
 |---|---|
@@ -11,4 +11,4 @@ The author selected the following licences on 26 November 2026. Public release i
 | Shah, Tsong, Sathe and Liu dissolution data | The manuscript reports calculated summary statistics. The input reader selects the twelve reference units from the dip2 dataset distributed in Pius Dahinden's disprofas R package (GPL ≥2); it verifies all 48 values against the study input digest. The reader acquires the source file separately. [Study, Table 4](https://doi.org/10.1023/A:1011976615750) · [Package licence](https://cran.r-project.org/package=disprofas) · [Pinned available source](https://github.com/cran/disprofas/blob/c7aebfa311fb5d29cab7ff09a85f0ce2f5f431d0/data/dip2.RData) |
 | PET example | The supplement reports derived diagnostics with attribution. Publisher PDFs, photographs and scanned tables are excluded. [Supporting data](https://doi.org/10.1021/jacs.5c08549.s001) |
 
-The phase8-v2 public archive contains the author’s preprint, supplement, two-page overview and original computational certificates. The eight fixed- and uncertain-lifetime certificates give derived polynomial coefficients and feasible distributions. Their proof reader obtains the nine experimental bands from the separately restored measurement table. The private author archive holds the raw optical and dissolution tables, version history and internal review records. Public release requires the author's decision.
+The phase8-v2 public archive contains the author’s preprint, supplement, two-page overview and original computational certificates. The eight fixed- and uncertain-lifetime certificates give derived polynomial coefficients and feasible distributions. Their proof reader obtains the nine experimental bands from the separately restored measurement table.

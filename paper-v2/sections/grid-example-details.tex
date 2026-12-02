@@ -1,0 +1,18 @@
+\subsection{Computing a certificate for a new experiment}\label{app:practical}
+For an interval or a union of intervals, insert the finite target endpoints into a common rate grid for all channels. Let $p_G(B)$ be the largest grid fraction under the original bands. If a grid population is feasible, it supplies an attainable lower bound. For an upper bound replace any rate between two adjacent finite grid nodes by an interpolation at the endpoints preserving its mean rate. Convexity of the exponential increases each reading. The largest increase is at most the squared difference between the square roots of the endpoint signals. A terminal cell controls arbitrarily fast rates. Target endpoints allow this rounding to preserve or increase the fraction in the target.
+
+Taking knots $-2\log(j/N)/t_i$ for $1\le j\le N$ in each channel puts every reading increase below or at $N^{-2}$. Thus an outer grid calculation permits the enlarged upper endpoints $U_i+N^{-2}$, while retaining the measured lower endpoints. A separate verifier checks the achieved distribution by interval arithmetic and constructs a continuous upper bound from the signed coefficients of the grid majorant. If the observation box meets the interior of the moment body, a correction among finitely many grid distributions restores the original bands at a loss of order $N^{-2}$ in target mass, including for exact readings. Constants depend on the position of the data in the moment body. There are at most $1+n(N-1)$ basic finite nodes before target endpoints are added. For $q$ nodes the verifier builds $nq$ channel enclosures. Exact weight reconstruction also requires solving a subsystem on the proposed support; wide intervals near a singular basis may prevent certification. Supplement, Section~\ref{sec:grid} proves the bracket and gives its data-dependent constant.
+
+The method can return a conditional upper bound when a physical witness has not been certified. For instance, $\mathbb E e^{-K}=1/2$ and $\mathbb E e^{-2K}=1/4$ force $K=\log2$ by zero variance; a grid of rational physical rates cannot reproduce this exact pair. The implementation handles this family by a separate symbolic certificate. It accepts a numerical optimizer's output only after checking the continuous upper bound and any claimed finite lower witness.
+\paragraph{Three irregularly spaced readings.}
+For the numerical verifier take $t=(1/2,\sqrt2,3)$ and the target rate intervals $[0.05,0.11]\cup[1.8,2.05]$. We tested both the box $[0.540,0.546]\times[0.262,0.269]\times[0.138,0.144]$ and the exact moment vector $(0.543,0.265,0.141)$. Table~\ref{tab:brackets} gives enclosed continuous maxima on the physical half-line. The inner witness specifies finite physical nodes and an exactly imposed linear subsystem for its weights; interval Gaussian elimination verifies positivity and the remaining bands. The outer certificate uses signed coefficients, their grid values and the one-sided rounding errors. Numerical optimization only proposes the witnesses.
+\begin{table}[htbp]\centering
+\begin{tabular}{@{}rrr@{}}\toprule
+Mesh parameter $N$ & Three two-sided bands & Three exact readings\\\midrule
+16  & $[0.80603,0.84465]$ & $[0.73415,0.78500]$\\
+32  & $[0.80623,0.81888]$ & $[0.73470,0.74736]$\\
+64  & $[0.80628,0.80945]$ & $[0.73484,0.73801]$\\
+128 & $[0.80632,0.80712]$ & $[0.73491,0.73571]$\\\bottomrule
+\end{tabular}
+\caption{Outward-rounded enclosures on the total population fraction. Each endpoint is checked with exact rational interval operations and enclosed exponentials.}\label{tab:brackets}
+\end{table}

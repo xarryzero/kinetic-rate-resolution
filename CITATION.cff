@@ -2,8 +2,7 @@ cff-version: 1.2.0
 message: "Cite the preferred reference for the paper and this record for the accompanying software."
 title: "Kinetic rate resolution: formal proofs and reproduction software"
 type: software
-version: "1.0.0"
-doi: "10.5281/zenodo.24567773"
+version: "1.1.0"
 repository-code: "https://github.com/xarryzero/kinetic-rate-resolution"
 authors:
   - family-names: Zhang
@@ -26,6 +25,7 @@ preferred-citation:
       orcid: "https://orcid.org/0009-0007-5676-122X"
       affiliation: "School of Energy and Environment, City University of Hong Kong, Hong Kong SAR, China"
   year: 2026
-  doi: "10.5281/zenodo.24566956"
-  url: "https://doi.org/10.5281/zenodo.24566956"
-  notes: "Zenodo preprint, version 1.0. Scientific baseline: phase8-v2."
+  doi: "10.5281/zenodo.24757539"
+  url: "https://arxiv.org/abs/2611.36950"
+  version: "2.0"
+  notes: "Revised preprint. First arXiv version dated 27 November 2026."

@@ -1,6 +1,6 @@
 # Manuscript theorems and Lean declarations
 
-The three main theorems are identified by their labels in the frozen Phase 5 source, Git tag `phase5-v1` at `874472594df6c24b4c758ad11d8ecc5aaca261a2`. Each acceptance declaration below has the complete named proposition as its type and takes no external proof assumptions. The configuration assumptions belong to the proposition itself. The package build log and axiom inventory provide the replay evidence.
+The table maps the three main theorems of the revised manuscript to the 1.1.0 software release. Their source labels trace back to Git tag `phase5-v1` at `874472594df6c24b4c758ad11d8ecc5aaca261a2`. Each acceptance declaration has the complete named proposition as its type, with configuration assumptions quantified inside the proposition. The added trial-energy module is mapped below.
 
 | Manuscript theorem | Full proposition | Acceptance declaration |
 |---|---|---|
@@ -8,7 +8,7 @@ The three main theorems are identified by their labels in the frozen Phase 5 sou
 | 2. Resolution at the finest cluster scale, `cl:nested` | `T2.Theorem2Statement` | [CompleteSecond.paperTheorem2](formal/CompleteSecond.lean) |
 | 3. Separated rates and the first correction, `thm:multicenter` | `T3.FullStatement` | [CompleteThird.paperTheorem3](formal/CompleteThird.lean) |
 
-[PaperCore.verified](formal/PaperCore.lean) has type `T1.Main ∧ T2.Theorem2Statement ∧ T3.FullStatement`. Its proof consists of the three acceptance declarations in the table. The full statements are in [T1.lean](formal/T1.lean), [T2.lean](formal/T2.lean) and [T3.lean](formal/T3.lean). Theorem 3 is titled “Separated rates and the first correction”. Its hypotheses and mathematical conclusion agree with the frozen statement.
+[PaperCore.verified](formal/PaperCore.lean) has type `T1.Main ∧ T2.Theorem2Statement ∧ T3.FullStatement`. Its proof consists of the three acceptance declarations in the table. The full statements are in [T1.lean](formal/T1.lean), [T2.lean](formal/T2.lean) and [T3.lean](formal/T3.lean).
 
 ## 1. Finite-error resolution
 
@@ -49,11 +49,22 @@ The finite-rate state space and the survival interval $(0,1]$ are measurably equ
 
 The two-reading specialization in the appendix has its own exact proof, [TwoReadings.rawUniformOneRate](formal/TwoReadings.lean), including its signed remainder. The acceptance declarations concern the three labeled main results. Appendix corollaries, numerical examples, computations on experimental data and questions of priority have separate evidentiary status.
 
-## Phase 8 additions
+## Proposition 4 and the normalized trial energy
 
-The three core statements and source files retain the Phase 7 correspondence. Phase 8 numerical and readback evidence is listed in editorial/Phase8-lean-replay.txt. research/WindowCertificate.lean is a separate set of checked certificate lemmas for the interval supplement. See editorial/Phase8-originality.md for its exact formal scope.
+Proposition 4 (`lem:trial-energy`) uses the tangent space $W=e^\perp$ to the affine constraint. Three lemmas in [TrialEnergy.lean](research/TrialEnergy.lean) check the following steps.
 
+| Declaration | Inputs and conclusion |
+|---|---|
+| `TrialEnergy.exactDrop` | Given a symmetric bilinear form, a displacement $d\in W$, and stationarity of $u+d$ against $W$, the corrected energy equals the trial energy minus $B(d,d)$. |
+| `TrialEnergy.minimumOnSlice` | Given a point stationary against $W$ and a quadratic form nonnegative on $W$, every admissible further displacement $h$ raises the energy by $B(h,h)$. |
+| `TrialEnergy.residualBound` | From $c>0$ and the scalar premises $c t^2\le E\le s t$, the proof obtains $0\le E\le s^2/c$. |
 
-## Final minor revision
+In the manuscript's proof of `eq:trial-remainder`, coercivity on the finite-dimensional space $W$ makes the compressed operator $T$ invertible. Setting $d=-T^{-1}a$ gives the stationarity premise and identifies $B(d,d)=a^\top T^{-1}a$. Coercivity and Cauchy–Schwarz supply the two scalar premises with $t=\|d\|$ and $s=\|a\|$. The proof of `eq:trial-linear` expands the full trial value in the specified block coordinates. These coordinate identifications and the block expansion are supplied by the manuscript. The exact polynomial-coordinate checks of the energy drop can be rerun with [the rational verification script](research/check_trial_energy.py).
 
-See the [fresh core compiler and axiom transcript](editorial/Phase8v2-core-lean.txt). The declarations and the accepted paper statements for the three main theorems are the phase8-v1 versions. In the revised supplement, [ThreeAtom.exactWitness and ThreeAtom.intervalMinusPoint](research/ThreeAtom.lean) establish the algebraic moments, physical sites, positive weights and exact gap used in the four-reading construction. The upper bounds for the window and its points use the accompanying polynomial majorant and moment-matrix argument in the supplement. [Supplemental axiom output](research/three-atom-axioms.txt) · [Quadratic-field verification](research/check_interval.py)
+## Supplemental interval results
+
+The earlier Phase 8 interval work is carried forward in [WindowCertificate.lean](research/WindowCertificate.lean). It proves the widening inequality for a monotone, homogeneous expectation and algebraic certificate and witness facts for the four-reading example. [ThreeAtom.lean](research/ThreeAtom.lean) proves the exact witness moments, positivity of the physical sites and weights, and the exact gap. The supplement also gives the polynomial-majorant and moment-matrix upper-bound arguments. Per-declaration axiom reports for the two modules and an exact moment replay are included. [Window axioms](research/window-axioms.txt) · [Three-atom axioms](research/three-atom-axioms.txt) · [Quadratic-field verification](research/check_interval.py)
+
+## Replaying the current audit
+
+The [named-declaration verifier](verify_lean.py) recompiles the project sources and checks reported axioms. After the default Lake build, the [kernel verifier](verify_kernel.py) enumerates all theorem constants owned by the project modules and collects their transitive axioms. Within the accompanying reproducibility ZIP, `evidence/clean-final-build.log` records the clean project build, `evidence/clean-final-kernel.log` contains the kernel inventory, and `evidence/named-axioms.log` contains the source-level audit. The archive includes 30 project modules with 360 named declarations and 301 compiler-generated theorem constants. The logged axiom union is `propext`, `Classical.choice`, and `Quot.sound`.

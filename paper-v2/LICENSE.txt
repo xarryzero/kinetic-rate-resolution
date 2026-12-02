@@ -1,0 +1,14 @@
+Kaizhe Zhang, How much rate heterogeneity can finite kinetic data hide?
+
+The original article, mathematical supplement, LaTeX text and original figures
+are licensed under Creative Commons Attribution 4.0 International.
+https://creativecommons.org/licenses/by/4.0/
+
+Figure 4 (applications/measured-curves.pdf) includes adapted hydrocarbon echoes from
+Huggins, Martin, Downey and Won, and is licensed under Creative Commons Attribution-
+ShareAlike 4.0 International.
+https://creativecommons.org/licenses/by-sa/4.0/
+Article: https://doi.org/10.1016/j.snb.2024.137018
+Data: https://github.com/ARTS-Laboratory/Dataset-time-domain-NMR-hydrocarbon-and-fuel-relaxometry/tree/b42b70089bf97f75e3062b1487f77cd35e85f800/v2
+The adaptation selects samples, rows and time windows and plots reference-normalized means.
+Other source citations are given near the corresponding figures and examples.

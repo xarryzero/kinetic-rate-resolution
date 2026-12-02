@@ -1,0 +1,27 @@
+\begin{proposition}[Normalized trial energy]\label{lem:trial-energy}
+Let $\|v\|=1$, $e=(v,1)$ and $G_0=\operatorname{diag}(I,\xi)$ with $\xi>0$.
+On $e^\top u=1$, the minimum of $u^\top G_0u$ is $f(\xi)$ from \eqref{eq:master},
+attained at $u_0=(\xi v,1)/(1+\xi)$. For a symmetric $G$, let $\Pi$ project
+orthogonally onto $e^\perp$. Put $T=\Pi G|_{e^\perp}$ and $a=\Pi Gu_0$.
+If $T\succeq cI$ for $c>0$, then
+\begin{equation}\label{eq:trial-remainder}
+ \min_{e^\top u=1}u^\top Gu=u_0^\top Gu_0-a^\top T^{-1}a,
+ \qquad 0\le a^\top T^{-1}a\le\|a\|^2/c .
+\end{equation}
+\end{proposition}
+\begin{proof}
+The identity $G_0u_0=f(\xi)e$ gives stationarity for $G_0$. For $G$ write
+$u=u_0+h$ with $h\perp e$. The excess over the trial value is
+$2a^\top h+h^\top Th$. Completing the square gives the unique minimizing
+displacement $-T^{-1}a$ and \eqref{eq:trial-remainder}.
+\end{proof}
+In particular, for $\xi$ in a compact subinterval of $(0,\infty)$, if
+$G-G_0=\left(\begin{smallmatrix}B&k\\k^\top&0\end{smallmatrix}\right)$ with
+$B=O(\epsilon^2)$ and $k=O(\epsilon)$, then $\|a\|=O(\epsilon)$ and $T$
+stays uniformly positive. Evaluating the trial value in \eqref{eq:trial-remainder} gives
+\begin{equation}\label{eq:trial-linear}
+ \min_{e^\top u=1}u^\top Gu
+ =f(\xi)+\frac{2\xi}{(1+\xi)^2}v^\top k+O(\epsilon^2).
+\end{equation}
+The unsigned bound in \eqref{eq:trial-remainder} is relative to the full trial energy,
+which includes its upper-left-block contribution.

@@ -1,0 +1,75 @@
+\documentclass[12pt]{article}
+\usepackage[a4paper,margin=25mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,graphicx,microtype,hyperref}
+\hypersetup{hidelinks,pdfauthor={Kaizhe Zhang},pdfsubject={School of Energy and Environment, City University of Hong Kong, Hong Kong SAR, China},pdftitle={How much rate heterogeneity can finite kinetic data hide?}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{lemma}{Lemma}
+\newtheorem{supplementtheorem}{Theorem}
+\newcommand{\res}{\mathcal R}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\title{\bfseries How much rate heterogeneity can finite kinetic data hide?}
+\author{Kaizhe Zhang\\[3pt]\small School of Energy and Environment\\
+\small City University of Hong Kong, Hong Kong SAR, China\\
+\small ORCID: \href{https://orcid.org/0009-0007-5676-122X}{0009-0007-5676-122X}\\
+\small\href{mailto:kaizzhang9-c@my.cityu.edu.hk}{kaizzhang9-c@my.cityu.edu.hk}}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+How much signal can an unobserved kinetic rate carry while a positive mixture fits finitely many decay measurements? For readings in a closed error box we characterize the largest compatible mass on a closed rate set and distinguish attainment at finite rates from a limit involving an infinitely fast component. When a query and $r$ positive reference rates approach one interior rate, we identify a participating mass $\omega$ and an error scale $\eta_*$. The maximal queried mass divided by $\omega$ is $\xi/(1+\xi)+O(H)$, where $\xi=\eta/\eta_*$ stays in a compact subset of $(0,\infty)$ and $H$ is the cluster radius. The estimate is uniform over relative spacings and positive weights, even as either vanishes. For $2r$ consecutive readings, a small-coupling condition yields the unique physical quadrature at the alternating corner of the raw error box and a signed finite-separation correction with a uniform quadratic remainder. In a measured two-dye decay, the higher-count histogram requires at least 54.49\% of the first retained gate's signal between 1 and 8 ns, while two lifetimes outside 2--6 ns reproduce the same bands.
+\end{abstract}
+\noindent\textbf{Keywords.} kinetic inverse problems, Laplace mixtures, resolution limits, generalized moments, clustered rates
+\par\smallskip\noindent{\small The original text and figures are licensed under CC BY 4.0. Figure~\ref{fig:measured}, which includes adapted third-party data, is separately licensed under CC BY-SA 4.0.}\par\smallskip
+\input{sections/introduction}
+\input{sections/finite}
+\input{sections/transitions}
+\input{sections/controlled-eight}
+\input{sections/experiments}
+\input{sections/discussion}
+
+\section*{Acknowledgments}
+\paragraph{Generative AI use.}
+OpenAI Codex assisted with mathematical exploration, proof development, Lean formalization, numerical code, literature searches and writing. The original development recorded model identifiers \texttt{gpt-6.2-sol} and \texttt{gpt-6.2-astra}. The revision also used Codex to reorganize the proofs, check equation dependencies and compare the mathematical claims with earlier work. The software archive specifies the statements checked by the Lean kernel and the inputs used in numerical verification.
+
+\paragraph{Public records.}
+The original Zenodo preprint (version 1.0) has DOI \href{https://doi.org/10.5281/zenodo.24566956}{10.5281/zenodo.24566956}. Version 1.0.0 of the formal proofs and reproduction software is archived at \href{https://doi.org/10.5281/zenodo.24567773}{10.5281/zenodo.24567773}. The associated \href{https://github.com/xarryzero/kinetic-rate-resolution}{repository} provides the original code. The revised paper is archived under \href{https://doi.org/10.5281/zenodo.24757539}{10.5281/zenodo.24757539} and corresponds to \href{https://github.com/xarryzero/kinetic-rate-resolution/releases/tag/v1.1.0}{software release 1.1.0}.
+\appendix
+\input{sections/proofs-finite}
+\input{sections/proofs-cluster}
+\input{references}
+
+\clearpage
+\begingroup
+\setcounter{section}{0}
+\setcounter{equation}{0}
+\setcounter{figure}{0}
+\setcounter{table}{0}
+\renewcommand*{\thesection}{S\arabic{section}}
+\renewcommand*{\theequation}{S\arabic{equation}}
+\renewcommand*{\thefigure}{S\arabic{figure}}
+\renewcommand*{\thetable}{S\arabic{table}}
+\renewcommand*{\theHsection}{supplement.\arabic{section}}
+\renewcommand*{\theHequation}{supplement.\arabic{equation}}
+\renewcommand*{\theHfigure}{supplement.\arabic{figure}}
+\renewcommand*{\theHtable}{supplement.\arabic{table}}
+\renewcommand*{\thesupplementtheorem}{S\arabic{supplementtheorem}}
+\let\theorem\supplementtheorem
+\let\endtheorem\endsupplementtheorem
+\section*{Mathematical supplement}
+
+\noindent The support-count proof and computational certificates below accompany
+Theorem~\ref{thm:face}. Subsequent sections treat window and prescribed-point
+extrema, design comparisons and additional scale regimes.
+\input{sections/support-count}
+\input{sections/proofs-computation}
+\input{sections/interval-eight}
+\input{sections/finite-design-study}
+\input{sections/supporting}
+\input{sections/transition-benchmarks}
+
+\endgroup
+\end{document}

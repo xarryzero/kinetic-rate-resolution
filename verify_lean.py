@@ -1,4 +1,4 @@
-"""Recompile the Phase 6 proof sources and check every theorem's reported axioms.
+"""Recompile the project proof sources and check every theorem's reported axioms.
 
 Fresh checkout (Git, Python >=3.9 and Elan/Lake on PATH):
     python verify_lean.py
@@ -46,6 +46,9 @@ SOURCES = (
     "formal/RateCoordinates.lean",
     "formal/T2Bounds.lean",
     "formal/T2Gram.lean",
+    "research/WindowCertificate.lean",
+    "research/ThreeAtom.lean",
+    "research/TrialEnergy.lean",
 )
 ALLOWED_AXIOMS = {"propext", "Classical.choice", "Quot.sound"}
 
@@ -95,7 +98,7 @@ def main():
         env["PATH"] = str(Path(lake).parent) + os.pathsep + env.get("PATH", "")
     expected = json.loads((ROOT / "lake-manifest.json").read_text(encoding="utf-8"))
     toolchain = (ROOT / "lean-toolchain").read_text(encoding="utf-8").strip()
-    print("Phase 6 independent Lean source and axiom audit")
+    print("Independent Lean source and axiom audit")
     print("Toolchain specification:", toolchain)
     print("Mode:", "reuse verified dependency build" if options.lake_env else "local pinned Lake project")
     if not options.lake_env:
